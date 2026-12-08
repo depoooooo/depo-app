@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>تابع الرحلة — ديبو</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;font-family:'Tajawal',system-ui,sans-serif;background:#EEF7F8;color:#0B3C49}
+  #map{position:fixed;inset:0}
+  .top{position:fixed;top:12px;right:12px;left:12px;z-index:500;display:flex;justify-content:space-between;align-items:center}
+  .brand{background:#0B3C49;color:#fff;font-weight:900;font-size:22px;padding:8px 16px;border-radius:14px}
+  .live{background:#fff;border-radius:20px;padding:6px 12px;font-weight:700;font-size:13px;display:flex;gap:6px;align-items:center;box-shadow:0 2px 10px #0002}
+  .dot{width:9px;height:9px;border-radius:50%;background:#16A34A;animation:p 1.4s infinite}
+  @keyframes p{50%{opacity:.3}}
+  .card{position:fixed;bottom:0;right:0;left:0;z-index:500;background:#fff;border-radius:24px 24px 0 0;padding:18px 20px 24px;box-shadow:0 -6px 24px #0002;max-width:560px;margin:0 auto}
+  .st{font-size:21px;font-weight:900;margin-bottom:6px}
+  .row{display:flex;justify-content:space-between;gap:10px;font-size:15px;padding:6px 0;border-top:1px solid #E3EEF0}
+  .row b{font-weight:900}
+  .muted{color:#4A666E;font-size:13px;margin-top:8px}
+  .plate{direction:ltr;font-weight:900;background:#FFF6DB;border:1px solid #F5B82E;border-radius:8px;padding:0 8px}
+  .msg{position:fixed;inset:0;display:none;align-items:center;justify-content:center;z-index:900;background:#EEF7F8;padding:24px;text-align:center}
+  .msg div{background:#fff;border-radius:24px;padding:28px;max-width:360px;box-shadow:0 8px 30px #0001}
+  .msg h2{margin:8px 0}
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div class="top"><div class="brand">ديبو</div><div class="live"><span class="dot"></span><span id="ago">مباشر</span></div></div>
+<div class="card" id="card">
+  <div class="st" id="st">جاري التحميل…</div>
+  <div class="row"><span>السائق</span><b id="drv">—</b></div>
+  <div class="row"><span>السيارة</span><b id="car">—</b></div>
+  <div class="row"><span>رقم السيارة</span><span class="plate" id="plate">—</span></div>
+  <div class="row"><span>من</span><b id="from">—</b></div>
+  <div class="row"><span>إلى</span><b id="to">—</b></div>
+  <div class="muted">هذا الرابط يشتغل بس خلال الرحلة، ويوكف وحده أول ما توصل.</div>
+</div>
+<div class="msg" id="msg"><div><h2 id="mt">وصلت الرحلة ✅</h2><p id="mp" style="color:#4A666E;line-height:1.7">انتهت الرحلة والرابط ما يشتغل بعد.</p></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(function(){
+  var API='https://depo-otp.deposupport.workers.dev/ride/track';
+  var t=new URLSearchParams(location.search).get('t')||'';
+  var names={searching:'ندوّر على سائق',accepted:'السائق بالطريق للراكب',arrived:'السائق وصل للراكب',onTrip:'الرحلة بالطريق 🚕'};
+  var map=L.map('map',{zoomControl:false,attributionControl:true}).setView([36.34,43.13],13);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
+  function dot(c,sq){return L.divIcon({className:'',html:'<div style="width:18px;height:18px;background:'+c+';border:3px solid #fff;border-radius:'+(sq?'4px':'50%')+';box-shadow:0 1px 6px #0006"></div>',iconSize:[18,18],iconAnchor:[9,9]})}
+  var carIcon=L.divIcon({className:'',html:'<div style="width:40px;height:40px;border-radius:50%;background:#0B3C49;border:3px solid #fff;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px #0006"><svg width="22" height="22" viewBox="0 0 24 24" fill="#F5B82E"><path d="M5 11l1.5-4.5A2 2 0 018.4 5h7.2a2 2 0 011.9 1.5L19 11v6a1 1 0 01-1 1h-1a1 1 0 01-1-1v-1H8v1a1 1 0 01-1 1H6a1 1 0 01-1-1z"/></svg></div>',iconSize:[40,40],iconAnchor:[20,20]});
+  var mFrom,mTo,mCar,fitted=false,timer;
+  function $(id){return document.getElementById(id)}
+  function end(title,text){$('mt').textContent=title;$('mp').textContent=text;$('msg').style.display='flex';clearInterval(timer)}
+  function tick(){
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({t:t})}).then(function(r){return r.json()}).then(function(d){
+      if(!d.ok||d.gone){return end('الرابط غير صالح','تأكد من الرابط اللي وصلك.')}
+      if(d.ended){return d.status==='cancelled'?end('انلغت الرحلة','الرحلة انلغت والرابط ما يشتغل بعد.'):end('وصلت الرحلة ✅','الراكب وصل بالسلامة، والرابط ما يشتغل بعد.')}
+      $('st').textContent=names[d.status]||'الرحلة';
+      $('drv').textContent=d.driver||'—';$('car').textContent=d.car||'—';$('plate').textContent=d.plate||'—';
+      $('from').textContent=d.from||'—';$('to').textContent=d.to||'—';
+      if(d.fromLat&&!mFrom)mFrom=L.marker([d.fromLat,d.fromLng],{icon:dot('#16A34A')}).addTo(map);
+      if(d.toLat&&!mTo)mTo=L.marker([d.toLat,d.toLng],{icon:dot('#DC2626',true)}).addTo(map);
+      if(d.lat){var ll=[d.lat,d.lng];if(!mCar)mCar=L.marker(ll,{icon:carIcon,zIndexOffset:1000}).addTo(map);else mCar.setLatLng(ll);
+        var s=Math.max(0,Math.round((Date.now()-d.at)/1000));$('ago').textContent=s<60?'مباشر':'آخر تحديث قبل '+Math.round(s/60)+' د'}
+      else $('ago').textContent='بانتظار موقع السائق';
+      if(!fitted){var pts=[];[mFrom,mTo,mCar].forEach(function(m){if(m)pts.push(m.getLatLng())});if(pts.length){map.fitBounds(L.latLngBounds(pts),{padding:[60,60],maxZoom:16});fitted=true}}
+      else if(mCar&&d.status==='onTrip')map.panTo(mCar.getLatLng());
+    }).catch(function(){$('ago').textContent='يعيد الاتصال…'});
+  }
+  if(!t)end('الرابط غير صالح','تأكد من الرابط اللي وصلك.');else{tick();timer=setInterval(tick,6000)}
+})();
+</script>
+</body>
+</html>
