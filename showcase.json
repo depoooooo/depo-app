@@ -1,0 +1,3763 @@
+{
+ "version": 1,
+ "stores": [
+  {
+   "store": {
+    "slug": "rizoo",
+    "name": "مستر ريزو",
+    "area": "بغداد - حي أور / الأمين الثانية",
+    "cuisine": "برگر",
+    "phone": "07750010552",
+    "ig": "mr._.rizzo",
+    "followers": 56100,
+    "rating": 4.7,
+    "rc": 812,
+    "open": [
+     660,
+     180
+    ],
+    "about": "مومجرد مطعم.. طعم غير عادي. لحومنا عراقية فريش، وتوصيل لكل بغداد لحد الساعة 3 الفجر.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/hero0.webp",
+    "promoText": "ريزو، كنتاكي، برگر ومندي — طعم عراقي من مستر ريزو",
+    "owner": "07000001100"
+   },
+   "menu": [
+    {
+     "title": "صاج ايطالي لحم",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/e6689fbd78.webp",
+     "desc": "شرحات شاورما اللحم الملفوفه بالعجينه مع الصوص المميز وجبنه الموزريلا",
+     "cat": "الصاج"
+    },
+    {
+     "title": "بيتزا ببروني",
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/33a24cfe61.webp",
+     "desc": "",
+     "cat": "البيتزا"
+    },
+    {
+     "title": "مستر مندي",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/8112c64db6.webp",
+     "desc": "2قطعه من الدجاج العراقي المقرمش المتبل بتتبيله المندي اليمنيه مع 400g رز مدخن وصوص المندي ودقوس والصمون والفلفل الحلو",
+     "cat": "المندي"
+    },
+    {
+     "title": "باستا روما ميت",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/c9cd64b1c8.webp",
+     "desc": "تحتوي على معكرونة وشرحات اللحم والفلفل الرومي وجبنه البرميزان المعتقه وصوص الباستا الايطالي.",
+     "cat": "الباستا"
+    },
+    {
+     "title": "زنجر مستر كلاسك",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/5024005c5a.webp",
+     "desc": "قطع ستربس، ثومية، مخلل، فنكر",
+     "cat": "السناك"
+    },
+    {
+     "title": "ميسي بول",
+     "price": 2000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/a29a77f292.webp",
+     "desc": "✨ جديد مستر ريزو | MESSI BALL ⚽🏆\n\nميسي بول\n💰 بـ 2,000 دينار فقط!\n\nوُلد في مدينة روساريو، وصنع مجدًا كرويًا تُوِّج بـ 8 كرات ذهبية، ليصبح أسطورةً لن تتكرر بسهولة…\n\nواليوم، يخلّد مستر ريزو إرث الأسطورة ليونيل ميسي بطريقته الخاصة! 🇦🇷\n\n⚽ 8 كرات ذهبية… بطعمٍ لا يُنسى!\nكرات دجاج ذهبية مقرمشة، صُمّمت لتكون تحيةً تليق بالأسطورة، وتخليدًا لمسيرته الكروية الاستثنائية.\n\n👑 ميسي صنع التاريخ بالملاعب… ومستر ريزو يحتفل بالتاريخ على طريقته!\n\nمستر ريزو | الطعم العراقي بروحٍ عالمية 💚",
+     "cat": "المقبلات الحارة"
+    },
+    {
+     "title": "بركر لحم كلاسك",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/d9cd14fed8.webp",
+     "desc": "شريحة لحم 100غ، خس، طماطة، صوص، فنكر،",
+     "cat": "البركر"
+    },
+    {
+     "title": "وجبة كنتاكي 2 قطعة",
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/7556c59860.webp",
+     "desc": "تُقدم مع الكولسلو، الصوصات، البيبسي، الصمون والبطاطا المتبلة",
+     "cat": "وجبات كنتاكي وستربس"
+    },
+    {
+     "title": "طبق ثنائي",
+     "price": 2000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/7df7a4a204.webp",
+     "desc": "",
+     "cat": "المقبلات الباردة"
+    },
+    {
+     "title": "ريزو صلصلة مستر",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/42d3397f58.webp",
+     "desc": "رز اصفر ـ قطع الدجاج المقرمش ـ صلصة مستر ريزو الشهية",
+     "cat": "الريزو"
+    },
+    {
+     "title": "قدح فنكر متبل",
+     "price": 1500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/94d0764545.webp",
+     "desc": "",
+     "cat": "المقبلات الحارة"
+    },
+    {
+     "title": "تشيز بركر لحم",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/ebdd1c834c.webp",
+     "desc": "شريحة لحم 100غ، خس، طماطة، صوص، جبن شرائح، جبن شيدر، يُقدم بصمون البطاطا ولحوم عراقية فريش",
+     "cat": "البركر"
+    },
+    {
+     "title": "ريزو اور",
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/012fc87a41.webp",
+     "desc": "رز مندي مدخن - قطع الدجاج المقرمش صلصله كلاسيكيه مختلفه",
+     "cat": "الريزو"
+    },
+    {
+     "title": "صاج ايطالي دجاج",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/5873478b8e.webp",
+     "desc": "شرحات شاورما الدجاج الملفوفه بالعجينه مع الصوص المميز وجبنه الموزريلا",
+     "cat": "الصاج"
+    },
+    {
+     "title": "باستا نابولي چكن",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/b06aeef81d.webp",
+     "desc": "تحتوي على معكرونة وشرحات الدجاج والفلفل الرومي وجبنه البرميزان المعتقه وصوص الباستا الايطالي.",
+     "cat": "الباستا"
+    },
+    {
+     "title": "زنجر",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/dce9879dae.webp",
+     "desc": "قطع ستربس، خس، صوص، جبن",
+     "cat": "السناك"
+    },
+    {
+     "title": "وجبة كنتاكي 3 قطع",
+     "price": 7500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/50cd57f3a2.webp",
+     "desc": "تُقدم مع الكولسلو، الصوصات، البيبسي، الصمون والبطاطا المتبلة",
+     "cat": "وجبات كنتاكي وستربس"
+    },
+    {
+     "title": "بيتزا شاورما دجاج",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/550f44d223.webp",
+     "desc": "",
+     "cat": "البيتزا"
+    },
+    {
+     "title": "مستر مندي مشاركة",
+     "price": 17000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/a37905e56f.webp",
+     "desc": "6قطع من الدجاج العراقي المقرمش المتبل بتتبيله المندي اليمنيه مع1kg رز مدخن وصوص المندي ودقوس والصمون والفلفل الحلو",
+     "cat": "المندي"
+    },
+    {
+     "title": "وجبة كنتاكي 5 قطع",
+     "price": 12000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/500190f6ee.webp",
+     "desc": "تُقدم مع الكولسلو، الصوصات، البيبسي، الصمون والبطاطا المتبلة",
+     "cat": "وجبات كنتاكي وستربس"
+    },
+    {
+     "title": "مطافي",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/ee9075bf29.webp",
+     "desc": "قطع ستربس، خس، صوص سبايسي، جبن هلبينو",
+     "cat": "السناك"
+    },
+    {
+     "title": "بيتزا مشكل",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/de99671b8e.webp",
+     "desc": "",
+     "cat": "البيتزا"
+    },
+    {
+     "title": "مشروم بركر",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/555688d8d9.webp",
+     "desc": "شريحة لحم 100غ، خس، طماطة، صوص، صلصة الفطر بالكريمة والجبن، يُقدم بصمون البطاطا ولحوم عراقية فريش",
+     "cat": "البركر"
+    },
+    {
+     "title": "هوت دوغ",
+     "price": 3500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/3906d907d2.webp",
+     "desc": "صوصج بقري. خس، بطاطا اصابع،صوص",
+     "cat": "السناك"
+    },
+    {
+     "title": "بركر لحم ايام زمان",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/1dfe314cf1.webp",
+     "desc": "شريحة لحم 100غ، طماطة، صاص عراقي، بطاطا، يُقدم بصمون البطاطا ولحوم عراقية فريش",
+     "cat": "البركر"
+    },
+    {
+     "title": "وجبة كنتاكي 10 قطع عائلية",
+     "price": 22000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/a2e46477ee.webp",
+     "desc": "تُقدم مع الكولسلو، الصوصات، البيبسي، الصمون والبطاطا المتبلة",
+     "cat": "وجبات كنتاكي وستربس"
+    },
+    {
+     "title": "ريزو مدخن",
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/89aa256f34.webp",
+     "desc": "رز مندي مدخن - قطع الدجاج المقرمش صلصله مدخن الرهيب",
+     "cat": "الريزو"
+    },
+    {
+     "title": "اكسترا هوت دوغ",
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/aecaed66e3.webp",
+     "desc": "دبل صوصج بقريx2، خس، بطاطااصابع، صوص، جبن",
+     "cat": "السناك"
+    },
+    {
+     "title": "سموك بركر",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/3ed21cf0b4.webp",
+     "desc": "شريحة لحم 100غ، خس، طماطة، مخلل، جبن، صوص باربيكيو، يُقدم بصمون البطاطا ولحوم عراقية فريش",
+     "cat": "البركر"
+    },
+    {
+     "title": "ريزو سبايسي",
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/bf813d3036.webp",
+     "desc": "رز اصفر - قطع الدجاج المقرمش - صلصه السبايسي الحار",
+     "cat": "الريزو"
+    },
+    {
+     "title": "ريزو اعشاب",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/d2f681e499.webp",
+     "desc": "رز اصفر - قطع الدجاج المقرمش - صلصه اعشاب الطبيعيه",
+     "cat": "الريزو"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "صاج ايطالي لحم",
+     "orig": 6000,
+     "price": 3250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/e6689fbd78.webp",
+     "desc": "شرحات شاورما اللحم الملفوفه بالعجينه مع الصوص المميز وجبنه الموزريلا",
+     "qty": 4,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 68
+    },
+    {
+     "title": "مستر مندي",
+     "orig": 7000,
+     "price": 3500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/8112c64db6.webp",
+     "desc": "2قطعه من الدجاج العراقي المقرمش المتبل بتتبيله المندي اليمنيه مع 400g رز مدخن وصوص المندي ودقوس والصمون والفلفل الحلو",
+     "qty": 7,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 27
+    },
+    {
+     "title": "ميسي بول",
+     "orig": 2000,
+     "price": 750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/a29a77f292.webp",
+     "desc": "✨ جديد مستر ريزو | MESSI BALL ⚽🏆\n\nميسي بول\n💰 بـ 2,000 دينار فقط!\n\nوُلد في مدينة روساريو، وصنع مجدًا كرويًا تُوِّج بـ 8 كرات ذهبية، ليصبح أسطورةً لن تتكرر بسهولة…\n\nواليوم، يخلّد مستر ريزو إرث الأسطورة ليونيل ميسي بطريقته الخاصة! 🇦🇷\n\n⚽ 8 كرات ذهبية… بطعمٍ لا يُنسى!\nكرات دجاج ذهبية مقرمشة، صُمّمت لتكون تحيةً تليق بالأسطورة، وتخليدًا لمسيرته الكروية الاستثنائية.\n\n👑 ميسي صنع التاريخ بالملاعب… ومستر ريزو يحتفل بالتاريخ على طريقته!\n\nمستر ريزو | الطعم العراقي بروحٍ عالمية 💚",
+     "qty": 6,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 64
+    },
+    {
+     "title": "صندوق رواجع مستر ريزو",
+     "orig": 18000,
+     "price": 6250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/rizoo/hero1.webp",
+     "desc": "تشكيلة من وجبات مستر ريزو اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 18,000 دينار.",
+     "qty": 4,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 25
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "ctr",
+    "name": "چتر چكن",
+    "area": "بغداد - البنوك",
+    "cuisine": "فروج وبروستد",
+    "phone": "07833366624",
+    "ig": "chitir_chicken_iraq",
+    "followers": 148000,
+    "rating": 4.6,
+    "rc": 1290,
+    "sponsored": true,
+    "about": "چتر چكن للوجبات السريعة — ريزو، كنتاكي، بيتزا وبرگر بلحم عراقي 100%.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/b8569cec6e.webp",
+    "promoText": "كنتاكي وستربس عائلي — قرمشة چتر",
+    "owner": "07000001101"
+   },
+   "menu": [
+    {
+     "title": "ريزو چتر فاملي",
+     "price": 17000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/5028838874.webp",
+     "desc": "عائلي",
+     "cat": "الريزو"
+    },
+    {
+     "title": "ريزو دجاج",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/b33a0c6854.webp",
+     "desc": "",
+     "cat": "الريزو"
+    },
+    {
+     "title": "ريزو مدخن",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/a2338aa492.webp",
+     "desc": "",
+     "cat": "الريزو"
+    },
+    {
+     "title": "ريزو سبايسي",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/8cc00bbeb5.webp",
+     "desc": "",
+     "cat": "الريزو"
+    },
+    {
+     "title": "ستربس عائلي — 10 قطع",
+     "price": 19500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/b8569cec6e.webp",
+     "desc": "",
+     "cat": "المقرمشات"
+    },
+    {
+     "title": "كنتاكي عائلي — 10 قطع",
+     "price": 25000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/568f99d07f.webp",
+     "desc": "",
+     "cat": "المقرمشات"
+    },
+    {
+     "title": "ستربس — 5 قطع",
+     "price": 11000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/a37e5e9364.webp",
+     "desc": "",
+     "cat": "المقرمشات"
+    },
+    {
+     "title": "كنتاكي — 8 قطع",
+     "price": 21000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/3ab7d73c5a.webp",
+     "desc": "",
+     "cat": "المقرمشات"
+    },
+    {
+     "title": "بيتزا الفصول الأربعة",
+     "price": 13000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/37cebc1c76.webp",
+     "desc": "وسط 13,000، كبير 15,000",
+     "cat": "البيتزا"
+    },
+    {
+     "title": "بيتزا كرسبي چتر",
+     "price": 16000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/d8165daad7.webp",
+     "desc": "",
+     "cat": "البيتزا"
+    },
+    {
+     "title": "بيتزا جيتروس",
+     "price": 12000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/ddfae92a97.webp",
+     "desc": "",
+     "cat": "البيتزا"
+    },
+    {
+     "title": "بيتزا چتر چكن",
+     "price": 16000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/1e7bab488c.webp",
+     "desc": "محشية الأطراف جبن",
+     "cat": "البيتزا"
+    },
+    {
+     "title": "كلاسك بركر",
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/45bb81bb13.webp",
+     "desc": "لحم عراقي 100% — السندويش 5,500، وجبة 7,500",
+     "cat": "البرغر"
+    },
+    {
+     "title": "بك يامي بركر",
+     "price": 9000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/cd2a4c2358.webp",
+     "desc": "لحم عراقي 100% · 200 غرام — السندويش 9,000، وجبة 11,000",
+     "cat": "البرغر"
+    },
+    {
+     "title": "بركر دجاج",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/ea29027e49.webp",
+     "desc": "السندويش 5,000، وجبة 7,000",
+     "cat": "البرغر"
+    },
+    {
+     "title": "سويس مشروم بركر",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/7fa8d57721.webp",
+     "desc": "لحم عراقي 100% — السندويش 6,000، وجبة 8,000",
+     "cat": "البرغر"
+    },
+    {
+     "title": "بركر دونر لحم",
+     "price": 7500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/8135147f66.webp",
+     "desc": "لحم عراقي 100% — السندويش 7,500، وجبة 9,500",
+     "cat": "البرغر"
+    },
+    {
+     "title": "صاج شاورما لحم",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/da4ca2f077.webp",
+     "desc": "ساندويش 6,000، وجبة 8,000",
+     "cat": "الصاج"
+    },
+    {
+     "title": "صاج شاورما دجاج",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/2c4eaef6f5.webp",
+     "desc": "ساندويش 4,000، وجبة 6,000",
+     "cat": "الصاج"
+    },
+    {
+     "title": "صاج إيطالي لحم",
+     "price": 9000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/7395f2f2b5.webp",
+     "desc": "",
+     "cat": "الصاج"
+    },
+    {
+     "title": "فلادلفيا لحم",
+     "price": 8000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/5938bc90b0.webp",
+     "desc": "ساندويش 8,000، وجبة 10,000",
+     "cat": "السندويشات"
+    },
+    {
+     "title": "فلر",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/4e05ceeb43.webp",
+     "desc": "ساندويش 6,000، وجبة 8,000",
+     "cat": "السندويشات"
+    },
+    {
+     "title": "كومبير لحم",
+     "price": 8000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/4d7abd4519.webp",
+     "desc": "",
+     "cat": "أطباق چتر"
+    },
+    {
+     "title": "كومبير دجاج",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/869e4e1e07.webp",
+     "desc": "",
+     "cat": "أطباق چتر"
+    },
+    {
+     "title": "كومبير مقبلات",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/3daea662fa.webp",
+     "desc": "",
+     "cat": "أطباق چتر"
+    },
+    {
+     "title": "لغم بركر لحم",
+     "price": 13000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/e3aba10614.webp",
+     "desc": "",
+     "cat": "أطباق چتر"
+    },
+    {
+     "title": "فراندا باستا",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/50d53a6d05.webp",
+     "desc": "دجاج 7,000، لحم 8,000",
+     "cat": "الباستا"
+    },
+    {
+     "title": "جيتروس فرايز",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/aa7d5c33cb.webp",
+     "desc": "",
+     "cat": "الفرايز"
+    },
+    {
+     "title": "كورن سويت فرايز",
+     "price": 3500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/86238a5d79.webp",
+     "desc": "",
+     "cat": "الفرايز"
+    },
+    {
+     "title": "فنكر بالجبن",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/a20f4c9a9c.webp",
+     "desc": "",
+     "cat": "الفرايز"
+    },
+    {
+     "title": "مني ستربس أطفال",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/9f5756d447.webp",
+     "desc": "",
+     "cat": "وجبات الأطفال"
+    },
+    {
+     "title": "المقبلات",
+     "price": 2500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/4d1d5dc92d.webp",
+     "desc": "صغير 2,500، وسط 4,000، كبير 6,000",
+     "cat": "المقبلات"
+    },
+    {
+     "title": "ستيك دجاج",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/999ec5fcd6.webp",
+     "desc": "رز مبزول، صدر دجاج مشوي، لبن، خضار، بروكلي — متوفر حالياً للطلب من فرع البنوك المركزي فقط.",
+     "cat": "چتر فت | الدايت"
+    },
+    {
+     "title": "وجبة دايت بيف",
+     "price": 8000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/41685bc6df.webp",
+     "desc": "رز مبزول، شرائح لحم عراقي، صلصة چتر بالفطر، خضار، بروكلي، بطاطا مهروسة — متوفر حالياً للطلب من فرع البنوك المركزي فقط.",
+     "cat": "چتر فت | الدايت"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "ريزو چتر فاملي",
+     "orig": 17000,
+     "price": 9250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/5028838874.webp",
+     "desc": "عائلي",
+     "qty": 6,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 22
+    },
+    {
+     "title": "كنتاكي عائلي — 10 قطع",
+     "orig": 25000,
+     "price": 12500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/568f99d07f.webp",
+     "desc": "وجبة طازجة من آخر اليوم بنفس الجودة وبسعر أقل.",
+     "qty": 2,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 71
+    },
+    {
+     "title": "بك يامي بركر",
+     "orig": 9000,
+     "price": 3500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/cd2a4c2358.webp",
+     "desc": "لحم عراقي 100% · 200 غرام — السندويش 9,000، وجبة 11,000",
+     "qty": 2,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 29
+    },
+    {
+     "title": "صندوق رواجع چتر چكن",
+     "orig": 20000,
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/ctr/568f99d07f.webp",
+     "desc": "تشكيلة من وجبات چتر چكن اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 20,000 دينار.",
+     "qty": 4,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 72
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "laflamme",
+    "name": "لافلام",
+    "area": "بغداد - الجادرية قرب الجسر المعلق",
+    "cuisine": "مشاوي",
+    "phone": "07772373755",
+    "ig": "laflamme_iq",
+    "followers": 171000,
+    "rating": 4.8,
+    "rc": 964,
+    "sponsored": true,
+    "about": "مطعم وكافيه لافلام — نستقبلكم على مدار 24 ساعة. مشاوي، مطبخ عربي وغربي، ستيك وبيتزا.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/b1.webp",
+    "promoText": "سيت منيو الفطور من لافلام — صباح يجمع كل النكهات الحلوة",
+    "owner": "07000001102"
+   },
+   "menu": [
+    {
+     "title": "حساء العدس",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/0872523ed3.webp",
+     "desc": "",
+     "cat": "الحساء"
+    },
+    {
+     "title": "سلطة تولوم",
+     "price": 15000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/7ab727f9ae.webp",
+     "desc": "",
+     "cat": "سلطات"
+    },
+    {
+     "title": "سلطة جرجير و شمندر",
+     "price": 9500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/24603bd587.webp",
+     "desc": "",
+     "cat": "سلطات"
+    },
+    {
+     "title": "حمص",
+     "price": 5750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/bae5f3d217.webp",
+     "desc": "",
+     "cat": "مقبلات"
+    },
+    {
+     "title": "جي كفتة",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/9cf6b632d3.webp",
+     "desc": "",
+     "cat": "مقبلات"
+    },
+    {
+     "title": "كبدة",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/8d4b15faee.webp",
+     "desc": "",
+     "cat": "مقبلات ساخنة"
+    },
+    {
+     "title": "حمص باللحم",
+     "price": 12000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/6328faac05.webp",
+     "desc": "",
+     "cat": "مقبلات ساخنة"
+    },
+    {
+     "title": "كبة محشية",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/00e9f492bf.webp",
+     "desc": "",
+     "cat": "مقبلات ساخنة"
+    },
+    {
+     "title": "كبسة دجاج",
+     "price": 22000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/199d92d7fe.webp",
+     "desc": "",
+     "cat": "مطبخ عربي"
+    },
+    {
+     "title": "كبسة لحم",
+     "price": 27000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/faadd0b7fa.webp",
+     "desc": "",
+     "cat": "مطبخ عربي"
+    },
+    {
+     "title": "مقلوبة بالدجاج",
+     "price": 22000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/9a2cfb920e.webp",
+     "desc": "",
+     "cat": "مطبخ عربي"
+    },
+    {
+     "title": "مقلوبة باللحم",
+     "price": 27000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/a0ee71c870.webp",
+     "desc": "",
+     "cat": "مطبخ عربي"
+    },
+    {
+     "title": "كوردون بلو لحم",
+     "price": 28000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/946d087fcd.webp",
+     "desc": "",
+     "cat": "اطباق غربية"
+    },
+    {
+     "title": "كوردون بلو دجاج",
+     "price": 24000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/59f5f64f15.webp",
+     "desc": "",
+     "cat": "اطباق غربية"
+    },
+    {
+     "title": "فاهيتا لحم",
+     "price": 24000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/dc07e4bcfe.webp",
+     "desc": "",
+     "cat": "اطباق غربية"
+    },
+    {
+     "title": "كباب أورفا",
+     "price": 22000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/9c0c663340.webp",
+     "desc": "",
+     "cat": "شواية"
+    },
+    {
+     "title": "كباب أضنة",
+     "price": 22000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/a69252b177.webp",
+     "desc": "",
+     "cat": "شواية"
+    },
+    {
+     "title": "كباب فستق",
+     "price": 23000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/be067d0dc3.webp",
+     "desc": "",
+     "cat": "شواية"
+    },
+    {
+     "title": "كباب باذنجان",
+     "price": 23000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/b14b85e0af.webp",
+     "desc": "",
+     "cat": "شواية"
+    },
+    {
+     "title": "كباب ازمرلي",
+     "price": 21000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/c8d7dfb5f3.webp",
+     "desc": "",
+     "cat": "شواية"
+    },
+    {
+     "title": "إسكندر لحم",
+     "price": 26000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/ed0a94fb4f.webp",
+     "desc": "",
+     "cat": "شاورما"
+    },
+    {
+     "title": "اسكندر دجاج",
+     "price": 22000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/4ef8708f11.webp",
+     "desc": "",
+     "cat": "شاورما"
+    },
+    {
+     "title": "شاورما لحم",
+     "price": 23000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/97de903dd1.webp",
+     "desc": "",
+     "cat": "شاورما"
+    },
+    {
+     "title": "بيني أرابياتا",
+     "price": 15000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/167a607580.webp",
+     "desc": "",
+     "cat": "باستا"
+    },
+    {
+     "title": "باستا بيستو",
+     "price": 16000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/7b9d7d857b.webp",
+     "desc": "",
+     "cat": "باستا"
+    },
+    {
+     "title": "سلايدر لحم",
+     "price": 20000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/bf1b5e30c2.webp",
+     "desc": "",
+     "cat": "البرغر"
+    },
+    {
+     "title": "كلاسك برجر",
+     "price": 14000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/22b1e53b1c.webp",
+     "desc": "",
+     "cat": "البرغر"
+    },
+    {
+     "title": "بيتزا شاورما دجاج",
+     "price": 18000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/4a0047bfef.webp",
+     "desc": "",
+     "cat": "بيتزا"
+    },
+    {
+     "title": "بيتزا مارغريتا",
+     "price": 15000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/86b757c3c7.webp",
+     "desc": "",
+     "cat": "بيتزا"
+    },
+    {
+     "title": "بيتزا لافلام",
+     "price": 17000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/fdbd2b4e5e.webp",
+     "desc": "",
+     "cat": "بيتزا"
+    },
+    {
+     "title": "بيدا جبن",
+     "price": 13000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/8d87319c53.webp",
+     "desc": "",
+     "cat": "بيدا"
+    },
+    {
+     "title": "ريب آي",
+     "price": 69000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/4dbeed7588.webp",
+     "desc": "",
+     "cat": "ستيك"
+    },
+    {
+     "title": "توماهوك",
+     "price": 79000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/a8aa04ec4d.webp",
+     "desc": "",
+     "cat": "ستيك"
+    },
+    {
+     "title": "فش اند جبس",
+     "price": 22000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/57ca2b46e6.webp",
+     "desc": "",
+     "cat": "مأكولات بحرية"
+    },
+    {
+     "title": "بيتزا اطفال",
+     "price": 11000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/c7baf04af5.webp",
+     "desc": "",
+     "cat": "طعام الأطفال"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "كوردون بلو لحم",
+     "orig": 28000,
+     "price": 15500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/946d087fcd.webp",
+     "desc": "وجبة طازجة من آخر اليوم بنفس الجودة وبسعر أقل.",
+     "qty": 2,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 33
+    },
+    {
+     "title": "كباب باذنجان",
+     "orig": 23000,
+     "price": 11500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/b14b85e0af.webp",
+     "desc": "وجبة طازجة من آخر اليوم بنفس الجودة وبسعر أقل.",
+     "qty": 3,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 98
+    },
+    {
+     "title": "سلايدر لحم",
+     "orig": 20000,
+     "price": 8000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/bf1b5e30c2.webp",
+     "desc": "وجبة طازجة من آخر اليوم بنفس الجودة وبسعر أقل.",
+     "qty": 6,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 91
+    },
+    {
+     "title": "صندوق رواجع لافلام",
+     "orig": 30000,
+     "price": 10500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/laflamme/b2.webp",
+     "desc": "تشكيلة من وجبات لافلام اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 30,000 دينار.",
+     "qty": 4,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 68
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "cap",
+    "name": "كاب CAP",
+    "area": "بغداد - زيونة قرب دريم سيتي مول",
+    "cuisine": "برگر",
+    "phone": "07818433399",
+    "ig": "eat.cap",
+    "followers": 36700,
+    "rating": 4.8,
+    "rc": 402,
+    "open": [
+     660,
+     120
+    ],
+    "about": "a burger without a cheese like a hug without a squeeze — ستريت فود من 11 الصبح لحد 2 بالليل.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/banner1.webp",
+    "promoText": "سموكي بيف الجديد — جرّبه اليوم",
+    "owner": "07000001103"
+   },
+   "menu": [
+    {
+     "title": "تاكو برگر Taco",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/5693b61f72.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "أوكلاهوما Oklahoma",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/410f4f57d5.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "أولدي Oldie",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/09c6c25d4a.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "هلابينو Jalapeño",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/4c0a35c360.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "كلاسك Classic",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/e4e47e6d17.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "تشيزي Cheesy",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/096e77d60e.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "سموكي بيف Smoky Beef",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/95db41c669.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "التاسع والعشرين 29Th",
+     "price": 7500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/67c1698c23.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "ماك آند بيف Mac’N Beef",
+     "price": 7500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/f29e3f8143.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "ترفل Truffle",
+     "price": 7500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/4f5ef7ab5d.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "روكي Rookie",
+     "price": 8000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/6c128adb29.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "أو جي Og",
+     "price": 12000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/63526c99a1.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "6×6 6X6",
+     "price": 18000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/2e35c13966.webp",
+     "desc": "",
+     "cat": "برگر لحم"
+    },
+    {
+     "title": "تشيك Chik",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/7a132a701d.webp",
+     "desc": "",
+     "cat": "برگر دجاج"
+    },
+    {
+     "title": "سبايسي كرسبي تشكن Spicy Crispy Chicken",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/1eecc4b339.webp",
+     "desc": "",
+     "cat": "برگر دجاج"
+    },
+    {
+     "title": "دوريتوس تشيك Doritos Chick",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/f2af55e2ab.webp",
+     "desc": "",
+     "cat": "برگر دجاج"
+    },
+    {
+     "title": "بافلو تشيك Buffalo Chick",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/97b8f41a67.webp",
+     "desc": "",
+     "cat": "برگر دجاج"
+    },
+    {
+     "title": "مابل تشيك Maple Chick",
+     "price": 7500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/f9425cfb81.webp",
+     "desc": "",
+     "cat": "برگر دجاج"
+    },
+    {
+     "title": "فيلي ستيك Philly",
+     "price": 8000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/abb9c17cae.webp",
+     "desc": "",
+     "cat": "جانبيات"
+    },
+    {
+     "title": "تشكن فيلي Chicken Philly",
+     "price": 7500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/04817cbb4c.webp",
+     "desc": "",
+     "cat": "جانبيات"
+    },
+    {
+     "title": "هوت دوغ أوريجنال Original Hot Dog",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/043876031b.webp",
+     "desc": "",
+     "cat": "جانبيات"
+    },
+    {
+     "title": "تشيز بومب Cheese Bomb",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/f1cdef561b.webp",
+     "desc": "",
+     "cat": "جانبيات"
+    },
+    {
+     "title": "حلقات بصل",
+     "price": 3500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/d6d860f711.webp",
+     "desc": "",
+     "cat": "جانبيات"
+    },
+    {
+     "title": "تشيز فرايز",
+     "price": 3500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/55a322fc2e.webp",
+     "desc": "",
+     "cat": "جانبيات"
+    },
+    {
+     "title": "لودد فرايز Loaded Fries",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/bd4ca12088.webp",
+     "desc": "",
+     "cat": "جانبيات"
+    },
+    {
+     "title": "ديناميت فرايز Dynamite Fries",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/c387803729.webp",
+     "desc": "",
+     "cat": "جانبيات"
+    },
+    {
+     "title": "بتر تشكن بول Butter Chicken",
+     "price": 7500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/76e221b843.webp",
+     "desc": "",
+     "cat": "جانبيات"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "تشيزي Cheesy",
+     "orig": 7000,
+     "price": 3750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/096e77d60e.webp",
+     "desc": "وجبة طازجة من آخر اليوم بنفس الجودة وبسعر أقل.",
+     "qty": 2,
+     "label": "باقي ساعة",
+     "window": "11–12 م",
+     "box": false,
+     "week": 23
+    },
+    {
+     "title": "أولدي Oldie",
+     "orig": 6500,
+     "price": 3250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/09c6c25d4a.webp",
+     "desc": "وجبة طازجة من آخر اليوم بنفس الجودة وبسعر أقل.",
+     "qty": 6,
+     "label": "باقي ساعة",
+     "window": "11–12 م",
+     "box": false,
+     "week": 55
+    },
+    {
+     "title": "دوريتوس تشيك Doritos Chick",
+     "orig": 7000,
+     "price": 2750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/f2af55e2ab.webp",
+     "desc": "وجبة طازجة من آخر اليوم بنفس الجودة وبسعر أقل.",
+     "qty": 5,
+     "label": "باقي ساعة",
+     "window": "11–12 م",
+     "box": false,
+     "week": 87
+    },
+    {
+     "title": "صندوق رواجع كاب CAP",
+     "orig": 16000,
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/cap/banner2.webp",
+     "desc": "تشكيلة من وجبات كاب CAP اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 16,000 دينار.",
+     "qty": 2,
+     "label": "باقي ساعتين",
+     "window": "11–12 م",
+     "box": true,
+     "week": 91
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "lulu",
+    "name": "لولوز گاردن Lulu's Garden",
+    "area": "بغداد - المنصور، شارع أبو جعفر المنصور",
+    "cuisine": "بيتزا",
+    "phone": "07765653535",
+    "ig": "lulusgarden.iraq",
+    "followers": 7966,
+    "rating": 4.7,
+    "rc": 233,
+    "open": [
+     720,
+     180
+    ],
+    "about": "Living the magic of secret gardens — ريستو كافيه عالمي بدون كحول، من عمّان لبغداد.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/28b7d6dba7.webp",
+    "promoText": "بيتزا، باستا وحلويات بأجواء الحديقة السرية",
+    "owner": "07000001104"
+   },
+   "menu": [
+    {
+     "title": "شوربة العدس",
+     "price": 4750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/1af291ed43.webp",
+     "desc": "",
+     "cat": "الشوربات"
+    },
+    {
+     "title": "تبولة",
+     "price": 8750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/180208c940.webp",
+     "desc": "",
+     "cat": "السلطات"
+    },
+    {
+     "title": "فتوش",
+     "price": 9750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/3adee92d07.webp",
+     "desc": "",
+     "cat": "السلطات"
+    },
+    {
+     "title": "صحن خضار",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/778c2d11a9.webp",
+     "desc": "",
+     "cat": "المقبلات الباردة"
+    },
+    {
+     "title": "صحن مخللات",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/6c2ac342e5.webp",
+     "desc": "",
+     "cat": "المقبلات الباردة"
+    },
+    {
+     "title": "حمص",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/0798bee59f.webp",
+     "desc": "",
+     "cat": "المقبلات الباردة"
+    },
+    {
+     "title": "بطاطس مقلية",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/e82617fe17.webp",
+     "desc": "",
+     "cat": "المقبلات الساخنة"
+    },
+    {
+     "title": "بطاطا ودجز",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/adb7a06665.webp",
+     "desc": "",
+     "cat": "المقبلات الساخنة"
+    },
+    {
+     "title": "بطاطا كيرلي",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/0a60fea776.webp",
+     "desc": "",
+     "cat": "المقبلات الساخنة"
+    },
+    {
+     "title": "بينا أرابياتا",
+     "price": 14250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/09151b7503.webp",
+     "desc": "",
+     "cat": "معكرونة"
+    },
+    {
+     "title": "لينجويني أجليو",
+     "price": 14250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/aeed9edba8.webp",
+     "desc": "",
+     "cat": "معكرونة"
+    },
+    {
+     "title": "فيتوتشيني",
+     "price": 15000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/4905959cce.webp",
+     "desc": "",
+     "cat": "معكرونة"
+    },
+    {
+     "title": "مارغريتا",
+     "price": 14750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/2a13573524.webp",
+     "desc": "",
+     "cat": "بيتزا"
+    },
+    {
+     "title": "ببروني",
+     "price": 16000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/28b7d6dba7.webp",
+     "desc": "",
+     "cat": "بيتزا"
+    },
+    {
+     "title": "بولو الفونجي",
+     "price": 19750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/1e0b1b1527.webp",
+     "desc": "",
+     "cat": "بيتزا"
+    },
+    {
+     "title": "راب حلوم",
+     "price": 14000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/47aa979e01.webp",
+     "desc": "",
+     "cat": "ساندويش راب"
+    },
+    {
+     "title": "ماكسيكان تاكوز",
+     "price": 15750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/a0248b6a54.webp",
+     "desc": "",
+     "cat": "ساندويش راب"
+    },
+    {
+     "title": "بافلو راب",
+     "price": 16250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/948459029d.webp",
+     "desc": "",
+     "cat": "ساندويش راب"
+    },
+    {
+     "title": "سلايدر تشيكن",
+     "price": 15000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/c4af509c39.webp",
+     "desc": "",
+     "cat": "برجر وسلايدر"
+    },
+    {
+     "title": "لولو كرنشي تشيكن",
+     "price": 17750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/761a1e9002.webp",
+     "desc": "",
+     "cat": "برجر وسلايدر"
+    },
+    {
+     "title": "بيف سلايدر برجر",
+     "price": 17750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/f50a6fa1ba.webp",
+     "desc": "",
+     "cat": "برجر وسلايدر"
+    },
+    {
+     "title": "تشيكن كاري",
+     "price": 20000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/2024fabe55.webp",
+     "desc": "",
+     "cat": "الطبق الرئيسي"
+    },
+    {
+     "title": "صدر الدجاج المشوي",
+     "price": 21750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/2f036b86d7.webp",
+     "desc": "",
+     "cat": "الطبق الرئيسي"
+    },
+    {
+     "title": "فش & شبس",
+     "price": 21500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/e4cee701f7.webp",
+     "desc": "",
+     "cat": "الطبق الرئيسي"
+    },
+    {
+     "title": "جريل تشيكن بريست",
+     "price": 21750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/9d7eeb71d4.webp",
+     "desc": "",
+     "cat": "هيلثي منيو"
+    },
+    {
+     "title": "سالمون مشوي",
+     "price": 30000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/7f4077bec2.webp",
+     "desc": "",
+     "cat": "هيلثي منيو"
+    },
+    {
+     "title": "جريل فيليه تندرليون",
+     "price": 35000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/0442b51fe9.webp",
+     "desc": "",
+     "cat": "هيلثي منيو"
+    },
+    {
+     "title": "تيراميسو",
+     "price": 13500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/7c7ff053d9.webp",
+     "desc": "",
+     "cat": "الحلويات"
+    },
+    {
+     "title": "دبي بيستاشيو",
+     "price": 13750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/e6c4668eff.webp",
+     "desc": "",
+     "cat": "الحلويات"
+    },
+    {
+     "title": "ام علي",
+     "price": 11000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/313ef80f82.webp",
+     "desc": "",
+     "cat": "الحلويات"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "مارغريتا",
+     "orig": 14750,
+     "price": 8000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/2a13573524.webp",
+     "desc": "وجبة طازجة من آخر اليوم بنفس الجودة وبسعر أقل.",
+     "qty": 4,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 122
+    },
+    {
+     "title": "سلايدر تشيكن",
+     "orig": 15000,
+     "price": 7500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/c4af509c39.webp",
+     "desc": "وجبة طازجة من آخر اليوم بنفس الجودة وبسعر أقل.",
+     "qty": 7,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 31
+    },
+    {
+     "title": "تيراميسو",
+     "orig": 13500,
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/7c7ff053d9.webp",
+     "desc": "وجبة طازجة من آخر اليوم بنفس الجودة وبسعر أقل.",
+     "qty": 6,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 99
+    },
+    {
+     "title": "صندوق رواجع لولوز گاردن Lulu's Garden",
+     "orig": 35000,
+     "price": 12250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/lulu/09151b7503.webp",
+     "desc": "تشكيلة من وجبات لولوز گاردن Lulu's Garden اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 35,000 دينار.",
+     "qty": 2,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 65
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "r360",
+    "name": "مطعم 360",
+    "area": "بغداد",
+    "cuisine": "برگر",
+    "phone": "6465",
+    "ig": "360restaurant.baghdad",
+    "followers": 55000,
+    "rating": 4.6,
+    "rc": 744,
+    "about": "وجبات سريعة بطعم يستاهل التجربة — 13 فرع في بغداد والبصرة والناصرية والنجف.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/p1.webp",
+    "promoText": "ريزو عادي — ثلاث نكهات من الريزو بس بـ 360",
+    "owner": "07000001105"
+   },
+   "menu": [
+    {
+     "title": "ريزو عادي",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/rizo.webp",
+     "desc": "رز متبّل ودجاج مقرمش بصوص الريزو الكلاسيكي.",
+     "cat": ""
+    },
+    {
+     "title": "ريزو بالجبن",
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/cheesy.webp",
+     "desc": "الريزو مع صوص جبن يضيف نكهة ثانية.",
+     "cat": ""
+    },
+    {
+     "title": "ريزو مكس",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/rizomix.webp",
+     "desc": "صوص الريزو وصوص الجبن بوجبة وحدة.",
+     "cat": ""
+    },
+    {
+     "title": "زنگر",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/zinger.webp",
+     "desc": "قطع دجاج متبلة مقرمشة، مخلل، خس، شرائح جبنة، صوص الزنگر والمايونيز.",
+     "cat": ""
+    },
+    {
+     "title": "فاهيتا دجاج",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/fajita.webp",
+     "desc": "صمون ماستر، دجاج متبل مع البصل والفلفل الملون، موزريلا، فطر، ذرة ومايونيز.",
+     "cat": ""
+    },
+    {
+     "title": "ستربس 3 قطع",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/strips.webp",
+     "desc": "صمون عدد 2، ثومية، سلطة ملفوف وفنكر.",
+     "cat": ""
+    },
+    {
+     "title": "ستربس 5 قطع",
+     "price": 8000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/strips.webp",
+     "desc": "صمون عدد 3، ثومية، سلطة ملفوف وفنكر.",
+     "cat": ""
+    },
+    {
+     "title": "برگر لحم لبناني",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/lebanese.webp",
+     "desc": "برگر لحم بنكهة لبنانية مع الجبن.",
+     "cat": ""
+    },
+    {
+     "title": "دبل برگر لحم",
+     "price": 8500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/double.webp",
+     "desc": "طبقتين من اللحم.",
+     "cat": ""
+    },
+    {
+     "title": "بيتزا خضار",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/pizza.webp",
+     "desc": "فلفل أخضر، ذرة، زيتون، فطر، طماطم، بصل وجبن موزريلا.",
+     "cat": ""
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "ريزو عادي",
+     "orig": 5000,
+     "price": 2750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/rizo.webp",
+     "desc": "رز متبّل ودجاج مقرمش بصوص الريزو الكلاسيكي.",
+     "qty": 2,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 109
+    },
+    {
+     "title": "زنگر",
+     "orig": 6000,
+     "price": 3000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/zinger.webp",
+     "desc": "قطع دجاج متبلة مقرمشة، مخلل، خس، شرائح جبنة، صوص الزنگر والمايونيز.",
+     "qty": 2,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 25
+    },
+    {
+     "title": "ستربس 5 قطع",
+     "orig": 8000,
+     "price": 3250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/strips.webp",
+     "desc": "صمون عدد 3، ثومية، سلطة ملفوف وفنكر.",
+     "qty": 6,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 81
+    },
+    {
+     "title": "صندوق رواجع مطعم 360",
+     "orig": 15000,
+     "price": 5250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/r360/p2.webp",
+     "desc": "تشكيلة من وجبات مطعم 360 اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 15,000 دينار.",
+     "qty": 4,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 86
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "88grill",
+    "name": "88 گريل 88 Grill",
+    "area": "بغداد - الكرادة",
+    "cuisine": "برگر",
+    "ig": "88grill.iraq",
+    "followers": 278000,
+    "rating": 4.7,
+    "rc": 2210,
+    "sponsored": true,
+    "about": "Grill Your Mood — برگر حقيقي.. طعم يشوي المزاج. متواجدون في 14 موقعاً بالعراق.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/bf15.webp",
+    "promoText": "عروض بلاك فرايدي — بوكسات برگر وتشكن ببسعر واحد",
+    "owner": "07000001106"
+   },
+   "menu": [
+    {
+     "title": "مشروم برگر",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/p4.webp",
+     "desc": "برگر لحم مدخن، صلصة الفطر بالكريمة، جبن شيدر أمريكي، بصل، مخلل",
+     "cat": "برگر"
+    },
+    {
+     "title": "تشكن فيليه",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/p14.webp",
+     "desc": "قطع دجاج مقرمشة، جبن شيدر أمريكي، خس، مخلل، صوص كرل",
+     "cat": "برگر دجاج"
+    },
+    {
+     "title": "شيتوس بوكس",
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/p3.webp",
+     "desc": "فنكر وقطع دجاج مع شيتوس وصوص الجبن والهلابينو — وسط 5,500 / كبير 7,500",
+     "cat": "بوكسات"
+    },
+    {
+     "title": "برنكلز بوكس",
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/p5.webp",
+     "desc": "فنكر مع برنكلز وصوص الجبن والهلابينو — وسط 5,500 / كبير 7,500",
+     "cat": "بوكسات"
+    },
+    {
+     "title": "تكساس فرايز",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/p11.webp",
+     "desc": "فنكر مع لحم مفروم مدخن وصوص الجبن",
+     "cat": "فنكر"
+    },
+    {
+     "title": "أجنحة باربيكيو",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/p7.webp",
+     "desc": "أجنحة دجاج مقرمشة بصوص الباربيكيو",
+     "cat": "مقبلات"
+    },
+    {
+     "title": "بطاطا ودجز",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/p2.webp",
+     "desc": "بطاطا ودجز مع صوص الجبن",
+     "cat": "فنكر"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "عرض بلاك فرايدي — بوكس العائلة",
+     "orig": 22000,
+     "price": 15000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/bf15.webp",
+     "desc": "مني بوكس شيلوس + مشروم برگر + تشكن فيليه + 2 بيبسي",
+     "qty": 5,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 72
+    },
+    {
+     "title": "عرض بلاك فرايدي — بوكس دوريتوس",
+     "orig": 15000,
+     "price": 10000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/bf10.webp",
+     "desc": "مني بوكس دوريتوس + جيز برگر + 2 بيبسي",
+     "qty": 6,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 117
+    },
+    {
+     "title": "عرض بداية الدوام",
+     "orig": 16000,
+     "price": 10000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/school.webp",
+     "desc": "فلر + هوت دوغ + 2 بيبسي",
+     "qty": 4,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 58
+    },
+    {
+     "title": "مشروم برگر",
+     "orig": 7000,
+     "price": 2750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/p4.webp",
+     "desc": "برگر لحم مدخن، صلصة الفطر بالكريمة، جبن شيدر أمريكي، بصل، مخلل",
+     "qty": 5,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 136
+    },
+    {
+     "title": "تكساس فرايز",
+     "orig": 6000,
+     "price": 3000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/88grill/p11.webp",
+     "desc": "فنكر مع لحم مفروم مدخن وصوص الجبن",
+     "qty": 5,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 56
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "hadees",
+    "name": "هاديز Hadees",
+    "area": "بغداد - شارع فلسطين / الكرادة ساحة الواثق",
+    "cuisine": "فروج وبروستد",
+    "phone": "7733",
+    "ig": "hadeesiraq",
+    "followers": 354000,
+    "rating": 4.8,
+    "rc": 3120,
+    "sponsored": true,
+    "about": "Different Taste | Different Mood — فروع بغداد (شارع فلسطين، الكرادة ساحة الواثق) وكربلاء.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/hadees/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/hadees/p9.webp",
+    "promoText": "خصم 30% على تطبيق مزاجك لأفرع بغداد",
+    "owner": "07000001107"
+   },
+   "menu": [
+    {
+     "title": "كرنشي بايتس",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/hadees/p0.webp",
+     "desc": "قطع دجاج مقرمشة بخلطة هاديز",
+     "cat": "دجاج مقرمش"
+    },
+    {
+     "title": "عرض المشاركة",
+     "price": 10000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/hadees/p7.webp",
+     "desc": "3 قطع كنتاكي + 2 قطع ستربس + فنكر + بيبسي + ثومية + كول سلو + 3 صمون",
+     "cat": "عروض"
+    },
+    {
+     "title": "هوت دوغ بالدوريتوس",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/hadees/p8.webp",
+     "desc": "هوت دوغ بالدوريتوس، بالناجو أو بالبيكن",
+     "cat": "هوت دوغ"
+    },
+    {
+     "title": "هوت دوغ هاديز",
+     "price": 3500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/hadees/p10.webp",
+     "desc": "صوصج بقري مشوي، خردل وكاتشب",
+     "cat": "هوت دوغ"
+    },
+    {
+     "title": "فنكر هاديز",
+     "price": 2000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/hadees/p13.webp",
+     "desc": "بطاطا مقرمشة ذهبية",
+     "cat": "جانبيات"
+    },
+    {
+     "title": "صلصات هاديز",
+     "price": 500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/hadees/p12.webp",
+     "desc": "حرارة مرتفعة، دخان، حلو، ثوم وأكثر",
+     "cat": "جانبيات"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "كرنشي بايتس",
+     "orig": 6500,
+     "price": 3250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/hadees/p0.webp",
+     "desc": "قطع دجاج مقرمشة بخلطة هاديز",
+     "qty": 3,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 107
+    },
+    {
+     "title": "عرض المشاركة",
+     "orig": 10000,
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/hadees/p7.webp",
+     "desc": "3 قطع كنتاكي + 2 قطع ستربس + فنكر + بيبسي + ثومية + كول سلو + 3 صمون",
+     "qty": 3,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 91
+    },
+    {
+     "title": "هوت دوغ بالدوريتوس",
+     "orig": 4500,
+     "price": 1750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/hadees/p8.webp",
+     "desc": "هوت دوغ بالدوريتوس، بالناجو أو بالبيكن",
+     "qty": 4,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 81
+    },
+    {
+     "title": "صندوق رواجع هاديز Hadees",
+     "orig": 15000,
+     "price": 5250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/hadees/p6.webp",
+     "desc": "تشكيلة من وجبات هاديز Hadees اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 15,000 دينار.",
+     "qty": 3,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 111
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "friedz",
+    "name": "فرايدز تشكن Friedz",
+    "area": "بغداد",
+    "cuisine": "فروج وبروستد",
+    "ig": "friedz.iq",
+    "followers": 375000,
+    "rating": 4.7,
+    "rc": 2650,
+    "about": "حدثنا الاسم والشكل وبقينا الأصل — فرايد تشكن صار الآن فرايدز.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/p3.webp",
+    "promoText": "افتتاح فرع جديد مع خصم 25% لمدة 3 أيام",
+    "owner": "07000001108"
+   },
+   "menu": [
+    {
+     "title": "بكت فرايدز 8 قطع",
+     "price": 18000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/p0.webp",
+     "desc": "8 قطع دجاج مقرمش بخلطة فرايدز الأصلية",
+     "cat": "بكت"
+    },
+    {
+     "title": "وجبة مشاركة",
+     "price": 22000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/p5.webp",
+     "desc": "قطع دجاج، فنكر، 3 صوصات وصمون",
+     "cat": "وجبات"
+    },
+    {
+     "title": "بوب كورن تشكن",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/p6.webp",
+     "desc": "قطع دجاج صغيرة مقرمشة",
+     "cat": "مقبلات"
+    },
+    {
+     "title": "زنجر بك لفل",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/p7.webp",
+     "desc": "دبل دجاج مقرمش، جبن شيدر، خس وصوص",
+     "cat": "سندويشات"
+    },
+    {
+     "title": "بكت 12 قطعة",
+     "price": 25000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/p8.webp",
+     "desc": "12 قطعة دجاج للعائلة",
+     "cat": "بكت"
+    },
+    {
+     "title": "كرنشي أونيون رينغز",
+     "price": 3500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/p9.webp",
+     "desc": "حلقات بصل مقرمشة",
+     "cat": "مقبلات"
+    },
+    {
+     "title": "فنكر فرايدز",
+     "price": 2000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/p4.webp",
+     "desc": "بطاطا ذهبية مقرمشة",
+     "cat": "جانبيات"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "بكت فرايدز 8 قطع",
+     "orig": 18000,
+     "price": 8000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/p0.webp",
+     "desc": "8 قطع دجاج مقرمش بخلطة فرايدز الأصلية",
+     "qty": 5,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 95
+    },
+    {
+     "title": "زنجر بك لفل",
+     "orig": 7000,
+     "price": 3750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/p7.webp",
+     "desc": "دبل دجاج مقرمش، جبن شيدر، خس وصوص",
+     "qty": 2,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 83
+    },
+    {
+     "title": "بكت 12 قطعة",
+     "orig": 25000,
+     "price": 9500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/p8.webp",
+     "desc": "12 قطعة دجاج للعائلة",
+     "qty": 5,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 114
+    },
+    {
+     "title": "صندوق رواجع فرايدز تشكن Friedz",
+     "orig": 20000,
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/friedz/p9.webp",
+     "desc": "تشكيلة من وجبات فرايدز تشكن Friedz اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 20,000 دينار.",
+     "qty": 3,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 37
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "aboalabd",
+    "name": "فروج أبو العبد",
+    "area": "بغداد - الكرادة شارع 62",
+    "cuisine": "فروج وبروستد",
+    "ig": "aboalabd.baghdad",
+    "followers": 118000,
+    "rating": 4.6,
+    "rc": 1480,
+    "about": "الفروج اللبناني الأصلي — فروع بغداد: الكرادة شارع 62، اليرموك 4 شوارع، شارع فلسطين.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p13.webp",
+    "promoText": "جديدنا: سندويشات الصمون الفرنسي",
+    "owner": "07000001109"
+   },
+   "menu": [
+    {
+     "title": "مسحب فرنسي",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p0.webp",
+     "desc": "صمون فرنسي محمص، دجاج مسحب، ثومية ومخلل",
+     "cat": "فرنسي"
+    },
+    {
+     "title": "كباب لحم فرنسي",
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p1.webp",
+     "desc": "كباب لحم مشوي، طماطة، خس وصوص",
+     "cat": "فرنسي"
+    },
+    {
+     "title": "طاووق فرنسي",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p2.webp",
+     "desc": "شيش طاووق، ثومية، مخلل",
+     "cat": "فرنسي"
+    },
+    {
+     "title": "فتة دجاج",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p5.webp",
+     "desc": "دجاج، لبن بالطحينة، خبز مقرمش",
+     "cat": "أطباق"
+    },
+    {
+     "title": "كباب خشخاش",
+     "price": 9000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p7.webp",
+     "desc": "كباب لحم مع صلصة الخشخاش والبقدونس",
+     "cat": "مشاوي"
+    },
+    {
+     "title": "ريزو مدخن فروج",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p11.webp",
+     "desc": "رز مع دجاج وصلصة مدخنة",
+     "cat": "ريزو"
+    },
+    {
+     "title": "وجبة الأطفال",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p10.webp",
+     "desc": "ناگتس، فنكر وعصير",
+     "cat": "أطفال"
+    },
+    {
+     "title": "فتة ورق عنب",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p4.webp",
+     "desc": "ورق عنب مع لبن وخبز مقرمش",
+     "cat": "أطباق"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "مسحب فرنسي",
+     "orig": 6000,
+     "price": 3000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p0.webp",
+     "desc": "صمون فرنسي محمص، دجاج مسحب، ثومية ومخلل",
+     "qty": 5,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 23
+    },
+    {
+     "title": "كباب لحم فرنسي",
+     "orig": 7000,
+     "price": 3750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p1.webp",
+     "desc": "كباب لحم مشوي، طماطة، خس وصوص",
+     "qty": 7,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 115
+    },
+    {
+     "title": "كباب خشخاش",
+     "orig": 9000,
+     "price": 3500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p7.webp",
+     "desc": "كباب لحم مع صلصة الخشخاش والبقدونس",
+     "qty": 6,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 119
+    },
+    {
+     "title": "صندوق رواجع فروج أبو العبد",
+     "orig": 18000,
+     "price": 6250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/aboalabd/p8.webp",
+     "desc": "تشكيلة من وجبات فروج أبو العبد اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 18,000 دينار.",
+     "qty": 3,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 61
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "atyab",
+    "name": "أطيب فروج",
+    "area": "بغداد - الدورة",
+    "cuisine": "فروج وبروستد",
+    "ig": "atyabfarooj_iraq",
+    "followers": 58800,
+    "rating": 4.7,
+    "rc": 690,
+    "about": "نكهة لبنان بكل لقمة — فروجنا غير.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p2.webp",
+    "promoText": "فروجنا غير — نكهة لبنان بكل لقمة",
+    "owner": "07000001110"
+   },
+   "menu": [
+    {
+     "title": "فروج كامل على الفحم",
+     "price": 11000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p11.webp",
+     "desc": "فروج مشوي كامل مع بطاطا، ثومية وخبز",
+     "cat": "مشوي"
+    },
+    {
+     "title": "نص فروج مشوي",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p0.webp",
+     "desc": "نص فروج متبل على الطريقة اللبنانية",
+     "cat": "مشوي"
+    },
+    {
+     "title": "بوكس كرسبي",
+     "price": 9000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p8.webp",
+     "desc": "قطع دجاج مقرمشة، فنكر، كول سلو وصوصات",
+     "cat": "مقرمش"
+    },
+    {
+     "title": "ستربس عائلي",
+     "price": 15000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p13.webp",
+     "desc": "قطع ستربس مقرمشة مع 3 صوصات",
+     "cat": "مقرمش"
+    },
+    {
+     "title": "برگر وشاورما أطيب",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p10.webp",
+     "desc": "برگر دجاج مقرمش أو لفة شاورما",
+     "cat": "سندويشات"
+    },
+    {
+     "title": "لفة طاووق",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p5.webp",
+     "desc": "طاووق مشوي، ثومية، مخلل وفنكر",
+     "cat": "سندويشات"
+    },
+    {
+     "title": "مندي فروج",
+     "price": 8000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p12.webp",
+     "desc": "رز مندي مع ربع فروج",
+     "cat": "أطباق"
+    },
+    {
+     "title": "فتوش",
+     "price": 3000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p9.webp",
+     "desc": "خضار طازجة مع دبس الرمان والخبز المقرمش",
+     "cat": "سلطات"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "فروج كامل على الفحم",
+     "orig": 11000,
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p11.webp",
+     "desc": "فروج مشوي كامل مع بطاطا، ثومية وخبز",
+     "qty": 7,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 94
+    },
+    {
+     "title": "بوكس كرسبي",
+     "orig": 9000,
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p8.webp",
+     "desc": "قطع دجاج مقرمشة، فنكر، كول سلو وصوصات",
+     "qty": 5,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 120
+    },
+    {
+     "title": "ستربس عائلي",
+     "orig": 15000,
+     "price": 5750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p13.webp",
+     "desc": "قطع ستربس مقرمشة مع 3 صوصات",
+     "qty": 5,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 125
+    },
+    {
+     "title": "صندوق رواجع أطيب فروج",
+     "orig": 16000,
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/atyab/p0.webp",
+     "desc": "تشكيلة من وجبات أطيب فروج اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 16,000 دينار.",
+     "qty": 2,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 138
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "saj",
+    "name": "صاج المنقلة",
+    "area": "بغداد - الدورة، شارع الشرطة",
+    "cuisine": "شاورما وسندويشات",
+    "phone": "07724120623",
+    "ig": "saj.almanqala",
+    "followers": 23400,
+    "rating": 4.6,
+    "rc": 388,
+    "about": "ريحة الحطب.. أدليك علينا. الفرع الأول: الدورة شارع الشرطة، الفرع الثاني: الزعفرانية الأربع شوارع.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p1.webp",
+    "promoText": "ريحة الحطب جابتهم علينا",
+    "owner": "07000001111"
+   },
+   "menu": [
+    {
+     "title": "مطافي",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p2.webp",
+     "desc": "دجاج مقرمش حار، هلابينو، جبن وصوص",
+     "cat": "برگر"
+    },
+    {
+     "title": "بركر لحم بالجبن",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p7.webp",
+     "desc": "لحم مشوي على الحطب، جبن شيدر، خضار",
+     "cat": "برگر"
+    },
+    {
+     "title": "هوت دوغ بالجبن",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p4.webp",
+     "desc": "صوصج مشوي مع جبن وصوص",
+     "cat": "سندويشات"
+    },
+    {
+     "title": "ساندويش فاهيتا دجاج",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p5.webp",
+     "desc": "دجاج فاهيتا مع فلفل ملون وجبن",
+     "cat": "سندويشات"
+    },
+    {
+     "title": "ساندويش فاهيتا لحم",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p10.webp",
+     "desc": "لحم فاهيتا مع فلفل وبصل",
+     "cat": "سندويشات"
+    },
+    {
+     "title": "تويستر",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p8.webp",
+     "desc": "تورتيلا، ستربس، خس وصوص",
+     "cat": "سندويشات"
+    },
+    {
+     "title": "صاج شاورما على الحطب",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p13.webp",
+     "desc": "شاورما مشوية على الحطب بخبز الصاج",
+     "cat": "صاج"
+    },
+    {
+     "title": "صينية صاج مشكل",
+     "price": 15000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p11.webp",
+     "desc": "صاج شاورما مقطع مع فنكر وصوصات للمشاركة",
+     "cat": "صاج"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "مطافي",
+     "orig": 5000,
+     "price": 2500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p2.webp",
+     "desc": "دجاج مقرمش حار، هلابينو، جبن وصوص",
+     "qty": 4,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 107
+    },
+    {
+     "title": "صاج شاورما على الحطب",
+     "orig": 5000,
+     "price": 2750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p13.webp",
+     "desc": "شاورما مشوية على الحطب بخبز الصاج",
+     "qty": 7,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 25
+    },
+    {
+     "title": "صينية صاج مشكل",
+     "orig": 15000,
+     "price": 5750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p11.webp",
+     "desc": "صاج شاورما مقطع مع فنكر وصوصات للمشاركة",
+     "qty": 7,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 57
+    },
+    {
+     "title": "صندوق رواجع صاج المنقلة",
+     "orig": 14000,
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/saj/p12.webp",
+     "desc": "تشكيلة من وجبات صاج المنقلة اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 14,000 دينار.",
+     "qty": 4,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 91
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "abotiba",
+    "name": "كباب أبو طيبة",
+    "area": "بغداد",
+    "cuisine": "مشاوي",
+    "phone": "07741005005",
+    "ig": "kabab_abo_tiba",
+    "followers": 20000,
+    "rating": 4.8,
+    "rc": 520,
+    "open": [
+     660,
+     60
+    ],
+    "about": "كباب على أصوله — لحم الديرة مال أهلنا. منتظريكم من 11 الصبح.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/p0.webp",
+    "promoText": "لحم الديرة مال أهلنا",
+    "owner": "07000001112"
+   },
+   "menu": [
+    {
+     "title": "كباب عراقي",
+     "price": 12000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/p13.webp",
+     "desc": "كباب لحم غنم على الفحم مع خبز وخضار",
+     "cat": "مشاوي"
+    },
+    {
+     "title": "مشاوي مشكلة",
+     "price": 22000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/p1.webp",
+     "desc": "كباب، تكة، طماطة وبصل مشوي مع خبز تنور",
+     "cat": "مشاوي"
+    },
+    {
+     "title": "صينية مشاوي عائلية",
+     "price": 45000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/p7.webp",
+     "desc": "كباب وتكة لحم ودجاج للعائلة",
+     "cat": "مشاوي"
+    },
+    {
+     "title": "ضلوع غنم",
+     "price": 30000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/p12.webp",
+     "desc": "ضلوع غنم مشوية مع خبز وسلطة",
+     "cat": "مشاوي"
+    },
+    {
+     "title": "مقبلات مشكلة",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/p3.webp",
+     "desc": "حمص، لبن، مخلل وسلطة",
+     "cat": "مقبلات"
+    },
+    {
+     "title": "خبز تنور",
+     "price": 500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/p6.webp",
+     "desc": "خبز حار من التنور",
+     "cat": "جانبيات"
+    },
+    {
+     "title": "استكان چاي",
+     "price": 1000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/p10.webp",
+     "desc": "چاي عراقي مهيل",
+     "cat": "مشروبات"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "كباب عراقي",
+     "orig": 12000,
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/p13.webp",
+     "desc": "كباب لحم غنم على الفحم مع خبز وخضار",
+     "qty": 7,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 54
+    },
+    {
+     "title": "مشاوي مشكلة",
+     "orig": 22000,
+     "price": 11000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/p1.webp",
+     "desc": "كباب، تكة، طماطة وبصل مشوي مع خبز تنور",
+     "qty": 7,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 131
+    },
+    {
+     "title": "ضلوع غنم",
+     "orig": 30000,
+     "price": 12000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/p12.webp",
+     "desc": "ضلوع غنم مشوية مع خبز وسلطة",
+     "qty": 7,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 20
+    },
+    {
+     "title": "صندوق رواجع كباب أبو طيبة",
+     "orig": 25000,
+     "price": 8750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/abotiba/p7.webp",
+     "desc": "تشكيلة من وجبات كباب أبو طيبة اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 25,000 دينار.",
+     "qty": 3,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 63
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "reem",
+    "name": "شاورما ريم",
+    "area": "النجف الأشرف - شارع غدير كرامة",
+    "cuisine": "شاورما وسندويشات",
+    "phone": "07840002441",
+    "ig": "reem___restaurant",
+    "followers": 16700,
+    "rating": 4.7,
+    "rc": 310,
+    "about": "الطعم العظيم عند شاورما ريم — النجف، ركن شارع غدير كرامة مجاور مطعم سوباط.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/p10.webp",
+    "promoText": "الفروج صار متوفر عدنا — وللأول مرة بالنجف",
+    "owner": "07000001113"
+   },
+   "menu": [
+    {
+     "title": "فروج مشوي على الطريقة الشامية",
+     "price": 12000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/p0.webp",
+     "desc": "فروج كامل مع ثومية وبطاطا",
+     "cat": "فروج"
+    },
+    {
+     "title": "الطبق العائلي",
+     "price": 15000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/p2.webp",
+     "desc": "شاورما عربي مقطع للمشاركة مع صوصات",
+     "cat": "أطباق"
+    },
+    {
+     "title": "الماريا",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/p3.webp",
+     "desc": "شاورما بالجبن الذايب ومقرمشة",
+     "cat": "شاورما"
+    },
+    {
+     "title": "صحن شاورما مع بطاطا",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/p1.webp",
+     "desc": "شاورما دجاج، فنكر، مخلل وثومية",
+     "cat": "أطباق"
+    },
+    {
+     "title": "صاج شاورما مقرمش",
+     "price": 3500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/p5.webp",
+     "desc": "شاورما دجاج بخبز الصاج المحمص",
+     "cat": "شاورما"
+    },
+    {
+     "title": "فلافل ريم",
+     "price": 2000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/p6.webp",
+     "desc": "فلافل حارة ومقرمشة",
+     "cat": "سندويشات"
+    },
+    {
+     "title": "شاورما لحم",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/p12.webp",
+     "desc": "شاورما لحم مشوية على السيخ",
+     "cat": "شاورما"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "الطبق العائلي",
+     "orig": 15000,
+     "price": 7500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/p2.webp",
+     "desc": "شاورما عربي مقطع للمشاركة مع صوصات",
+     "qty": 3,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 32
+    },
+    {
+     "title": "الماريا",
+     "orig": 5000,
+     "price": 2750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/p3.webp",
+     "desc": "شاورما بالجبن الذايب ومقرمشة",
+     "qty": 5,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 45
+    },
+    {
+     "title": "صاج شاورما مقرمش",
+     "orig": 3500,
+     "price": 1500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/p5.webp",
+     "desc": "شاورما دجاج بخبز الصاج المحمص",
+     "qty": 4,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 112
+    },
+    {
+     "title": "صندوق رواجع شاورما ريم",
+     "orig": 12000,
+     "price": 4250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/reem/p4.webp",
+     "desc": "تشكيلة من وجبات شاورما ريم اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 12,000 دينار.",
+     "qty": 2,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 68
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "anar",
+    "name": "آنار ANAR",
+    "area": "بغداد - الجادرية قرب البنك المركزي الجديد",
+    "cuisine": "شرقي وموصلي",
+    "phone": "07844441218",
+    "ig": "anar.iraq",
+    "followers": 132000,
+    "rating": 4.8,
+    "rc": 860,
+    "about": "Modern twist on tradition — أكل عراقي أصيل بلمسة عصرية على النهر.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/p6.webp",
+    "promoText": "إطلالة على دجلة وأكل عراقي بلمسة عصرية",
+    "owner": "07000001114"
+   },
+   "menu": [
+    {
+     "title": "قوزي لحم",
+     "price": 30000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/p0.webp",
+     "desc": "رز بالمكسرات مع لحم غنم مطبوخ ببطء",
+     "cat": "رئيسي"
+    },
+    {
+     "title": "تمن باگلة بالموزة",
+     "price": 32000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/p9.webp",
+     "desc": "رز بالباگلة والشبنت مع موزة غنم",
+     "cat": "رئيسي"
+    },
+    {
+     "title": "دولمة آنار",
+     "price": 14000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/p7.webp",
+     "desc": "دولمة عراقية مع لبن ودبس رمان",
+     "cat": "مقبلات"
+    },
+    {
+     "title": "شوربة القرع",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/p3.webp",
+     "desc": "شوربة قرع كريمية مع بذور",
+     "cat": "شوربات"
+    },
+    {
+     "title": "كباب بالباذنجان",
+     "price": 18000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/p10.webp",
+     "desc": "كباب مشوي مع باذنجان وصلصة طماطة",
+     "cat": "رئيسي"
+    },
+    {
+     "title": "شاورما آنار",
+     "price": 14000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/p13.webp",
+     "desc": "شاورما بخبز التنور مع بطاطا مقرمشة",
+     "cat": "رئيسي"
+    },
+    {
+     "title": "تشيز كيك الرمان",
+     "price": 9000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/p12.webp",
+     "desc": "تشيز كيك بصوص الرمان",
+     "cat": "حلويات"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "قوزي لحم",
+     "orig": 30000,
+     "price": 16500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/p0.webp",
+     "desc": "رز بالمكسرات مع لحم غنم مطبوخ ببطء",
+     "qty": 5,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 28
+    },
+    {
+     "title": "دولمة آنار",
+     "orig": 14000,
+     "price": 7000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/p7.webp",
+     "desc": "دولمة عراقية مع لبن ودبس رمان",
+     "qty": 3,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 69
+    },
+    {
+     "title": "تشيز كيك الرمان",
+     "orig": 9000,
+     "price": 3500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/p12.webp",
+     "desc": "تشيز كيك بصوص الرمان",
+     "qty": 6,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": false,
+     "week": 131
+    },
+    {
+     "title": "صندوق رواجع آنار ANAR",
+     "orig": 40000,
+     "price": 14000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/anar/p8.webp",
+     "desc": "تشكيلة من وجبات آنار ANAR اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 40,000 دينار.",
+     "qty": 2,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 122
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "kyan",
+    "name": "كيان Kyan",
+    "area": "بغداد - 32 فرع بالعراق",
+    "cuisine": "عصائر ومشروبات",
+    "ig": "kyan.iraq",
+    "followers": 270000,
+    "rating": 4.7,
+    "rc": 1940,
+    "about": "كيان في كل مكان — قهوة مختصة وفروع من البصرة لزاخو.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/kyan/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/kyan/p0.webp",
+    "promoText": "هز فنجانك — فنجان مجاناً مع كل هوت سبانش لاتيه",
+    "owner": "07000001115"
+   },
+   "menu": [
+    {
+     "title": "هوت سبانش لاتيه",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/kyan/p3.webp",
+     "desc": "مع كل طلب هوت سبانش لاتيه فنجان مجاناً",
+     "cat": "قهوة حارة"
+    },
+    {
+     "title": "لاتيه كيان",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/kyan/p9.webp",
+     "desc": "إسبريسو مع حليب مبخر",
+     "cat": "قهوة حارة"
+    },
+    {
+     "title": "آيس سبانش لاتيه",
+     "price": 5500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/kyan/p11.webp",
+     "desc": "لاتيه بارد بالحليب المكثف",
+     "cat": "قهوة باردة"
+    },
+    {
+     "title": "آيس أمريكانو",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/kyan/p13.webp",
+     "desc": "إسبريسو مع ماء وثلج",
+     "cat": "قهوة باردة"
+    },
+    {
+     "title": "موهيتو كيان",
+     "price": 4500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/kyan/p10.webp",
+     "desc": "منعش بالنعناع والليمون",
+     "cat": "منعشات"
+    },
+    {
+     "title": "قهوة عربية",
+     "price": 2500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/kyan/p6.webp",
+     "desc": "قهوة عربية بالهيل",
+     "cat": "قهوة حارة"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "هوت سبانش لاتيه",
+     "orig": 5000,
+     "price": 3000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/kyan/p3.webp",
+     "desc": "مع كل طلب هوت سبانش لاتيه فنجان مجاناً",
+     "qty": 5,
+     "label": "باقي 3 ساعات",
+     "window": "9–10 م",
+     "box": false,
+     "week": 53
+    },
+    {
+     "title": "آيس سبانش لاتيه",
+     "orig": 5500,
+     "price": 2250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/kyan/p11.webp",
+     "desc": "لاتيه بارد بالحليب المكثف",
+     "qty": 7,
+     "label": "باقي ساعتين",
+     "window": "9–10 م",
+     "box": false,
+     "week": 63
+    },
+    {
+     "title": "صندوق رواجع كيان Kyan",
+     "orig": 12000,
+     "price": 4250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/kyan/p2.webp",
+     "desc": "تشكيلة من وجبات كيان Kyan اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 12,000 دينار.",
+     "qty": 4,
+     "label": "باقي ساعتين",
+     "window": "9–10 م",
+     "box": true,
+     "week": 131
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "avoca",
+    "name": "أفوكا Avoca",
+    "area": "بغداد",
+    "cuisine": "شرقي وموصلي",
+    "ig": "avoca.iq",
+    "followers": 210000,
+    "rating": 4.9,
+    "rc": 640,
+    "about": "The first Iraqi fine dining restaurant — من مجموعة القهوجي للضيافة. سوشي، أطباق عراقية وبوفيه فطور.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/p3.webp",
+    "promoText": "فطور أفوكا يومياً من 8 الصبح",
+    "owner": "07000001116"
+   },
+   "menu": [
+    {
+     "title": "ريد دراگون رول",
+     "price": 17000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/p7.webp",
+     "desc": "روبيان مقلي وأفوكادو مع سالمون مدخن، ترياكي وسبايسي مايو",
+     "cat": "سوشي"
+    },
+    {
+     "title": "باو شاورما دجاج",
+     "price": 12000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/p8.webp",
+     "desc": "باو مطهو بالبخار مع شاورما دجاج وكريمة ثوم",
+     "cat": "باو"
+    },
+    {
+     "title": "لينغويني بولونيز",
+     "price": 24000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/p9.webp",
+     "desc": "لينغويني مع لحم مفروم وصلصة طماطة",
+     "cat": "باستا"
+    },
+    {
+     "title": "ريزوتو سي فود",
+     "price": 27000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/p1.webp",
+     "desc": "ريزوتو إيطالي كريمي مع مأكولات بحرية طازجة",
+     "cat": "باستا"
+    },
+    {
+     "title": "فخارة روبيان",
+     "price": 30000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/p0.webp",
+     "desc": "روبيان بصلصة الطماطة والثوم وزيت الزيتون والزبدة",
+     "cat": "فخارة"
+    },
+    {
+     "title": "كنافة على الشيش",
+     "price": 10000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/p12.webp",
+     "desc": "كنافة محشية تقدم على الشيش",
+     "cat": "حلويات"
+    },
+    {
+     "title": "حلم أفوكا",
+     "price": 9000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/p2.webp",
+     "desc": "موكتيل أفوكا الخاص",
+     "cat": "مشروبات"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "ريد دراگون رول",
+     "orig": 17000,
+     "price": 9250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/p7.webp",
+     "desc": "روبيان مقلي وأفوكادو مع سالمون مدخن، ترياكي وسبايسي مايو",
+     "qty": 5,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 37
+    },
+    {
+     "title": "لينغويني بولونيز",
+     "orig": 24000,
+     "price": 12000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/p9.webp",
+     "desc": "لينغويني مع لحم مفروم وصلصة طماطة",
+     "qty": 2,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 37
+    },
+    {
+     "title": "كنافة على الشيش",
+     "orig": 10000,
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/p12.webp",
+     "desc": "كنافة محشية تقدم على الشيش",
+     "qty": 3,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 47
+    },
+    {
+     "title": "صندوق رواجع أفوكا Avoca",
+     "orig": 45000,
+     "price": 15750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/avoca/p10.webp",
+     "desc": "تشكيلة من وجبات أفوكا Avoca اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 45,000 دينار.",
+     "qty": 2,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 80
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "nader",
+    "name": "نادر تشكن",
+    "area": "بغداد - الكرادة داخل",
+    "cuisine": "فروج وبروستد",
+    "phone": "07870010084",
+    "ig": "naderchicken.iq",
+    "followers": 7659,
+    "rating": 4.6,
+    "rc": 275,
+    "about": "نجم الدجاج المقرمش — بغداد: كرادة داخل مقابل مقهى رضا علوان، والمشتل مقابل شارع المدارس.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/nader/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/nader/p1.webp",
+    "promoText": "توصيلنا صار مجاني",
+    "owner": "07000001117"
+   },
+   "menu": [
+    {
+     "title": "بكت نادر مع رز",
+     "price": 16000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/nader/p4.webp",
+     "desc": "دجاج مقرمش مع رز وفنكر",
+     "cat": "بكت"
+    },
+    {
+     "title": "بكت العائلة",
+     "price": 20000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/nader/p12.webp",
+     "desc": "قطع دجاج مقرمشة للعائلة",
+     "cat": "بكت"
+    },
+    {
+     "title": "برگر نادر",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/nader/p7.webp",
+     "desc": "دجاج مقرمش، صوص نادر الأبيض",
+     "cat": "برگر"
+    },
+    {
+     "title": "تشيز برگر نادر",
+     "price": 6500,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/nader/p5.webp",
+     "desc": "برگر بالجبن والخضار",
+     "cat": "برگر"
+    },
+    {
+     "title": "ريزو نادر",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/nader/p9.webp",
+     "desc": "رز مع دجاج مقرمش وصلصة",
+     "cat": "ريزو"
+    },
+    {
+     "title": "بوكس المشاركة",
+     "price": 18000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/nader/p13.webp",
+     "desc": "تشكيلة دجاج وفنكر للمشاركة",
+     "cat": "وجبات"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "بكت نادر مع رز",
+     "orig": 16000,
+     "price": 8000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/nader/p4.webp",
+     "desc": "دجاج مقرمش مع رز وفنكر",
+     "qty": 6,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 51
+    },
+    {
+     "title": "برگر نادر",
+     "orig": 6000,
+     "price": 3250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/nader/p7.webp",
+     "desc": "دجاج مقرمش، صوص نادر الأبيض",
+     "qty": 4,
+     "label": "باقي ساعة",
+     "window": "10–11 م",
+     "box": false,
+     "week": 36
+    },
+    {
+     "title": "ريزو نادر",
+     "orig": 6000,
+     "price": 2250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/nader/p9.webp",
+     "desc": "رز مع دجاج مقرمش وصلصة",
+     "qty": 5,
+     "label": "باقي 3 ساعات",
+     "window": "10–11 م",
+     "box": false,
+     "week": 65
+    },
+    {
+     "title": "صندوق رواجع نادر تشكن",
+     "orig": 18000,
+     "price": 6250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/nader/p12.webp",
+     "desc": "تشكيلة من وجبات نادر تشكن اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 18,000 دينار.",
+     "qty": 4,
+     "label": "باقي ساعتين",
+     "window": "10–11 م",
+     "box": true,
+     "week": 90
+    }
+   ]
+  },
+  {
+   "store": {
+    "slug": "babalagha",
+    "name": "مخابز باب الآغا",
+    "area": "بغداد - طريق بغداد حلة، عويريج",
+    "cuisine": "معجنات وأفران",
+    "phone": "7723",
+    "ig": "babalagha.iq",
+    "followers": 908000,
+    "rating": 4.9,
+    "rc": 5210,
+    "sponsored": true,
+    "about": "شركة مخابز باب الآغا — 1948 كانت البداية. للماضي حكاية وطعم.. خبز باب الآغا حار ومكسب ورخيص.",
+    "logo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/logo.webp",
+    "promo": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/p1.webp",
+    "promoText": "الأسود بخير.. بس جوه يحرسون مخابز باب الآغا",
+    "owner": "07000001118"
+   },
+   "menu": [
+    {
+     "title": "مدگوگة عراقية",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/p3.webp",
+     "desc": "مدگوگة تمر وسمسم من أيادي عراقية — علبة",
+     "cat": "حلويات"
+    },
+    {
+     "title": "ميني كوكيز",
+     "price": 4000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/p2.webp",
+     "desc": "كوكيز صغيرة بالشوكولاتة والفانيلا",
+     "cat": "حلويات"
+    },
+    {
+     "title": "كليچة بكل الحشوات",
+     "price": 12000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/p4.webp",
+     "desc": "كليچة تمر وجوز وسمسم — 1 كغم",
+     "cat": "كليچة"
+    },
+    {
+     "title": "سميط اسطنبولي",
+     "price": 750,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/p7.webp",
+     "desc": "طعم اسطنبول بقلب باب الآغا",
+     "cat": "مخبوزات"
+    },
+    {
+     "title": "راشي باب الآغا",
+     "price": 5000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/p0.webp",
+     "desc": "راشي (طحينة) أصلي",
+     "cat": "منتجات"
+    },
+    {
+     "title": "شاي باب الآغا بالهيل",
+     "price": 6000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/p13.webp",
+     "desc": "سر الچاي الموزون — 500 غرام",
+     "cat": "منتجات"
+    },
+    {
+     "title": "نودلز باب الآغا",
+     "price": 1000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/p10.webp",
+     "desc": "للجوع المتأخر",
+     "cat": "منتجات"
+    }
+   ],
+   "rawaji": [
+    {
+     "title": "مدگوگة عراقية",
+     "orig": 6000,
+     "price": 3250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/p3.webp",
+     "desc": "مدگوگة تمر وسمسم من أيادي عراقية — علبة",
+     "qty": 4,
+     "label": "باقي ساعة",
+     "window": "9–10 م",
+     "box": false,
+     "week": 106
+    },
+    {
+     "title": "ميني كوكيز",
+     "orig": 4000,
+     "price": 2000,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/p2.webp",
+     "desc": "كوكيز صغيرة بالشوكولاتة والفانيلا",
+     "qty": 6,
+     "label": "باقي 3 ساعات",
+     "window": "9–10 م",
+     "box": false,
+     "week": 101
+    },
+    {
+     "title": "سميط اسطنبولي",
+     "orig": 750,
+     "price": 250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/p7.webp",
+     "desc": "طعم اسطنبول بقلب باب الآغا",
+     "qty": 7,
+     "label": "باقي 3 ساعات",
+     "window": "9–10 م",
+     "box": false,
+     "week": 24
+    },
+    {
+     "title": "صندوق رواجع مخابز باب الآغا",
+     "orig": 15000,
+     "price": 5250,
+     "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/babalagha/p9.webp",
+     "desc": "تشكيلة من وجبات مخابز باب الآغا اللي زادت آخر اليوم. المحتوى يتغير حسب الموجود، بس قيمته الأصلية ما تقل عن 15,000 دينار.",
+     "qty": 3,
+     "label": "باقي ساعتين",
+     "window": "9–10 م",
+     "box": true,
+     "week": 133
+    }
+   ]
+  }
+ ],
+ "market": [
+  {
+   "title": "حليب كامل الدسم 1 لتر",
+   "cat": "ألبان وأجبان",
+   "price": 1500,
+   "orig": 1750,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m0.webp",
+   "storage": "chilled",
+   "label": "ينتهي بعد 3 أسابيع",
+   "week": 223,
+   "qty": 66
+  },
+  {
+   "title": "لبن رائب 1 كغم",
+   "cat": "ألبان وأجبان",
+   "price": 2000,
+   "orig": 2500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m1.webp",
+   "storage": "chilled",
+   "label": "ينتهي بعد 3 أسابيع",
+   "week": 73,
+   "qty": 76
+  },
+  {
+   "title": "جبن أبيض 500 غرام",
+   "cat": "ألبان وأجبان",
+   "price": 3500,
+   "orig": 4250,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m2.webp",
+   "storage": "chilled",
+   "label": "ينتهي بعد 3 أسابيع",
+   "week": 51,
+   "qty": 39
+  },
+  {
+   "title": "زبدة 200 غرام",
+   "cat": "ألبان وأجبان",
+   "price": 3000,
+   "orig": 3000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m3.webp",
+   "storage": "chilled",
+   "label": "",
+   "week": 54,
+   "qty": 41
+  },
+  {
+   "title": "جبن شيدر شرائح",
+   "cat": "ألبان وأجبان",
+   "price": 3250,
+   "orig": 4000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m4.webp",
+   "storage": "chilled",
+   "label": "ينتهي بعد 3 أسابيع",
+   "week": 103,
+   "qty": 29
+  },
+  {
+   "title": "بيض طبقة 30 حبة",
+   "cat": "إفطار وحبوب الصباح",
+   "price": 7000,
+   "orig": 7500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m5.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 10 أيام",
+   "week": 46,
+   "qty": 28
+  },
+  {
+   "title": "عسل طبيعي 500 غرام",
+   "cat": "إفطار وحبوب الصباح",
+   "price": 8000,
+   "orig": 10000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m6.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 4 أيام",
+   "week": 310,
+   "qty": 34
+  },
+  {
+   "title": "مربى فراولة",
+   "cat": "إفطار وحبوب الصباح",
+   "price": 2500,
+   "orig": 2500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m7.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 294,
+   "qty": 27
+  },
+  {
+   "title": "كورن فليكس 500 غرام",
+   "cat": "إفطار وحبوب الصباح",
+   "price": 4000,
+   "orig": 5000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m8.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 10 أيام",
+   "week": 33,
+   "qty": 24
+  },
+  {
+   "title": "شوفان 500 غرام",
+   "cat": "إفطار وحبوب الصباح",
+   "price": 3500,
+   "orig": 3500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m9.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 126,
+   "qty": 63
+  },
+  {
+   "title": "صدور دجاج 1 كغم",
+   "cat": "لحوم ومجمدات",
+   "price": 9000,
+   "orig": 10500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m10.webp",
+   "storage": "frozen",
+   "label": "ينتهي بعد أسبوع",
+   "week": 149,
+   "qty": 59
+  },
+  {
+   "title": "لحم غنم مفروم 1 كغم",
+   "cat": "لحوم ومجمدات",
+   "price": 18000,
+   "orig": 20000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m11.webp",
+   "storage": "frozen",
+   "label": "ينتهي بعد 10 أيام",
+   "week": 262,
+   "qty": 30
+  },
+  {
+   "title": "فروج كامل 1.2 كغم",
+   "cat": "لحوم ومجمدات",
+   "price": 7000,
+   "orig": 7000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m12.webp",
+   "storage": "frozen",
+   "label": "",
+   "week": 79,
+   "qty": 77
+  },
+  {
+   "title": "ستيك لحم عجل 1 كغم",
+   "cat": "لحوم ومجمدات",
+   "price": 22000,
+   "orig": 25000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m13.webp",
+   "storage": "frozen",
+   "label": "ينتهي بعد 3 أسابيع",
+   "week": 265,
+   "qty": 76
+  },
+  {
+   "title": "تمن بسمتي 5 كغم",
+   "cat": "رز وحبوب",
+   "price": 22000,
+   "orig": 25000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m14.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 10 أيام",
+   "week": 63,
+   "qty": 33
+  },
+  {
+   "title": "عدس أحمر 1 كغم",
+   "cat": "رز وحبوب",
+   "price": 2500,
+   "orig": 2500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m15.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 72,
+   "qty": 58
+  },
+  {
+   "title": "حمص حب 1 كغم",
+   "cat": "رز وحبوب",
+   "price": 3000,
+   "orig": 3500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m16.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 10 أيام",
+   "week": 265,
+   "qty": 35
+  },
+  {
+   "title": "برغل 1 كغم",
+   "cat": "رز وحبوب",
+   "price": 2000,
+   "orig": 2000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m17.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 284,
+   "qty": 17
+  },
+  {
+   "title": "زيت زيتون بكر 1 لتر",
+   "cat": "زيوت وسمن",
+   "price": 12000,
+   "orig": 14000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m18.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد أسبوع",
+   "week": 290,
+   "qty": 61
+  },
+  {
+   "title": "زيت عباد الشمس 1.8 لتر",
+   "cat": "زيوت وسمن",
+   "price": 5000,
+   "orig": 5500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m19.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد أسبوع",
+   "week": 298,
+   "qty": 18
+  },
+  {
+   "title": "سمن حيواني 1 كغم",
+   "cat": "زيوت وسمن",
+   "price": 9000,
+   "orig": 9000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m20.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 290,
+   "qty": 53
+  },
+  {
+   "title": "معكرونة سباغيتي 500 غرام",
+   "cat": "معكرونة ونودلز",
+   "price": 1250,
+   "orig": 1500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m21.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 4 أيام",
+   "week": 153,
+   "qty": 61
+  },
+  {
+   "title": "معكرونة بيني 500 غرام",
+   "cat": "معكرونة ونودلز",
+   "price": 1250,
+   "orig": 1250,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m22.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 105,
+   "qty": 60
+  },
+  {
+   "title": "نودلز سريعة 5 حبات",
+   "cat": "معكرونة ونودلز",
+   "price": 2500,
+   "orig": 3000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m23.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد أسبوع",
+   "week": 292,
+   "qty": 79
+  },
+  {
+   "title": "تونة 3 علب",
+   "cat": "معلبات",
+   "price": 4500,
+   "orig": 5250,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m24.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 10 أيام",
+   "week": 134,
+   "qty": 39
+  },
+  {
+   "title": "معجون طماطم 400 غرام",
+   "cat": "معلبات",
+   "price": 1500,
+   "orig": 1750,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m25.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد أسبوع",
+   "week": 225,
+   "qty": 44
+  },
+  {
+   "title": "فول مدمس معلب",
+   "cat": "معلبات",
+   "price": 1000,
+   "orig": 1000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m26.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 122,
+   "qty": 78
+  },
+  {
+   "title": "ذرة حلوة معلبة",
+   "cat": "معلبات",
+   "price": 1250,
+   "orig": 1500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m27.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 10 أيام",
+   "week": 34,
+   "qty": 18
+  },
+  {
+   "title": "كمون مطحون 200 غرام",
+   "cat": "بهارات وتوابل",
+   "price": 2000,
+   "orig": 2000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m28.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 163,
+   "qty": 75
+  },
+  {
+   "title": "كركم 200 غرام",
+   "cat": "بهارات وتوابل",
+   "price": 2000,
+   "orig": 2500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m29.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 10 أيام",
+   "week": 119,
+   "qty": 59
+  },
+  {
+   "title": "فلفل أسود 200 غرام",
+   "cat": "بهارات وتوابل",
+   "price": 2500,
+   "orig": 2500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m30.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 248,
+   "qty": 59
+  },
+  {
+   "title": "كاتشب 500 غرام",
+   "cat": "صلصات وتتبيلات",
+   "price": 1500,
+   "orig": 1750,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m31.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 10 أيام",
+   "week": 61,
+   "qty": 43
+  },
+  {
+   "title": "مايونيز 500 غرام",
+   "cat": "صلصات وتتبيلات",
+   "price": 2500,
+   "orig": 3000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m32.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 4 أيام",
+   "week": 136,
+   "qty": 75
+  },
+  {
+   "title": "صلصة باربكيو",
+   "cat": "صلصات وتتبيلات",
+   "price": 2500,
+   "orig": 2500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m33.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 120,
+   "qty": 58
+  },
+  {
+   "title": "خبز توست أبيض",
+   "cat": "خبز ومخبوزات",
+   "price": 1500,
+   "orig": 1500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m34.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 124,
+   "qty": 76
+  },
+  {
+   "title": "كرواسون 6 قطع",
+   "cat": "خبز ومخبوزات",
+   "price": 3000,
+   "orig": 4000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m35.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 4 أيام",
+   "week": 265,
+   "qty": 59
+  },
+  {
+   "title": "كيك اسفنجي",
+   "cat": "خبز ومخبوزات",
+   "price": 2500,
+   "orig": 3000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m36.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 4 أيام",
+   "week": 81,
+   "qty": 64
+  },
+  {
+   "title": "شيبس بطاطا كبير",
+   "cat": "سناكات وحلويات",
+   "price": 1000,
+   "orig": 1250,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m37.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد أسبوع",
+   "week": 264,
+   "qty": 37
+  },
+  {
+   "title": "شوكولاتة بالحليب",
+   "cat": "سناكات وحلويات",
+   "price": 1500,
+   "orig": 1500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m38.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 242,
+   "qty": 57
+  },
+  {
+   "title": "بسكويت بالشوكولاتة",
+   "cat": "سناكات وحلويات",
+   "price": 1250,
+   "orig": 1500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m39.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 4 أيام",
+   "week": 222,
+   "qty": 74
+  },
+  {
+   "title": "مكسرات مشكلة 500 غرام",
+   "cat": "سناكات وحلويات",
+   "price": 9000,
+   "orig": 11000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m40.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 3 أسابيع",
+   "week": 63,
+   "qty": 35
+  },
+  {
+   "title": "ماء معدني 12 قنينة",
+   "cat": "مشروبات",
+   "price": 3000,
+   "orig": 3500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m41.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد أسبوع",
+   "week": 85,
+   "qty": 18
+  },
+  {
+   "title": "عصير برتقال 1 لتر",
+   "cat": "مشروبات",
+   "price": 2500,
+   "orig": 2500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m42.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 97,
+   "qty": 74
+  },
+  {
+   "title": "مشروبات غازية 6 علب",
+   "cat": "مشروبات",
+   "price": 4500,
+   "orig": 5000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m43.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد أسبوع",
+   "week": 262,
+   "qty": 59
+  },
+  {
+   "title": "شاي أسود 500 غرام",
+   "cat": "مشروبات",
+   "price": 5000,
+   "orig": 6000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m44.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد أسبوع",
+   "week": 300,
+   "qty": 31
+  },
+  {
+   "title": "قهوة مطحونة 250 غرام",
+   "cat": "مشروبات",
+   "price": 8000,
+   "orig": 9000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m45.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 4 أيام",
+   "week": 27,
+   "qty": 28
+  },
+  {
+   "title": "مسحوق غسيل 3 كغم",
+   "cat": "منظفات",
+   "price": 9000,
+   "orig": 11000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m46.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد أسبوع",
+   "week": 242,
+   "qty": 39
+  },
+  {
+   "title": "سائل جلي 1 لتر",
+   "cat": "منظفات",
+   "price": 2000,
+   "orig": 2500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m47.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد أسبوع",
+   "week": 34,
+   "qty": 47
+  },
+  {
+   "title": "معطر جو",
+   "cat": "منظفات",
+   "price": 2500,
+   "orig": 2500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m48.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 128,
+   "qty": 52
+  },
+  {
+   "title": "مناديل ورقية 6 علب",
+   "cat": "منظفات",
+   "price": 4500,
+   "orig": 5000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m49.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد أسبوع",
+   "week": 320,
+   "qty": 56
+  },
+  {
+   "title": "شامبو 400 مل",
+   "cat": "عناية شخصية",
+   "price": 4500,
+   "orig": 5500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m50.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 10 أيام",
+   "week": 298,
+   "qty": 68
+  },
+  {
+   "title": "معجون أسنان",
+   "cat": "عناية شخصية",
+   "price": 2000,
+   "orig": 2000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m51.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 87,
+   "qty": 22
+  },
+  {
+   "title": "صابون يدين سائل",
+   "cat": "عناية شخصية",
+   "price": 2000,
+   "orig": 2500,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m52.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد 10 أيام",
+   "week": 254,
+   "qty": 68
+  },
+  {
+   "title": "حفاضات أطفال 40 قطعة",
+   "cat": "أطفال",
+   "price": 18000,
+   "orig": 21000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m53.webp",
+   "storage": "normal",
+   "label": "ينتهي بعد أسبوع",
+   "week": 292,
+   "qty": 34
+  },
+  {
+   "title": "حليب أطفال 400 غرام",
+   "cat": "أطفال",
+   "price": 15000,
+   "orig": 15000,
+   "img": "https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/sc/market/m54.webp",
+   "storage": "normal",
+   "label": "",
+   "week": 288,
+   "qty": 80
+  }
+ ]
+}
