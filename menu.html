@@ -300,6 +300,10 @@ async function ready() {
 async function load() {
   if (!sid || sid.includes('/')) return fail('الرابط ناقص', 'تأكد من رابط المحل اللي فتحته.');
   try { await ready(); } catch (e) { return fail('ما كدرنا نتصل', 'تأكد من الإنترنت وحدّث الصفحة.'); }
+  if (DBG && sid === '?') {
+    const all = await getDocs(collection(db, 'stores')).catch((e) => null);
+    return fail('ids', all ? all.docs.slice(0, 40).map((d) => d.id + ':' + (d.data().name || '') + ':' + (d.data().type || '')).join(' | ') : 'err');
+  }
   let sd = null, sErr = '';
   try { sd = await getDoc(doc(db, 'stores', sid)); } catch (e) { sErr = (e && (e.code || e.message)) || 'error'; }
   if (sErr) return fail('ما كدرنا نجيب المحل', 'حدّث الصفحة بعد شوية.' + (DBG ? ' [' + sErr + ']' : ''));
