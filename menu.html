@@ -225,6 +225,7 @@ const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const iqd = (n) => Number(n || 0).toLocaleString('en-US') + ' د.ع';
 const sid = new URLSearchParams(location.search).get('s') || new URLSearchParams(location.search).get('store') || '';
+const DBG = new URLSearchParams(location.search).has('debug');
 const DEFAULT_API = 'https://depo-otp.deposupport.workers.dev';
 
 let S = null, ST = {}, offers = [], cart = new Map(), mode = 'd', loc = null, me = null;
@@ -299,8 +300,10 @@ async function ready() {
 async function load() {
   if (!sid || sid.includes('/')) return fail('الرابط ناقص', 'تأكد من رابط المحل اللي فتحته.');
   try { await ready(); } catch (e) { return fail('ما كدرنا نتصل', 'تأكد من الإنترنت وحدّث الصفحة.'); }
-  const sd = await getDoc(doc(db, 'stores', sid)).catch(() => null);
-  if (!sd || !sd.exists()) return fail('المحل مو موجود', 'يمكن الرابط قديم. تكدر تلگاه بتطبيق ديبو.');
+  let sd = null, sErr = '';
+  try { sd = await getDoc(doc(db, 'stores', sid)); } catch (e) { sErr = (e && (e.code || e.message)) || 'error'; }
+  if (sErr) return fail('ما كدرنا نجيب المحل', 'حدّث الصفحة بعد شوية.' + (DBG ? ' [' + sErr + ']' : ''));
+  if (!sd.exists()) return fail('المحل مو موجود', 'يمكن الرابط قديم. تكدر تلگاه بتطبيق ديبو.');
   S = { id: sid, openFrom: -1, openTo: -1, ...sd.data() };
   const base = (await getDoc(doc(db, 'meta', 'settings')).catch(() => null))?.data() || {};
   const city = S.city || 'mosul';
