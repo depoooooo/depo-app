@@ -45,6 +45,7 @@ svg.i{width:20px;height:20px;flex:none}
 .ht h1{font-size:clamp(40px,11vw,76px);line-height:1.02}
 .ht h1 span{color:var(--br);display:block}
 .ht p{margin:10px 0 0;font-size:15.5px;color:#ffffffcc;max-width:34ch}
+.hero.nh{background:linear-gradient(180deg,var(--ink) 0,var(--ink) calc(100% - 44px),var(--bg) calc(100% - 44px))}
 .hf{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3;background:var(--dk);box-shadow:0 24px 44px -22px #021d21}
 .hf img{width:100%;height:100%;object-fit:cover}
 .hf .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:72px;color:#ffffff30}
@@ -366,7 +367,7 @@ function render() {
       <div class="tx"><b>${esc(o.title)}</b>${o.description ? `<p>${esc(o.description)}</p>` : ''}
         <div class="ft"><div>${priceHtml(o)}</div><span class="slot" data-slot="${esc(o.id)}">${addBtn(o)}</span></div></div></article>`;
   $('#app').innerHTML = `
-  <section class="hero"><div class="w hg">
+  <section class="hero${heroImg ? '' : ' nh'}"><div class="w hg">
     <div class="ht"><h1>${h1}</h1><p>${esc(sub || (rest ? 'اطلب من منيونا مباشرة، ونوصّلك لباب البيت.' : 'كل اللي تحتاجه، يوصلك لباب البيت.'))}</p></div>
     ${heroImg ? `<div class="hf"><div class="ph">${esc((S.name || '').trim()[0] || '')}</div><div style="position:absolute;inset:0" data-img="${esc(heroImg)}" data-alt="${esc(S.name)}"></div>${S.promoText ? `<div class="promo">${esc(S.promoText)}</div>` : ''}</div>` : (S.promoText ? `<div class="promo" style="position:static">${esc(S.promoText)}</div>` : '')}
     <div class="facts">
