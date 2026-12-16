@@ -300,10 +300,6 @@ async function ready() {
 async function load() {
   if (!sid || sid.includes('/')) return fail('الرابط ناقص', 'تأكد من رابط المحل اللي فتحته.');
   try { await ready(); } catch (e) { return fail('ما كدرنا نتصل', 'تأكد من الإنترنت وحدّث الصفحة.'); }
-  if (DBG && sid === '?') {
-    const all = await getDocs(collection(db, 'stores')).catch((e) => null);
-    return fail('ids', all ? all.docs.slice(0, 40).map((d) => d.id + ':' + (d.data().name || '') + ':' + (d.data().type || '')).join(' | ') : 'err');
-  }
   let sd = null, sErr = '';
   try { sd = await getDoc(doc(db, 'stores', sid)); } catch (e) { sErr = (e && (e.code || e.message)) || 'error'; }
   if (sErr) return fail('ما كدرنا نجيب المحل', 'حدّث الصفحة بعد شوية.' + (DBG ? ' [' + sErr + ']' : ''));
@@ -372,9 +368,9 @@ function render() {
   $('#app').innerHTML = `
   <section class="hero"><div class="w hg">
     <div class="ht"><h1>${h1}</h1><p>${esc(sub || (rest ? 'اطلب من منيونا مباشرة، ونوصّلك لباب البيت.' : 'كل اللي تحتاجه، يوصلك لباب البيت.'))}</p></div>
-    <div class="hf"><div class="ph">${esc((S.name || '').trim()[0] || '')}</div>${heroImg ? `<div style="position:absolute;inset:0" data-img="${esc(heroImg)}" data-alt="${esc(S.name)}"></div>` : ''}${S.promoText ? `<div class="promo">${esc(S.promoText)}</div>` : ''}</div>
+    ${heroImg ? `<div class="hf"><div class="ph">${esc((S.name || '').trim()[0] || '')}</div><div style="position:absolute;inset:0" data-img="${esc(heroImg)}" data-alt="${esc(S.name)}"></div>${S.promoText ? `<div class="promo">${esc(S.promoText)}</div>` : ''}</div>` : (S.promoText ? `<div class="promo" style="position:static">${esc(S.promoText)}</div>` : '')}
     <div class="facts">
-      <div class="fact"><b class="num">★ ${Number(S.rating || 5).toFixed(1)}</b><small>${S.ratingCount ? S.ratingCount + ' تقييم' : 'التقييم'}</small></div>
+      <div class="fact">${S.ratingCount ? `<b class="num">★ ${Number(S.rating || 5).toFixed(1)}</b><small>${S.ratingCount} تقييم</small>` : `<b>جديد</b><small>بديبو</small>`}</div>
       <div class="fact"><b class="num">${fee}</b><small>التوصيل${own && S.delFreeOver > 0 ? ' • مجاني فوق ' + iqd(S.delFreeOver) : ''}</small></div>
       <div class="fact"><b class="num">${S.delMin > 0 ? iqd(S.delMin) : (S.eta || '20–40 د')}</b><small>${S.delMin > 0 ? 'أقل طلب' : 'وقت التوصيل'}</small></div>
     </div>
