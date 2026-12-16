@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>المنيو — اطلب مباشرة</title>
+<meta name="description" content="منيو المحل والطلب المباشر عن طريق ديبو">
+<meta name="theme-color" content="#06363C">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* هوية ديبو: عناوين Baloo Bhaijaan 2، ونصوص Tajawal */
+:root{--br:#4BCDDB;--dk:#0E7F8A;--ink:#06363C;--bg:#F4FDFE;--soft:#E3F8FA;--line:#D8EFF2;--mut:#4A6B70;--acc:#F5A524;--ok:#17663F;--bad:#9B1C20;--card:#fff;--r:20px}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:122px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 15.5px/1.6 Tajawal,system-ui,sans-serif;overflow-x:clip;padding-bottom:100px}
+h1,h2,h3,.hd-f{font-family:"Baloo Bhaijaan 2",Tajawal,sans-serif;font-weight:800;margin:0;line-height:1.15}
+button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.w{max-width:1080px;margin-inline:auto;padding-inline:16px}
+.num{font-feature-settings:"tnum";unicode-bidi:isolate}
+svg.i{width:20px;height:20px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:999px;border:0;font-family:"Baloo Bhaijaan 2";font-weight:700;font-size:17px;text-decoration:none;transition:transform .15s,opacity .15s}
+.btn:active{transform:scale(.97)}.btn[disabled]{opacity:.55;pointer-events:none}
+.b-ink{background:var(--ink);color:#fff}.b-br{background:var(--dk);color:#fff}.b-w{background:#fff;color:var(--ink)}.b-acc{background:var(--acc);color:var(--ink)}
+.b-line{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+[hidden]{display:none!important}
+@media(min-width:720px){.w{padding-inline:28px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* الرأس */
+.hd{position:sticky;top:0;z-index:40;background:var(--ink);color:#fff}
+.hd .w{display:flex;align-items:center;gap:10px;min-height:64px}
+.av{width:44px;height:44px;border-radius:14px;background:var(--dk);flex:none;overflow:hidden;display:grid;place-items:center;font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:20px}
+.av img{width:100%;height:100%;object-fit:cover}
+.nm{flex:1;line-height:1.2}.nm b{font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:19px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nm small{font-size:12.5px;display:inline-flex;align-items:center;gap:6px;color:#ffffffb0}
+.dot{width:8px;height:8px;border-radius:50%;background:#45d08a}.dot.off{background:#ff7a7a}
+.hd .btn{min-height:42px;padding:0 16px;font-size:15px}
+
+/* الهيرو */
+.hero{background:linear-gradient(180deg,var(--ink) 0,var(--ink) 58%,var(--bg) 58%);color:#fff}
+.hg{display:grid;gap:18px;padding-block:18px 8px}
+.ht h1{font-size:clamp(40px,11vw,76px);line-height:1.02}
+.ht h1 span{color:var(--br);display:block}
+.ht p{margin:10px 0 0;font-size:15.5px;color:#ffffffcc;max-width:34ch}
+.hf{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3;background:var(--dk);box-shadow:0 24px 44px -22px #021d21}
+.hf img{width:100%;height:100%;object-fit:cover}
+.hf .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:72px;color:#ffffff30}
+.promo{position:absolute;inset:auto 0 0;padding:44px 16px 14px;background:linear-gradient(#0000,#000b);font-family:"Baloo Bhaijaan 2";font-weight:700;font-size:19px;line-height:1.3}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.fact{background:var(--card);color:var(--ink);border-radius:16px;padding:10px 12px;box-shadow:0 1px 0 var(--line)}
+.fact b{font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:19px;display:block;line-height:1.2}
+.fact small{font-size:12px;color:var(--mut)}
+@media(min-width:860px){.hg{grid-template-columns:1.1fr .9fr;align-items:end;padding-block:40px 10px}.facts{grid-column:1/-1}}
+
+.note{margin-top:14px;border-radius:16px;padding:12px 14px;font-weight:700;display:flex;gap:10px;align-items:center}
+.note.warn{background:#FFF4E0;color:#7A4B00}.note.bad{background:#FDECED;color:var(--bad)}
+
+/* الأقسام */
+.sec{padding-top:34px}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.sh h2{font-size:clamp(28px,7.5vw,42px)}
+.sh small{color:var(--mut);font-size:13px}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(72%,260px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding:2px 16px 10px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.pc{scroll-snap-align:start;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;isolation:isolate;text-align:start;border:0;background:var(--dk)}
+.pc .pi{position:absolute;inset:0;z-index:-2}.pc .pi img{width:100%;height:100%;object-fit:cover}
+.pc::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0000 38%,#021d21e8)}
+.pc .tg{position:absolute;top:12px;inset-inline-start:12px;background:var(--acc);color:var(--ink);font-weight:800;font-size:12.5px;padding:3px 10px;border-radius:999px}
+.pc h3{font-size:23px;line-height:1.15;margin-bottom:8px}
+.pc .ft{display:flex;align-items:center;justify-content:space-between;gap:8px}
+
+.chips{position:sticky;top:64px;z-index:30;background:var(--bg);margin-top:26px;border-bottom:1px solid var(--line)}
+.chips .w{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.chips .w::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:42px;padding:0 18px;border-radius:999px;border:0;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line);font-family:"Baloo Bhaijaan 2";font-weight:700;font-size:16px}
+.chip[aria-current=true]{background:var(--ink);color:#fff;box-shadow:none}
+.cat{padding-top:24px}
+.cat h3{font-size:27px;margin-bottom:10px;display:flex;align-items:baseline;gap:10px}
+.cat h3 small{font-family:Tajawal;font-weight:500;font-size:13px;color:var(--mut)}
+.list{display:grid;gap:10px}
+.row{display:flex;gap:12px;align-items:stretch;background:var(--card);border-radius:var(--r);padding:10px;box-shadow:0 1px 0 var(--line)}
+.row.off{opacity:.55}
+.row .th{width:96px;flex:none;border-radius:15px;overflow:hidden;background:var(--soft);aspect-ratio:1;display:grid;place-items:center;color:var(--dk)}
+.row .th img{width:100%;height:100%;object-fit:cover}
+.row .tx{flex:1;display:flex;flex-direction:column;padding-block:2px}
+.row b{font-weight:800;font-size:16.5px;line-height:1.35}
+.row p{margin:2px 0 0;color:var(--mut);font-size:13.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.row .ft{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:8px}
+.pr{font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:17px;white-space:nowrap;color:var(--dk)}
+.pc .pr{color:#fff}
+.was{font-size:12.5px;color:var(--mut);text-decoration:line-through;margin-inline-start:6px;font-weight:500}
+.pc .was{color:#ffffffa8}
+.off-tag{display:inline-block;background:var(--acc);color:var(--ink);border-radius:8px;padding:0 7px;font-size:12px;font-weight:800;margin-inline-start:6px}
+.pl{width:42px;height:42px;border-radius:50%;background:var(--dk);color:#fff;display:grid;place-items:center;flex:none;border:0}
+.pl svg{width:18px;height:18px}
+.pc .pl{background:#fff;color:var(--ink)}
+.qty{display:flex;align-items:center;background:var(--dk);border-radius:999px;color:#fff}
+.qty button{width:38px;height:42px;border:0;background:none;color:#fff;font-size:20px;font-weight:800}
+.qty span{min-width:16px;text-align:center;font-weight:800}
+.sold{font-size:12.5px;font-weight:800;color:var(--bad)}
+@media(min-width:860px){.list{grid-template-columns:1fr 1fr}}
+
+/* التذييل */
+footer{margin-top:52px;background:var(--ink);color:#fff;padding:32px 0 28px}
+footer .big{font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:clamp(34px,9vw,60px);line-height:1.05;margin-bottom:18px}
+footer .big span{color:var(--br)}
+footer p{margin:0;font-size:14px;line-height:1.9;color:#ffffffcc}
+.pw{margin-top:22px;padding-top:16px;border-top:1px solid #ffffff1f;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;color:#ffffff99}
+.pw img{height:26px;width:auto}
+
+/* السلة */
+.bar{position:fixed;inset-inline:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:45;max-width:560px;margin-inline:auto;background:var(--ink);color:#fff;border-radius:999px;padding:7px 7px 7px 10px;display:flex;align-items:center;gap:12px;box-shadow:0 16px 40px -12px #021d21cc;transform:translateY(160%);transition:transform .35s cubic-bezier(.2,1.2,.3,1)}
+.bar.on{transform:none}
+.bar .n{width:42px;height:42px;border-radius:50%;background:var(--br);color:var(--ink);display:grid;place-items:center;font-weight:800}
+.bar .t{flex:1;line-height:1.25}.bar b{font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:16.5px;display:block}.bar small{font-size:12px;color:#ffffffa8}
+.bar .btn{min-height:46px;padding:0 18px;font-size:16px;background:var(--br);color:var(--ink)}
+.pop{animation:pop .35s}@keyframes pop{40%{transform:scale(1.2)}}
+.ov{position:fixed;inset:0;z-index:60;background:#021d21a6;display:none;align-items:flex-end;justify-content:center}
+.ov.on{display:flex;animation:fi .2s}@keyframes fi{from{opacity:0}}
+.pn{background:var(--bg);width:100%;max-width:560px;max-height:92dvh;overflow:auto;border-radius:28px 28px 0 0;padding:8px 18px max(18px,env(safe-area-inset-bottom));animation:up .32s cubic-bezier(.2,.9,.3,1)}
+@keyframes up{from{transform:translateY(50px)}}
+.grab{width:42px;height:5px;border-radius:9px;background:var(--line);margin:6px auto 10px}
+@media(min-width:720px){.ov{align-items:center}.pn{border-radius:28px}.grab{display:none}}
+.pt{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.pt h2{font-size:28px}
+.x{width:44px;height:44px;border-radius:50%;border:0;background:var(--card);box-shadow:0 1px 0 var(--line);font-size:22px}
+.ln{display:flex;align-items:center;gap:10px;padding:8px;border-radius:18px;background:var(--card);margin-bottom:8px}
+.ln .im{width:52px;height:52px;border-radius:12px;overflow:hidden;flex:none;background:var(--soft)}.ln .im img{width:100%;height:100%;object-fit:cover}
+.ln .t{flex:1}.ln b{font-weight:800;font-size:15px;display:block;line-height:1.3}.ln small{color:var(--mut);font-size:12.5px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--soft);padding:4px;border-radius:999px;margin-top:14px}
+.seg button{min-height:44px;border:0;border-radius:999px;background:none;font-family:"Baloo Bhaijaan 2";font-weight:700;font-size:16px}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+label{display:block;font-weight:700;font-size:13.5px;margin:12px 0 6px}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+input:focus,textarea:focus{outline:none;border-color:var(--dk)}
+.loc{margin-top:8px;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mut)}
+.loc button{border:0;background:var(--soft);color:var(--dk);border-radius:999px;min-height:38px;padding:0 14px;font-weight:800}
+.sum{margin-top:14px;background:var(--card);border-radius:18px;padding:12px 14px;box-shadow:0 1px 0 var(--line)}
+.sum div{display:flex;justify-content:space-between;font-size:14.5px;padding:3px 0}
+.sum .tt{font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:19px;border-top:1px dashed var(--line);margin-top:6px;padding-top:8px}
+.acts{display:grid;gap:8px;margin-top:16px}.acts .btn{width:100%}
+.err{color:var(--bad);font-size:13.5px;margin-top:8px;min-height:1em;font-weight:700}
+.hint{font-size:12.5px;color:var(--mut);margin-top:6px}
+.otp{letter-spacing:10px;text-align:center;font-size:24px;font-weight:800;direction:ltr}
+/* تتبع الطلب */
+.steps{display:grid;gap:0;margin:14px 0}
+.st{display:flex;gap:12px;align-items:flex-start;position:relative;padding-bottom:16px}
+.st::before{content:"";position:absolute;top:28px;bottom:0;inset-inline-start:13px;width:2px;background:var(--line)}
+.st:last-child::before{display:none}
+.st i{width:28px;height:28px;border-radius:50%;background:var(--soft);flex:none;display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--mut);font-size:14px;z-index:1}
+.st.done i{background:var(--dk);color:#fff}.st.now i{background:var(--br);color:var(--ink);box-shadow:0 0 0 5px #4bcddb40}
+.st b{display:block;font-weight:800}.st small{color:var(--mut);font-size:12.5px}
+.code{font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:40px;letter-spacing:6px;direction:ltr;text-align:center;background:var(--card);border-radius:18px;padding:6px;margin:6px 0}
+
+/* التحميل */
+.sk{background:linear-gradient(90deg,#e7f4f6 0,#f6fcfd 40%,#e7f4f6 80%);background-size:300% 100%;animation:sk 1.3s infinite;border-radius:16px}
+@keyframes sk{to{background-position:-150% 0}}
+.empty{padding:60px 20px;text-align:center}
+.empty h2{font-size:30px;margin-bottom:6px}
+.empty p{color:var(--mut);margin:0 0 18px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="ph" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
+ <symbol id="bag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></symbol>
+ <symbol id="dish" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M3 15h18M5 15a7 7 0 0 1 14 0M12 6v2M2 18h20"/></symbol>
+</svg>
+
+<header class="hd"><div class="w">
+ <div class="av" id="sAv"></div>
+ <div class="nm"><b id="sName">&nbsp;</b><small id="sStatus"></small></div>
+ <a class="btn b-br" id="sCall" hidden><svg class="i"><use href="#ph"/></svg>اتصل</a>
+</div></header>
+
+<div id="app">
+ <section class="hero"><div class="w hg">
+  <div class="ht"><div class="sk" style="height:110px;width:80%"></div></div>
+  <div class="hf sk"></div>
+ </div></section>
+ <div class="w" style="padding-top:20px;display:grid;gap:10px">
+  <div class="sk" style="height:116px"></div><div class="sk" style="height:116px"></div><div class="sk" style="height:116px"></div>
+ </div>
+</div>
+
+<footer><div class="w">
+ <div class="big">جوعان؟<br><span>اطلب بضغطة.</span></div>
+ <p id="fAbout"></p>
+ <div class="pw"><span>الطلب يوصل للمحل مباشرة عن طريق ديبو</span><a href="depo.apk" aria-label="حمّل تطبيق ديبو"><img src="assets/assets/logo/depo-ar-white.png" alt="ديبو"></a></div>
+</div></footer>
+
+<div class="bar" id="bar" role="region" aria-label="السلة"><span class="n num" id="bn">0</span><div class="t"><b id="bc"></b><small id="bs"></small></div><button class="btn" id="openCart">إتمام الطلب</button></div>
+
+<div class="ov" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT">
+ <div class="pn">
+  <div class="grab"></div>
+  <div class="pt"><h2 id="shT">طلبك</h2><button class="x" data-close aria-label="إغلاق">×</button></div>
+  <div id="shBody"></div>
+ </div>
+</div>
+
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
+import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged, connectAuthEmulator } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
+import { getFirestore, doc, getDoc, setDoc, updateDoc, collection, query, where, getDocs, onSnapshot, connectFirestoreEmulator } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
+
+// نفس مشروع تطبيق ديبو (الإعدادات العامة للويب — مو مفتاح سري)
+const fb = initializeApp({
+  apiKey: 'AIzaSyCds_x1L-d8sQPVMWb2VscwFNKy7YQnXzc',
+  authDomain: 'depo-app-2e93e.firebaseapp.com',
+  projectId: 'depo-app-2e93e',
+  appId: '1:436054711901:web:9733b2f6a3fbd49c8b77b4',
+});
+const auth = getAuth(fb), db = getFirestore(fb);
+// للتجربة على الجهاز بس (localhost?emu): يشتغل على محاكي Firebase بدل السيرفر الحقيقي
+if (location.hostname === 'localhost' && new URLSearchParams(location.search).has('emu')) {
+  connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true });
+  connectFirestoreEmulator(db, '127.0.0.1', 8085);
+}
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const iqd = (n) => Number(n || 0).toLocaleString('en-US') + ' د.ع';
+const sid = new URLSearchParams(location.search).get('s') || new URLSearchParams(location.search).get('store') || '';
+const DEFAULT_API = 'https://depo-otp.deposupport.workers.dev';
+
+let S = null, ST = {}, offers = [], cart = new Map(), mode = 'd', loc = null, me = null;
+const markup = () => (S?.type === 'restaurant' ? ST.restaurantMarkup : S?.type === 'merchant' ? ST.merchantMarkup : 0) || 0;
+const withMarkup = (p, m) => (m <= 0 || p <= 0 ? p : Math.ceil((p * (100 + m)) / 100 / 250) * 250);
+const shown = (o) => withMarkup(o.price, markup());
+const shownWas = (o) => ((o.originalPrice || 0) <= o.price ? shown(o) : withMarkup(o.originalPrice, markup()));
+const pct = (o) => (o.originalPrice > o.price ? Math.round((1 - o.price / o.originalPrice) * 100) : 0);
+const visible = (o) => o.active !== false && !o.hidden && (o.quantityLeft || 0) > 0 && !((o.expiresAt || 0) > 0 && Date.now() >= o.expiresAt);
+const isMenu = (o) => String(o.id).startsWith('mn_');
+
+// --------- الصور: صور ديبو (Firestore) أو روابط العرض ---------
+const imgCache = new Map();
+async function imgUrl(id) {
+  if (!id) return '';
+  if (/^https?:/.test(id)) {
+    const cdn = 'https://cdn.jsdelivr.net/gh/depoooooo/depo-app@media/';
+    return id.startsWith(cdn) ? 'https://raw.githubusercontent.com/depoooooo/depo-app/media/' + id.slice(cdn.length) : id;
+  }
+  if (imgCache.has(id)) return imgCache.get(id);
+  const p = getDoc(doc(db, 'images', id)).then((d) => {
+    const b = d.data()?.data;
+    if (!b) return '';
+    const mime = b.startsWith('/9j') ? 'image/jpeg' : b.startsWith('iVBOR') ? 'image/png' : b.startsWith('UklGR') ? 'image/webp' : 'image/jpeg';
+    return `data:${mime};base64,${b}`;
+  }).catch(() => '');
+  imgCache.set(id, p);
+  return p;
+}
+const io = new IntersectionObserver((es) => {
+  for (const e of es) {
+    if (!e.isIntersecting) continue;
+    io.unobserve(e.target);
+    const el = e.target;
+    imgUrl(el.dataset.img).then((u) => {
+      if (!u) return;
+      const im = new Image();
+      im.alt = el.dataset.alt || '';
+      im.decoding = 'async';
+      im.onload = () => { el.innerHTML = ''; el.appendChild(im); };
+      im.src = u;
+    });
+  }
+}, { rootMargin: '300px' });
+const lazy = (root = document) => root.querySelectorAll('[data-img]').forEach((el) => io.observe(el));
+
+// --------- الدوام ---------
+function bagMinutes() {
+  const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Baghdad', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+  return Number(p.find((x) => x.type === 'hour').value) * 60 + Number(p.find((x) => x.type === 'minute').value);
+}
+const hasHours = () => S.openFrom >= 0 && S.openTo >= 0 && S.openFrom !== S.openTo;
+function openNow() {
+  if (S.closedNow) return false;
+  if (!hasHours()) return true;
+  const m = bagMinutes();
+  return S.openFrom < S.openTo ? m >= S.openFrom && m < S.openTo : m >= S.openFrom || m < S.openTo;
+}
+function clock(m) {
+  const h = Math.floor(m / 60), mm = String(m % 60).padStart(2, '0');
+  const h12 = h % 12 === 0 ? 12 : h % 12;
+  const p = h < 12 ? (h < 5 ? 'بالليل' : 'الصبح') : h < 17 ? 'الظهر' : 'المسا';
+  return `${h12}:${mm} ${p}`;
+}
+const canOrder = () => !S.suspended && !S.webOff && openNow();
+
+// --------- التحميل ---------
+async function ready() {
+  await new Promise((r) => { const u = onAuthStateChanged(auth, (x) => { u(); r(x); }); });
+  if (!auth.currentUser) await signInAnonymously(auth);
+}
+async function load() {
+  if (!sid || sid.includes('/')) return fail('الرابط ناقص', 'تأكد من رابط المحل اللي فتحته.');
+  try { await ready(); } catch (e) { return fail('ما كدرنا نتصل', 'تأكد من الإنترنت وحدّث الصفحة.'); }
+  const sd = await getDoc(doc(db, 'stores', sid)).catch(() => null);
+  if (!sd || !sd.exists()) return fail('المحل مو موجود', 'يمكن الرابط قديم. تكدر تلگاه بتطبيق ديبو.');
+  S = { id: sid, openFrom: -1, openTo: -1, ...sd.data() };
+  const base = (await getDoc(doc(db, 'meta', 'settings')).catch(() => null))?.data() || {};
+  const city = S.city || 'mosul';
+  const cs = city === 'mosul' ? null : (await getDoc(doc(db, 'meta', 'settings_' + city)).catch(() => null))?.data();
+  ST = { ...base, ...(cs || {}) };
+  const q = await getDocs(query(collection(db, 'offers'), where('storeId', '==', sid))).catch(() => null);
+  offers = q ? q.docs.map((d) => ({ id: d.id, ...d.data() })).filter(visible) : [];
+  render();
+  // الحالة (مفتوح/مسكّر) تتحدث كل دقيقة
+  setInterval(head, 60000);
+}
+function fail(t, p) {
+  $('#app').innerHTML = `<div class="w empty"><h2>${esc(t)}</h2><p>${esc(p)}</p><a class="btn b-ink" href="depo.apk">حمّل تطبيق ديبو</a></div>`;
+}
+
+function head() {
+  const o = openNow();
+  $('#sName').textContent = S.name || 'المحل';
+  $('#sStatus').innerHTML = S.suspended ? '<i class="dot off"></i>متوقف مؤقتاً'
+    : o ? `<i class="dot"></i>مفتوح هسه${hasHours() ? ' • لحد ' + clock(S.openTo) : ''}`
+    : `<i class="dot off"></i>${S.closedNow ? 'مسكّر هسه' : 'مسكّر • يفتح ' + clock(S.openFrom)}`;
+  const av = $('#sAv');
+  if (S.imageId) { av.dataset.img = S.imageId; av.dataset.alt = S.name; io.observe(av); } else av.textContent = (S.name || 'د').trim()[0];
+  if (S.phone) { const c = $('#sCall'); c.hidden = false; c.href = 'tel:' + S.phone; }
+}
+
+function priceHtml(o) {
+  const was = shownWas(o) > shown(o) ? `<span class="was num">${iqd(shownWas(o))}</span><span class="off-tag">-${pct(o)}%</span>` : '';
+  return `<span class="pr num">${iqd(shown(o))}</span>${was}`;
+}
+function addBtn(o) {
+  const n = cart.get(o.id)?.qty || 0;
+  if (!canOrder()) return '';
+  return n ? `<div class="qty" data-id="${esc(o.id)}"><button data-d="1" aria-label="زيد">+</button><span class="num">${n}</span><button data-d="-1" aria-label="نقّص">−</button></div>`
+    : `<button class="pl" data-add="${esc(o.id)}" aria-label="أضف ${esc(o.title)}"><svg><use href="#plus"/></svg></button>`;
+}
+
+function render() {
+  document.title = `${S.name} — اطلب مباشرة`;
+  head();
+  const menu = offers.filter(isMenu).sort((a, b) => (a.sort || 0) - (b.sort || 0));
+  const deals = offers.filter((o) => !isMenu(o)).sort((a, b) => (b.orderedThisWeek || 0) - (a.orderedThisWeek || 0));
+  const rest = S.type === 'restaurant';
+  const cats = [];
+  for (const o of menu) { const c = o.category || 'عام'; if (!cats.includes(c)) cats.push(c); }
+  // الأكثر طلباً: من المنيو ويه صورة، حسب الطلبات
+  const best = menu.filter((o) => o.imageId).sort((a, b) => (b.orderedThisWeek || 0) - (a.orderedThisWeek || 0)).slice(0, 8);
+  const heroImg = S.promoImageId || best[0]?.imageId || deals.find((o) => o.imageId)?.imageId || '';
+  const words = (S.name || '').trim().split(/\s+/);
+  const h1 = words.length > 1 ? `${esc(words.slice(0, -1).join(' '))}<span>${esc(words.at(-1))}</span>` : `${esc(S.name)}<span>${rest ? 'اطلب أكلتك' : 'اطلب أغراضك'}</span>`;
+  const sub = [S.cuisine, S.area].filter(Boolean).join(' • ');
+  const own = (S.delFee ?? -1) >= 0;
+  const fee = own ? (S.delFee === 0 ? 'مجاني' : iqd(S.delFee)) : iqd(ST.deliveryFee ?? 2000);
+  let notice = '';
+  if (S.suspended) notice = '<div class="note bad">هذا المحل متوقف مؤقتاً، ما يستقبل طلبات هسه.</div>';
+  else if (S.webOff) notice = '<div class="note warn">الطلب من هذا الموقع متوقف هسه. تكدر تطلب من نفس المحل بتطبيق ديبو. <a class="btn b-ink" style="min-height:40px;padding:0 14px;font-size:14px;margin-inline-start:auto" href="depo.apk">حمّل التطبيق</a></div>';
+  else if (!openNow()) notice = `<div class="note warn">المحل ${S.closedNow ? 'مسكّر هسه' : 'مسكّر، يفتح ' + clock(S.openFrom)}. تكدر تشوف المنيو، والطلب يفتح وقت الدوام.</div>`;
+  const row = (o) => `<article class="row${canOrder() ? '' : ' off'}" id="r-${esc(o.id)}">
+      <div class="th" ${o.imageId ? `data-img="${esc(o.imageId)}" data-alt="${esc(o.title)}"` : ''}><svg class="i" style="width:30px;height:30px"><use href="#dish"/></svg></div>
+      <div class="tx"><b>${esc(o.title)}</b>${o.description ? `<p>${esc(o.description)}</p>` : ''}
+        <div class="ft"><div>${priceHtml(o)}</div><span class="slot" data-slot="${esc(o.id)}">${addBtn(o)}</span></div></div></article>`;
+  $('#app').innerHTML = `
+  <section class="hero"><div class="w hg">
+    <div class="ht"><h1>${h1}</h1><p>${esc(sub || (rest ? 'اطلب من منيونا مباشرة، ونوصّلك لباب البيت.' : 'كل اللي تحتاجه، يوصلك لباب البيت.'))}</p></div>
+    <div class="hf"><div class="ph">${esc((S.name || '').trim()[0] || '')}</div>${heroImg ? `<div style="position:absolute;inset:0" data-img="${esc(heroImg)}" data-alt="${esc(S.name)}"></div>` : ''}${S.promoText ? `<div class="promo">${esc(S.promoText)}</div>` : ''}</div>
+    <div class="facts">
+      <div class="fact"><b class="num">★ ${Number(S.rating || 5).toFixed(1)}</b><small>${S.ratingCount ? S.ratingCount + ' تقييم' : 'التقييم'}</small></div>
+      <div class="fact"><b class="num">${fee}</b><small>التوصيل${own && S.delFreeOver > 0 ? ' • مجاني فوق ' + iqd(S.delFreeOver) : ''}</small></div>
+      <div class="fact"><b class="num">${S.delMin > 0 ? iqd(S.delMin) : (S.eta || '20–40 د')}</b><small>${S.delMin > 0 ? 'أقل طلب' : 'وقت التوصيل'}</small></div>
+    </div>
+  </div><div class="w">${notice}</div></section>
+  ${best.length > 2 ? `<section class="sec w"><div class="sh"><h2>الأكثر طلباً</h2><small>اسحب ←</small></div><div class="rail">${best.map((o) => `
+    <div class="pc"><div class="pi" data-img="${esc(o.imageId)}" data-alt="${esc(o.title)}"></div>${pct(o) ? `<span class="tg">خصم ${pct(o)}%</span>` : ''}
+      <h3>${esc(o.title)}</h3><div class="ft"><div>${priceHtml(o)}</div><span class="slot" data-slot="${esc(o.id)}">${addBtn(o)}</span></div></div>`).join('')}</div></section>` : ''}
+  ${deals.length ? `<section class="sec w"><div class="sh"><h2>${rest ? 'رواجع اليوم' : 'عروض مخفّضة'}</h2><small>كميات محدودة</small></div><div class="list">${deals.map(row).join('')}</div></section>` : ''}
+  ${cats.length > 1 ? `<nav class="chips" aria-label="الأقسام"><div class="w">${cats.map((c, i) => `<button class="chip" data-go="c${i}" ${i ? '' : 'aria-current="true"'}>${esc(c)}</button>`).join('')}</div></nav>` : ''}
+  <main class="w" id="menu">${cats.map((c, i) => {
+    const l = menu.filter((o) => (o.category || 'عام') === c);
+    return `<section class="cat" id="c${i}" data-cat="${i}"><h3>${esc(c)}<small>${l.length}</small></h3><div class="list">${l.map(row).join('')}</div></section>`;
+  }).join('')}
+  ${!menu.length && !deals.length ? `<div class="empty"><h2>المنيو بعده يتجهز</h2><p>المحل بعده ما نزّل أصنافه. ارجع بعد شوية.</p></div>` : ''}</main>`;
+  $('#fAbout').textContent = `${S.name}${S.area ? ' — ' + S.area : ''}. الطلب من هذا الموقع يوصل للمحل مباشرة، وتتابعه خطوة بخطوة.`;
+  lazy();
+  spy();
+  bar();
+}
+
+// --------- الأقسام (تتبع التمرير) ---------
+function spy() {
+  const chips = [...document.querySelectorAll('.chip')];
+  if (!chips.length) return;
+  chips.forEach((c) => c.onclick = () => document.getElementById(c.dataset.go)?.scrollIntoView({ behavior: 'smooth' }));
+  const ob = new IntersectionObserver((es) => {
+    for (const e of es) if (e.isIntersecting) {
+      chips.forEach((c) => c.setAttribute('aria-current', String(c.dataset.go === e.target.id)));
+      document.querySelector(`.chip[data-go="${e.target.id}"]`)?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+    }
+  }, { rootMargin: '-130px 0px -65% 0px' });
+  document.querySelectorAll('.cat').forEach((s) => ob.observe(s));
+}
+
+// --------- السلة ---------
+const byId = (id) => offers.find((o) => o.id === id);
+function setQty(id, n) {
+  const o = byId(id);
+  if (!o) return;
+  const max = Math.min(o.quantityLeft || 0, 99);
+  if (n <= 0) cart.delete(id); else cart.set(id, { qty: Math.min(n, max) });
+  document.querySelectorAll(`[data-slot="${CSS.escape(id)}"]`).forEach((s) => (s.innerHTML = addBtn(o)));
+  bar(true);
+}
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('[data-add]');
+  if (a) return setQty(a.dataset.add, 1);
+  const q = e.target.closest('.qty button');
+  if (q) { const id = q.closest('.qty').dataset.id; return setQty(id, (cart.get(id)?.qty || 0) + Number(q.dataset.d)); }
+  if (e.target.closest('[data-close]') || e.target.id === 'sheet') closeSheet();
+});
+const items = () => [...cart].reduce((a, [id, l]) => a + shown(byId(id)) * l.qty, 0);
+const count = () => [...cart.values()].reduce((a, l) => a + l.qty, 0);
+function bar(pop) {
+  const n = count();
+  $('#bar').classList.toggle('on', n > 0 && canOrder());
+  $('#bn').textContent = n;
+  $('#bc').textContent = iqd(items());
+  $('#bs').textContent = S.delMin > 0 && items() < S.delMin ? `أقل طلب ${iqd(S.delMin)}` : 'شوف طلبك وأكّد';
+  if (pop) { $('#bn').classList.remove('pop'); void $('#bn').offsetWidth; $('#bn').classList.add('pop'); }
+}
+$('#openCart').onclick = () => openCart();
+function openSheet(title, html) { $('#shT').textContent = title; $('#shBody').innerHTML = html; $('#sheet').classList.add('on'); document.body.style.overflow = 'hidden'; lazy($('#shBody')); }
+function closeSheet() { $('#sheet').classList.remove('on'); document.body.style.overflow = ''; }
+addEventListener('keydown', (e) => e.key === 'Escape' && closeSheet());
+
+// --------- رسم التوصيل (نفس حساب السيرفر بالضبط) ---------
+async function deliveryFee(it, phone) {
+  if (mode === 'p') return 0;
+  if ((S.delFee ?? -1) >= 0) return S.delFreeOver > 0 && it >= S.delFreeOver ? 0 : S.delFee;
+  if (it >= (ST.freeDeliveryThreshold ?? 10000)) return 0;
+  if ((ST.firstOrderFree ?? true) && phone) {
+    try {
+      const prev = await getDocs(query(collection(db, 'orders'), where('customerPhone', '==', phone)));
+      if (!prev.docs.some((d) => !['cancelled', 'rejected'].includes(d.data().status))) return 0;
+    } catch { /* نكمل بالرسم العادي */ }
+  }
+  return ST.deliveryFee ?? 2000;
+}
+
+const draft = { name: localStorage.getItem('depo_w_name') || '', phone: localStorage.getItem('depo_w_phone') || '', addr: localStorage.getItem('depo_w_addr') || '' };
+function normPhone(s) {
+  let d = String(s || '').replace(/[٠-٩]/g, (c) => '٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/\D/g, '');
+  if (d.startsWith('00964')) d = d.slice(5); else if (d.startsWith('964')) d = d.slice(3);
+  if (d.startsWith('7')) d = '0' + d;
+  return d;
+}
+async function myPhone() {
+  const u = auth.currentUser;
+  if (!u || u.isAnonymous) return '';
+  try { return String((await u.getIdTokenResult()).claims.phone || ''); } catch { return ''; }
+}
+
+async function openCart() {
+  const it = items();
+  const lines = [...cart].map(([id, l]) => { const o = byId(id); return `<div class="ln"><div class="im" ${o.imageId ? `data-img="${esc(o.imageId)}"` : ''}></div><div class="t"><b>${esc(o.title)}</b><small class="num">${iqd(shown(o))}</small></div><span class="slot" data-slot="${esc(o.id)}">${addBtn(o)}</span></div>`; }).join('');
+  const pickupOk = ST.allowPickup !== false;
+  openSheet('طلبك', `${lines}
+    ${pickupOk ? `<div class="seg" role="group" aria-label="نوع الطلب"><button type="button" data-t="d" aria-pressed="${mode === 'd'}">توصيل</button><button type="button" data-t="p" aria-pressed="${mode === 'p'}">استلام من المحل</button></div>` : ''}
+    <label for="fNm">الاسم</label><input id="fNm" autocomplete="name" value="${esc(draft.name)}">
+    <label for="fPh">رقم الهاتف</label><input id="fPh" type="tel" inputmode="tel" autocomplete="tel" placeholder="07XX XXX XXXX" dir="ltr" style="text-align:right" value="${esc(draft.phone)}">
+    <div id="dW" ${mode === 'p' ? 'hidden' : ''}><label for="fAd">العنوان (المنطقة، الشارع، أقرب نقطة دالة)</label><input id="fAd" autocomplete="street-address" value="${esc(draft.addr)}">
+      <div class="loc"><button type="button" id="fLoc"><svg class="i" style="width:16px;height:16px;display:inline"><use href="#pin"/></svg> حدد موقعي</button><span id="locTx">${loc ? 'انحفظ موقعك ✓' : 'يساعد المندوب يوصلك أسرع'}</span></div></div>
+    <div class="sum" id="sum"></div>
+    <div class="err" id="err"></div>
+    <div class="acts"><button class="btn b-ink" id="go">أكّد الطلب</button></div>
+    <p class="hint">نرسلك رمز على الواتساب حتى نتأكد من رقمك، وبعدها يوصل طلبك للمحل.</p>`);
+  document.querySelectorAll('.seg button').forEach((b) => b.onclick = () => { mode = b.dataset.t; document.querySelectorAll('.seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); $('#dW').hidden = mode === 'p'; summary(); });
+  $('#fLoc') && ($('#fLoc').onclick = () => {
+    if (!navigator.geolocation) return ($('#locTx').textContent = 'متصفحك ما يدعم تحديد الموقع');
+    $('#locTx').textContent = 'لحظة…';
+    navigator.geolocation.getCurrentPosition((p) => { loc = { lat: p.coords.latitude, lng: p.coords.longitude }; $('#locTx').textContent = 'انحفظ موقعك ✓'; },
+      () => ($('#locTx').textContent = 'ما انطى إذن الموقع — اكتب العنوان بس'), { enableHighAccuracy: true, timeout: 15000 });
+  });
+  $('#go').onclick = submit;
+  summary();
+  // السلة تتحدث إذا غيّر الكمية من داخلها
+  $('#shBody').addEventListener('click', (e) => { if (e.target.closest('.qty button,[data-add]')) setTimeout(() => (count() ? summary() : closeSheet()), 0); });
+}
+async function summary() {
+  const it = items();
+  const ph = await myPhone();
+  const fee = await deliveryFee(it, ph);
+  const freeFirst = mode === 'd' && fee === 0 && !ph && (S.delFee ?? -1) < 0 && it < (ST.freeDeliveryThreshold ?? 10000);
+  $('#sum') && ($('#sum').innerHTML = `<div><span>الأصناف</span><b class="num">${iqd(it)}</b></div>
+    <div><span>${mode === 'p' ? 'الاستلام من المحل' : 'التوصيل'}</span><b class="num">${mode === 'p' ? 'مجاني' : fee === 0 ? (freeFirst ? 'مجاني لأول طلب' : 'مجاني') : iqd(fee)}</b></div>
+    <div class="tt"><span>المجموع</span><span class="num">${iqd(it + fee)}</span></div>
+    <div class="hint">الدفع كاش عند الاستلام.</div>`);
+}
+const err = (t) => ($('#err').textContent = t || '');
+
+async function submit() {
+  err('');
+  const name = $('#fNm').value.trim(), phone = normPhone($('#fPh').value), addr = $('#fAd')?.value.trim() || '';
+  if (!count()) return err('السلة فارغة');
+  if (!canOrder()) return err('المحل ما يستقبل طلبات هسه');
+  if (name.length < 2) return err('اكتب اسمك');
+  if (!/^07\d{9}$/.test(phone)) return err('اكتب رقم هاتف عراقي صحيح يبدي بـ 07');
+  if (mode === 'd' && addr.length < 6) return err('اكتب عنوانك بالتفصيل حتى يوصلك المندوب');
+  if (S.delMin > 0 && items() < S.delMin) return err(`أقل طلب من ${S.name} هو ${iqd(S.delMin)}`);
+  Object.assign(draft, { name, phone, addr });
+  localStorage.setItem('depo_w_name', name); localStorage.setItem('depo_w_phone', phone); localStorage.setItem('depo_w_addr', addr);
+  if ((await myPhone()) === phone) return place();
+  // رمز التحقق (نفس سيرفر تطبيق ديبو)
+  const btn = $('#go'); btn.disabled = true; btn.textContent = 'نرسل الرمز…';
+  try {
+    const r = await api('send', { phone, channel: 'whatsapp' });
+    otpStep(phone, r.code || '');
+  } catch (e) { err(e.message); btn.disabled = false; btn.textContent = 'أكّد الطلب'; }
+}
+async function api(path, body, token) {
+  const base = String(ST.otpServer || DEFAULT_API).replace(/\/$/, '');
+  const r = await fetch(`${base}/${path}`, { method: 'POST', headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: 'Bearer ' + token } : {}) }, body: JSON.stringify(body) })
+    .catch(() => { throw new Error('ماكو اتصال بالسيرفر — تأكد من الإنترنت'); });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || j.ok === false) throw new Error(j.error || 'صار خطأ، جرّب مرة ثانية');
+  return j;
+}
+function otpStep(phone, shownCode) {
+  openSheet('رمز التحقق', `<p style="margin:0 0 6px">دزّينا رمز من 6 أرقام على واتساب <b class="num" dir="ltr">${esc(phone)}</b></p>
+    ${shownCode ? `<p class="hint">فترة تجربة: الرمز هو <b class="num">${esc(shownCode)}</b></p>` : ''}
+    <input id="otp" class="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" value="${esc(shownCode)}">
+    <div class="err" id="err"></div>
+    <div class="acts"><button class="btn b-ink" id="vf">تأكيد وإرسال الطلب</button><button class="btn b-line" id="sms">ما وصل؟ دزه برسالة SMS</button></div>`);
+  $('#otp').focus();
+  $('#vf').onclick = async () => {
+    const code = $('#otp').value.trim();
+    if (!/^\d{6}$/.test(code)) return err('اكتب الرمز (6 أرقام)');
+    const b = $('#vf'); b.disabled = true; b.textContent = 'نتأكد…';
+    try {
+      const r = await api('verify', { phone, code });
+      if (r.needPin) throw new Error('هذا الرقم حساب خاص. اطلب من تطبيق ديبو.');
+      await signInWithCustomToken(auth, r.token);
+      await ensureUser(phone);
+      await place();
+    } catch (e) { err(e.message); b.disabled = false; b.textContent = 'تأكيد وإرسال الطلب'; }
+  };
+  $('#sms').onclick = async () => {
+    try { const r = await api('send', { phone, channel: 'sms' }); err(''); $('#sms').textContent = 'انرسل برسالة ✓'; if (r.code) $('#otp').value = r.code; } catch (e) { err(e.message); }
+  };
+}
+async function ensureUser(phone) {
+  const ref = doc(db, 'users', phone);
+  const d = await getDoc(ref).catch(() => null);
+  if (d && d.exists()) { if (!d.data().name && draft.name) await updateDoc(ref, { name: draft.name }).catch(() => {}); return; }
+  await setDoc(ref, { phone, name: draft.name, role: 'customer', createdAt: Date.now(), city: S.city || 'mosul', addresses: draft.addr ? [draft.addr] : [], follows: [], notifications: [] });
+}
+function orderId() {
+  const a = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const t = Date.now().toString(32).toUpperCase().slice(-5);
+  return 'W' + t + Array.from(crypto.getRandomValues(new Uint8Array(4)), (x) => a[x % a.length]).join('');
+}
+
+async function place() {
+  const phone = await myPhone();
+  const it = items();
+  const fee = await deliveryFee(it, phone);
+  const id = orderId();
+  const order = {
+    id, storeId: sid, pickup: mode === 'p', deliveryFee: fee, customerName: draft.name, source: 'web',
+    address: mode === 'p' ? '' : draft.addr, pickupCode: String(1000 + Math.floor(Math.random() * 9000)),
+    lines: [...cart].map(([oid, l]) => ({ offerId: oid, qty: l.qty, price: shown(byId(oid)) })),
+    loyaltyDiscount: 0, couponDiscount: 0,
+    ...(loc && mode === 'd' ? { custLat: loc.lat, custLng: loc.lng } : {}),
+  };
+  const b = $('#go') || $('#vf');
+  if (b) { b.disabled = true; b.textContent = 'نرسل طلبك…'; }
+  try {
+    const token = await auth.currentUser.getIdToken();
+    const r = await api('order/place', { order }, token);
+    // علامة «من الموقع» حتى ينحسب بطلبات موقع المحل (الزبون طرف بالطلب ويكدر يضيفها)
+    await updateDoc(doc(db, 'orders', id), { source: 'web' }).catch(() => {});
+    cart.clear(); bar();
+    document.querySelectorAll('[data-slot]').forEach((s) => (s.innerHTML = addBtn(byId(s.dataset.slot))));
+    track(id, r.order || order);
+  } catch (e) {
+    err(e.message);
+    if (b) { b.disabled = false; b.textContent = 'جرّب مرة ثانية'; }
+    // السعر أو الرسم تغيّر: نحدّث المنيو
+    if (/تغيّر|خلص/.test(e.message)) load();
+  }
+}
+
+// --------- تتبع الطلب ---------
+const STEPS = [['placed', 'وصل للمحل', 'ينتظر المحل يقبله'], ['preparing', 'يتجهز', 'المحل يجهّز طلبك'], ['ready', 'جاهز', 'خلص التجهيز'], ['onTheWay', 'بالطريق', 'المندوب جايك'], ['delivered', 'وصل', 'بالعافية!']];
+function track(id, first) {
+  const draw = (o) => {
+    const st = o.status === 'accepted' ? 'preparing' : o.status;
+    const steps = o.pickup ? STEPS.filter((s) => s[0] !== 'onTheWay') : STEPS;
+    const idx = steps.findIndex((s) => s[0] === st);
+    const bad = o.status === 'rejected' || o.status === 'cancelled';
+    const ready = o.readyAt > 0 && st === 'preparing' ? ` • جاهز تقريباً ${new Date(o.readyAt).toLocaleTimeString('ar-IQ', { hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Baghdad' })}` : '';
+    openSheet('طلبك وصل ✓', `<p style="margin:0">رقم الطلب <b class="num" dir="ltr">#${esc(id.slice(-4))}</b> من ${esc(S.name)}</p>
+      ${bad ? `<div class="note bad">${o.status === 'rejected' ? 'المحل ما كدر يقبل الطلب' : 'انلغى الطلب'}${o.rejectReason ? ': ' + esc(o.rejectReason) : ''}</div>` : `
+      <div class="steps">${steps.map((s, i) => `<div class="st ${i < idx ? 'done' : i === idx ? 'now' : ''}"><i>${i < idx ? '✓' : i + 1}</i><div><b>${s[1]}</b><small>${i === idx ? s[2] + (i === 1 ? ready : '') : ''}</small></div></div>`).join('')}</div>`}
+      ${o.pickup && !bad ? `<p style="margin:0">رمز الاستلام (انطيه للمحل):</p><div class="code">${esc(o.pickupCode || '')}</div>` : ''}
+      ${!o.pickup && !bad ? `<p class="hint">رمز التسليم: <b class="num">${esc(o.pickupCode || '')}</b> — انطيه للمندوب لمن يوصلك.</p>` : ''}
+      <div class="acts"><a class="btn b-br" href="depo.apk">حمّل تطبيق ديبو وتابع طلباتك</a><button class="btn b-line" data-close>رجوع للمنيو</button></div>`);
+  };
+  draw(first);
+  onSnapshot(doc(db, 'orders', id), (d) => { if (d.exists() && $('#sheet').classList.contains('on')) draw(d.data()); }, () => {});
+}
+
+load();
+</script>
+</body>
+</html>
