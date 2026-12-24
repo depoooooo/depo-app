@@ -113,7 +113,10 @@ h1,h2,h3{font-family:var(--d);font-weight:800;line-height:1.12}
 .pc{position:relative;flex:0 0 min(78%,330px);aspect-ratio:4/5.2;border-radius:28px;overflow:hidden;scroll-snap-align:center;background:var(--ink2);color:#fff;cursor:pointer;isolation:isolate;opacity:0;transform:translateX(-28px) scale(.96);transition:opacity .6s var(--ease),transform .7s var(--ease)}
 .rail.in .pc{opacity:1;transform:none}
 .pc .pi{position:absolute;inset:-6% -12%;z-index:-2;will-change:transform}
-.pc .pi img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.pc .pi img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease);animation:brth 9s ease-in-out infinite alternate}
+.pc:nth-child(2n) .pi img{animation-delay:-3s}.pc:nth-child(3n) .pi img{animation-delay:-6s}
+@keyframes brth{from{scale:1}to{scale:1.07}}
+@media (prefers-reduced-motion:reduce){.pc .pi img{animation:none}}
 .pc:active .pi img{transform:scale(1.05)}
 .pc::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(20,17,15,.9) 0%,rgba(20,17,15,.35) 34%,rgba(20,17,15,0) 55%)}
 .pc .tg{position:absolute;top:16px;inset-inline-start:16px;background:var(--sun);color:var(--ink);font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px;z-index:2}
@@ -167,9 +170,9 @@ h1,h2,h3{font-family:var(--d);font-weight:800;line-height:1.12}
 .tabs{position:sticky;top:64px;z-index:30;background:rgba(246,241,234,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);margin-top:34px;border-bottom:1px solid var(--line)}
 .tabs .w{position:relative;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-block:6px}
 .tabs .w::-webkit-scrollbar{display:none}
-.tab{flex:none;min-height:44px;padding:0 16px;font:700 17px/1 var(--d);color:var(--mut);border-radius:12px;transition:color .3s}
-.tab[aria-current=true]{color:var(--ink)}
-.ind{position:absolute;bottom:0;height:3px;border-radius:3px;background:var(--ink);transition:transform .45s var(--ease),width .45s var(--ease);pointer-events:none}
+.tab{position:relative;z-index:1;flex:none;min-height:38px;margin-block:8px;padding:0 16px;font:700 16.5px/1 var(--d);color:var(--mut);border-radius:999px;transition:color .35s}
+.tab[aria-current=true]{color:#fff}
+.ind{position:absolute;top:8px;height:38px;border-radius:999px;background:var(--ink);box-shadow:0 8px 18px -8px rgba(20,17,15,.55);transition:transform .45s var(--ease),width .45s var(--ease);pointer-events:none;z-index:0}
 
 .cat{padding-top:30px}
 .cat h3{font-size:clamp(28px,7.6vw,36px);margin-bottom:12px;display:flex;align-items:baseline;gap:10px}
@@ -184,8 +187,9 @@ h1,h2,h3{font-family:var(--d);font-weight:800;line-height:1.12}
 .it p{color:var(--mut);font-size:14px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px}
 .it .pz{margin-top:auto;padding-top:8px}
 .th{position:relative;width:112px;height:112px;flex:none;border-radius:18px;overflow:hidden;background:#EDE5DA;display:grid;place-items:center;color:#B9AC9C}
-.th img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
-.it.rv:not(.in) .th img{transform:scale(1.16)}
+.th img{position:absolute;inset:-16% 0 auto;width:100%;height:132%;object-fit:cover;transition:scale 1s var(--ease);will-change:transform}
+.it.rv:not(.in) .th img{scale:1.16}
+.it:hover .th img{scale:1.06}
 .th .slot{position:absolute;bottom:7px;inset-inline-end:7px;z-index:2}
 .th.noimg{background:transparent;width:auto;height:auto;align-self:flex-end}
 .th.noimg .slot{position:static}
@@ -343,7 +347,7 @@ const iqd = (n) => Number(n || 0).toLocaleString('en-US') + ' د.ع';
 const qs = new URLSearchParams(location.search);
 // الرابط: depo…/<رقم المحل> أو ?s=<رقم المحل> (الروابط القديمة)
 const pathId = decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g, ''));
-const sid = (qs.get('s') || qs.get('store') || (/^[A-Za-z0-9_-]{3,64}$/.test(pathId) ? pathId : '')).trim();
+let sid = (qs.get('s') || qs.get('store') || (/^[A-Za-z0-9_-]{3,64}$/.test(pathId) ? pathId : '')).trim();
 const DEFAULT_API = 'https://depo-otp.deposupport.workers.dev';
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -355,6 +359,76 @@ const shownWas = (o) => ((o.originalPrice || 0) <= o.price ? shown(o) : withMark
 const pct = (o) => (o.originalPrice > o.price ? Math.round((1 - o.price / o.originalPrice) * 100) : 0);
 const visible = (o) => o.active !== false && !o.hidden && (o.quantityLeft || 0) > 0 && !((o.expiresAt || 0) > 0 && Date.now() >= o.expiresAt);
 const isMenu = (o) => String(o.id).startsWith('mn_');
+
+// ---------- هوية المطعم: ألوانه (محفوظة من التطبيق، أو نطلّعها من الشعار) ----------
+const hex = (n) => '#' + (Number(n) & 0xffffff).toString(16).padStart(6, '0');
+function hsl2hex(h, s, l) {
+  const k = (n) => (n + h / 30) % 12, a = s * Math.min(l, 1 - l);
+  const f = (n) => Math.round(255 * (l - a * Math.max(-1, Math.min(k(n) - 3, Math.min(9 - k(n), 1))))).toString(16).padStart(2, '0');
+  return '#' + f(0) + f(8) + f(4);
+}
+function rgb2hsl(r, g, b) {
+  r /= 255; g /= 255; b /= 255;
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn;
+  if (!d) return [0, 0, l];
+  const s = d / (1 - Math.abs(2 * l - 1));
+  const h = mx === r ? 60 * (((g - b) / d) % 6) : mx === g ? 60 * ((b - r) / d + 2) : 60 * ((r - g) / d + 4);
+  return [(h + 360) % 360, s, l];
+}
+// نفس حساب التطبيق (StoreLook.fromAccent): عناوين داكنة، لون مميز، أرضية فاتحة
+function lookFromHsl(h, s) {
+  s = Math.max(0.35, Math.min(0.9, s));
+  return { ink: hsl2hex(h, Math.min(s, 0.62), 0.13), ink2: hsl2hex(h, Math.min(s, 0.55), 0.2), ac: hsl2hex(h, s, 0.42), ac2: hsl2hex(h, s, 0.62), paper: hsl2hex(h, Math.min(s, 0.38), 0.965), card: hsl2hex(h, Math.min(s, 0.3), 0.99) };
+}
+function applyLook(L) {
+  const r = document.documentElement.style;
+  r.setProperty('--ink', L.ink); r.setProperty('--ink2', L.ink2); r.setProperty('--ac', L.ac); r.setProperty('--ac2', L.ac2);
+  r.setProperty('--paper', L.paper); r.setProperty('--card', L.card);
+  document.querySelector('meta[name=theme-color]')?.setAttribute('content', L.ink);
+}
+function lookFromSaved(t) {
+  if (!t || t.ac == null) return null;
+  const c = (n) => { const v = Number(n) & 0xffffff; return [(v >> 16) & 255, (v >> 8) & 255, v & 255]; };
+  const [h, s] = rgb2hsl(...c(t.ac));
+  const L = lookFromHsl(h, s);
+  return { ...L, ink: hex(t.ink ?? 0x06363c), ac: hex(t.ac), paper: hex(t.paper ?? 0xf5f8f8) };
+}
+// ألوان الشعار: أكثر درجة مشبعة
+function lookFromImage(url) {
+  return new Promise((res) => {
+    const im = new Image();
+    im.onload = () => {
+      try {
+        const w = 48, h = Math.max(8, Math.round(48 * im.naturalHeight / im.naturalWidth));
+        const c = document.createElement('canvas'); c.width = w; c.height = h;
+        const x = c.getContext('2d'); x.drawImage(im, 0, 0, w, h);
+        const d = x.getImageData(0, 0, w, h).data, bins = new Array(24).fill(0), hs = new Array(24).fill(0), ss = new Array(24).fill(0);
+        for (let i = 0; i < d.length; i += 4) {
+          if (d[i + 3] < 128) continue;
+          const [H, S, L] = rgb2hsl(d[i], d[i + 1], d[i + 2]);
+          if (S < 0.22 || L < 0.12 || L > 0.9) continue;
+          const b = Math.floor(H / 15) % 24, wt = S * (1 - Math.abs(L - 0.5));
+          bins[b] += wt; hs[b] += H * wt; ss[b] += S * wt;
+        }
+        const tot = bins.reduce((a, b) => a + b, 0);
+        if (tot < 1.5) return res(null);
+        const b = bins.indexOf(Math.max(...bins));
+        res(lookFromHsl(hs[b] / bins[b], ss[b] / bins[b]));
+      } catch { res(null); }
+    };
+    im.onerror = () => res(null);
+    im.src = url;
+  });
+}
+async function storeLook() {
+  const saved = lookFromSaved(S.theme);
+  if (saved) return applyLook(saved);
+  for (const id of [S.imageId, S.coverImageId]) {
+    if (!id || /^https?:/.test(id)) continue;
+    const L = await lookFromImage(await imgUrl(id));
+    if (L) return applyLook(L);
+  }
+}
 
 // ---------- الصور: صور ديبو (Firestore) أو روابط ----------
 const imgCache = new Map();
@@ -380,8 +454,8 @@ function fill(el) {
     const im = new Image();
     im.alt = el.dataset.alt || ''; im.decoding = 'async';
     if (el.dataset.e) im.dataset.e = el.dataset.e;
-    im.style.opacity = '0'; im.style.transition = 'opacity .7s cubic-bezier(.23,1,.32,1)';
-    im.onload = () => { el.querySelectorAll(':scope > svg, :scope > .ph').forEach((x) => x.remove()); el.prepend(im); requestAnimationFrame(() => (im.style.opacity = '1')); };
+    im.style.opacity = '0'; im.style.transition = 'opacity .7s cubic-bezier(.23,1,.32,1), scale 1s cubic-bezier(.23,1,.32,1)';
+    im.onload = () => { el.querySelectorAll(':scope > svg, :scope > .ph').forEach((x) => x.remove()); el.prepend(im); requestAnimationFrame(() => { im.style.opacity = '1'; if (el.classList.contains('th') && !REDUCED) onScroll(); }); };
     im.src = u;
   });
 }
@@ -422,8 +496,14 @@ async function load() {
   try { await ready(); } catch { return fail('ما كدرنا نتصل', 'تأكد من الإنترنت وحدّث الصفحة.'); }
   let sd = null;
   try { sd = await getDoc(doc(db, 'stores', sid)); } catch { return fail('ما كدرنا نجيب المحل', 'حدّث الصفحة بعد شوية.'); }
+  // الرابط القصير باسم المحل (depo-menu.vercel.app/aljool)
+  if (!sd.exists() && /^[a-z0-9-]{3,30}$/.test(sid)) {
+    const bySlug = await getDocs(query(collection(db, 'stores'), where('slug', '==', sid))).catch(() => null);
+    if (bySlug && !bySlug.empty) { sid = bySlug.docs[0].id; sd = bySlug.docs[0]; }
+  }
   if (!sd.exists()) return fail('المحل مو موجود', 'يمكن الرابط قديم. تكدر تلگاه بتطبيق ديبو.');
   S = { id: sid, openFrom: -1, openTo: -1, ...sd.data() };
+  storeLook();
   const base = (await getDoc(doc(db, 'meta', 'settings')).catch(() => null))?.data() || {};
   const city = S.city || 'mosul';
   const cs = city === 'mosul' ? null : (await getDoc(doc(db, 'meta', 'settings_' + city)).catch(() => null))?.data();
@@ -640,6 +720,13 @@ function onScroll() {
   if (band && bi) { const r = band.getBoundingClientRect(); if (r.bottom > 0 && r.top < H) bi.style.transform = `translate3d(0,${((r.top + r.height / 2 - H / 2) / H) * -14}%,0)`; }
   const hg = $('#huge');
   if (hg) { const r = hg.getBoundingClientRect(); if (r.top < H) hg.style.transform = `translate3d(${((r.top - H) / H) * 30}%,0,0)`; }
+  // صور الأصناف تنزلق جوه إطارها ويه التمرير (مثل التطبيق)
+  document.querySelectorAll('.th img').forEach((im) => {
+    const r = im.parentElement.getBoundingClientRect();
+    if (r.bottom < -40 || r.top > H + 40) return;
+    const f = Math.max(0, Math.min(1, (r.top + r.height / 2) / H));
+    im.style.transform = `translate3d(0,${((0.5 - f) * 24).toFixed(2)}%,0)`;
+  });
 }
 addEventListener('scroll', () => { if (!tick) { tick = 1; requestAnimationFrame(onScroll); } }, { passive: true });
 
@@ -647,7 +734,7 @@ function tabs() {
   const ts = [...document.querySelectorAll('.tab')];
   if (!ts.length) return;
   const ind = $('#ind'), box = $('#tabs');
-  const place = (t) => { ind.style.width = t.offsetWidth - 16 + 'px'; ind.style.transform = `translateX(${t.offsetLeft - box.offsetLeft + 8 - (box.scrollWidth - box.clientWidth) * 0}px)`; ind.style.left = '0'; };
+  const place = (t) => { ind.style.width = t.offsetWidth + 'px'; ind.style.transform = `translateX(${t.offsetLeft - box.offsetLeft}px)`; ind.style.left = '0'; };
   const set = (id) => ts.forEach((t) => { const on = t.dataset.go === id; t.setAttribute('aria-current', String(on)); if (on) { place(t); t.scrollIntoView({ inline: 'center', block: 'nearest', behavior: REDUCED ? 'auto' : 'smooth' }); } });
   requestAnimationFrame(() => place(ts[0]));
   ts.forEach((t) => (t.onclick = () => { set(t.dataset.go); document.getElementById(t.dataset.go)?.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth' }); }));
