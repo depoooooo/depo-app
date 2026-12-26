@@ -279,6 +279,34 @@ input:focus{outline:none;border-color:var(--ac)}
 .st b{display:block;font-weight:800}.st small{color:var(--mut);font-size:13px}
 .code{font:800 40px/1.2 var(--d);letter-spacing:6px;direction:ltr;text-align:center;background:var(--card);border-radius:18px;padding:6px;margin:6px 0}
 
+/* منيو الصالة (QR الطاولة) */
+#capH{display:none}.dine #capH{display:inline-flex}.dine .hd #shareB,.dine .hd #callB{display:none!important}
+.hd .mini .tb{font:800 13px/1 var(--b);background:var(--sun);color:var(--ink);border-radius:999px;padding:5px 10px;white-space:nowrap}
+.tblp{display:inline-flex;align-items:center;gap:9px;background:var(--sun);color:var(--ink);border-radius:999px;padding:7px 18px 7px 12px;font:800 22px/1 var(--d);margin-bottom:14px;animation:fdin .7s var(--ease) both}
+.tblp svg{width:24px;height:24px}.tblp small{font:700 13px/1 var(--b);opacity:.72}
+.tblbar{display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:20px;padding:12px 16px;margin-bottom:12px}
+.tblbar svg{width:28px;height:28px;color:var(--sun);flex:none}.tblbar b{font:800 28px/1 var(--d);color:var(--sun)}
+.tblbar .tt{flex:1;line-height:1.3}.tblbar small{display:block;font-size:12.5px;opacity:.72}
+textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);resize:none;transition:border-color .2s}
+textarea:focus{outline:none;border-color:var(--ac)}
+.lnw{background:var(--card);border-radius:18px;margin-bottom:8px;padding-bottom:8px}.lnw .ln{margin:0}
+.lnn{display:block;width:calc(100% - 16px);margin:0 8px;padding:9px 12px;font-size:14px;border-radius:12px;background:var(--paper)}
+.dord{background:var(--card);border-radius:20px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 0 var(--line)}
+.dord .dh{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:800}
+.dord .dl{font-size:13.5px;color:var(--mut);margin-top:6px;line-height:1.6}.dord .dl em{color:var(--bad);font-style:normal;font-weight:700}
+.dord .steps{margin:10px 0 0}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 11px;font-weight:800;font-size:13px;white-space:nowrap}
+.chip.p{background:#FFF3D6;color:#7A4B00}.chip.c{background:#E3F4F5;color:var(--ac)}.chip.r{background:#E2F4EA;color:var(--ok)}.chip.d{background:#EDE5DA;color:var(--mut)}.chip.x{background:#FBE3E4;color:var(--bad)}
+.dpill{position:fixed;z-index:45;left:16px;right:16px;bottom:max(16px,env(safe-area-inset-bottom));margin:auto;max-width:520px;display:flex;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:999px;padding:9px 9px 9px 16px;box-shadow:0 18px 40px -16px rgba(0,0,0,.6);transform:translateY(160%);transition:transform .45s var(--sheet)}
+.dpill.on{transform:none}.dpill>svg{width:24px;height:24px;color:var(--sun);flex:none;margin-inline-start:4px}
+.dpill .t{flex:1;line-height:1.25;min-width:0}.dpill b{font:800 16px/1.2 var(--d);display:block}.dpill small{font-size:12.5px;opacity:.72;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dpill .btn{min-height:42px;padding:0 16px;background:var(--sun);color:var(--ink)}
+.cap{display:grid;gap:10px}
+.cap button{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:20px;padding:16px;text-align:start;box-shadow:inset 0 0 0 1.5px var(--line);transition:box-shadow .25s,transform .18s var(--ease)}
+.cap button:active{transform:scale(.98)}.cap button svg{width:30px;height:30px;color:var(--ac);flex:none}
+.cap b{font:800 20px/1.2 var(--d);display:block}.cap small{color:var(--mut);font-size:13px}
+.cap button.done{box-shadow:inset 0 0 0 2px var(--ok)}.cap button.done svg{color:var(--ok)}
+
 /* التحميل */
 .sk{background:linear-gradient(90deg,#EDE5DA 0,#F8F3EC 40%,#EDE5DA 80%);background-size:300% 100%;animation:sk 1.3s infinite;border-radius:18px}
 @keyframes sk{to{background-position:-150% 0}}
@@ -299,6 +327,9 @@ input:focus{outline:none;border-color:var(--ac)}
  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
  <symbol id="bag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8zM9 8V6a3 3 0 0 1 6 0v2"/></symbol>
  <symbol id="chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m6-6-6 6 6 6"/></symbol>
+ <symbol id="tbl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 9h18M5 9l1 11M19 9l-1 11M8 9V6.5a4 4 0 0 1 8 0V9M9 14h6"/></symbol>
+ <symbol id="bell" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2.2 2.2 0 0 0 4 0"/></symbol>
+ <symbol id="bill" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3"/></symbol>
  <symbol id="tag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 12V4h8l10 10-8 8zM7.5 7.5h.01"/></symbol>
 </svg>
 
@@ -307,6 +338,7 @@ input:focus{outline:none;border-color:var(--ac)}
  <span class="sp"></span>
  <button class="ic b-gl" id="shareB" aria-label="شارك المنيو"><svg class="i"><use href="#share"/></svg></button>
  <a class="btn b-gl" id="callB" style="min-height:44px;padding:0 16px" hidden><svg class="i"><use href="#ph"/></svg>اتصل</a>
+ <button class="btn b-gl" id="capH" style="min-height:44px;padding:0 16px" aria-label="نادِ الكابتن"><svg class="i"><use href="#bell"/></svg>الكابتن</button>
 </header>
 
 <div id="app">
@@ -322,6 +354,7 @@ input:focus{outline:none;border-color:var(--ac)}
  <div class="pw"><span>الطلب يوصل للمحل مباشرة عن طريق ديبو</span><a href="/app" aria-label="ديبو"><img src="/depo-white.png" alt="ديبو"></a></div>
 </div></footer>
 
+<div class="dpill" id="dpill" role="region" aria-label="طلبات طاولتك"><svg><use href="#tbl"/></svg><div class="t"><b id="dpT"></b><small id="dpS"></small></div><button class="btn" id="dpB">تابع</button></div>
 <div class="bar" id="bar" role="region" aria-label="السلة"><span class="n"><svg><use href="#bag"/></svg><b class="num" id="bn">0</b></span><div class="t"><b id="bc" class="num"></b><small id="bs"></small></div><button class="btn" id="openCart">إتمام الطلب</button></div>
 
 <div class="ov" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT">
@@ -349,10 +382,14 @@ const qs = new URLSearchParams(location.search);
 const pathId = decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g, ''));
 let sid = (qs.get('s') || qs.get('store') || (/^[A-Za-z0-9_-]{3,64}$/.test(pathId) ? pathId : '')).trim();
 const DEFAULT_API = 'https://depo-otp.deposupport.workers.dev';
+// منيو الصالة: كود الطاولة يفتح نفس الرابط + ?t=<رقم الطاولة>. بسعر المطعم، بدون توصيل ولا تسجيل
+const TABLE = String(qs.get('t') || qs.get('table') || '').replace(/[٠-٩]/g, (c) => '٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/[^0-9A-Za-z]/g, '').slice(0, 4);
+const DINE = !!TABLE;
+if (DINE) document.documentElement.classList.add('dine');
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 let S = null, ST = {}, offers = [], cart = new Map(), mode = 'd', loc = null;
-const markup = () => (S?.type === 'restaurant' ? ST.restaurantMarkup : S?.type === 'merchant' ? ST.merchantMarkup : 0) || 0;
+const markup = () => (DINE ? 0 : (S?.type === 'restaurant' ? ST.restaurantMarkup : S?.type === 'merchant' ? ST.merchantMarkup : 0) || 0);
 const withMarkup = (p, m) => (m <= 0 || p <= 0 ? p : Math.ceil((p * (100 + m)) / 100 / 250) * 250);
 const shown = (o) => withMarkup(o.price, markup());
 const shownWas = (o) => ((o.originalPrice || 0) <= o.price ? shown(o) : withMarkup(o.originalPrice, markup()));
@@ -481,7 +518,7 @@ function clock(m) {
   const h12 = h % 12 === 0 ? 12 : h % 12;
   return `${h12}:${mm} ${h < 12 ? (h < 5 ? 'بالليل' : 'الصبح') : h < 17 ? 'الظهر' : 'المسا'}`;
 }
-const canOrder = () => !S.suspended && !S.webOff && openNow();
+const canOrder = () => !S.suspended && (DINE ? !S.dineOff : !S.webOff) && openNow();
 const statusHtml = () => S.suspended ? '<i class="dot off"></i>متوقف مؤقتاً'
   : openNow() ? `<i class="dot"></i>مفتوح هسه${hasHours() ? ' • لحد ' + clock(S.openTo) : ''}`
   : `<i class="dot off"></i>${S.closedNow ? 'مسكّر هسه' : 'مسكّر • يفتح ' + clock(S.openFrom)}`;
@@ -538,7 +575,7 @@ function itemRow(o, i) {
 
 function render() {
   const rest = S.type === 'restaurant';
-  document.title = `${S.name} — اطلب مباشرة`;
+  document.title = DINE ? `${S.name} — طاولة ${TABLE}` : `${S.name} — اطلب مباشرة`;
   const menu = offers.filter(isMenu).sort((a, b) => (a.sort || 0) - (b.sort || 0));
   const deals = offers.filter((o) => !isMenu(o)).sort((a, b) => (b.orderedThisWeek || 0) - (a.orderedThisWeek || 0));
   const cats = [];
@@ -559,6 +596,8 @@ function render() {
   const fee = feeN === 0 ? 'مجاني' : `<span data-count="${feeN}">${Number(feeN).toLocaleString('en-US')}</span> د.ع`;
   let notice = '';
   if (S.suspended) notice = '<div class="note bad">هذا المحل متوقف مؤقتاً، ما يستقبل طلبات هسه.</div>';
+  else if (DINE && S.dineOff) notice = '<div class="note warn">الطلب من الطاولة متوقف هسه. تكدر تشوف المنيو وتطلب من الكابتن.</div>';
+  else if (DINE) notice = '';
   else if (S.webOff) notice = '<div class="note warn">الطلب من هذا الرابط متوقف هسه. تكدر تطلب من نفس المحل بتطبيق ديبو. <a class="btn b-ink" style="min-height:40px;padding:0 14px;font-size:14px;margin-inline-start:auto" href="/app">حمّل التطبيق</a></div>';
   else if (!openNow()) notice = `<div class="note warn">المحل ${S.closedNow ? 'مسكّر هسه' : 'مسكّر، يفتح ' + clock(S.openFrom)}. تكدر تشوف المنيو، والطلب يفتح وقت الدوام.</div>`;
   // الاسم يطلع كلمة كلمة من تحت (نفس حركة 360)
@@ -573,22 +612,26 @@ function render() {
     <div class="ph">${letter}</div>
     ${coverImg ? `<div class="bg" id="cbg" data-img="${esc(coverImg)}" data-alt="${esc(S.name)}" data-e="${STEAM}"></div>` : ''}
     <div class="tags" id="tags">${rating ? `<span class="ftag ft1"><svg><use href="#star"/></svg><b class="num">${rating}</b>تقييم</span>` : `<span class="ftag ft1"><b>جديد</b>على ديبو</span>`}
-    <span class="ftag ft2"><b class="num">${esc(S.eta || '20–40')}</b>${/د/.test(S.eta || '') ? '' : 'دقيقة'}</span></div>
-    <div class="ttl w" id="ttl"><span class="kick" id="kick">${statusHtml()}</span><h1>${title}</h1>
-      <div class="ctas">${firstCat || best.length ? `<a class="btn b-sun shine" href="#${firstCat || 'best'}" data-jump>شوف المنيو واطلب</a>` : ''}${S.phone ? `<a class="btn b-gl" href="tel:${esc(S.phone)}" aria-label="اتصل بالمحل"><svg class="i"><use href="#ph"/></svg>اتصل</a>` : ''}</div></div>
+    ${DINE ? `<span class="ftag ft2"><b>للطاولة</b>مباشرة</span>` : `<span class="ftag ft2"><b class="num">${esc(S.eta || '20–40')}</b>${/د/.test(S.eta || '') ? '' : 'دقيقة'}</span>`}</div>
+    <div class="ttl w" id="ttl">${DINE ? `<span class="tblp"><svg><use href="#tbl"/></svg>طاولة <span class="num">${esc(TABLE)}</span><small>منيو الصالة</small></span><br>` : ''}<span class="kick" id="kick">${statusHtml()}</span><h1>${title}</h1>
+      <div class="ctas">${firstCat || best.length ? `<a class="btn b-sun shine" href="#${firstCat || 'best'}" data-jump>${DINE ? 'شوف المنيو واطلب للطاولة' : 'شوف المنيو واطلب'}</a>` : ''}${DINE ? `<button class="btn b-gl" data-cap><svg class="i"><use href="#bell"/></svg>الكابتن</button>` : S.phone ? `<a class="btn b-gl" href="tel:${esc(S.phone)}" aria-label="اتصل بالمحل"><svg class="i"><use href="#ph"/></svg>اتصل</a>` : ''}</div></div>
   </section>
   <div class="w">
     <div class="card fade">
       <div class="top">
         <div class="av" ${S.imageId ? `data-img="${esc(S.imageId)}" data-alt="${esc(S.name)}"` : ''}>${S.imageId ? '' : letter}</div>
-        <div class="nm"><h2>${esc(S.name)}</h2><p>${esc(sub || (rest ? 'اطلب من منيونا مباشرة، ونوصّلك لباب البيت' : 'كل اللي تحتاجه، يوصلك لباب البيت'))}</p>
+        <div class="nm"><h2>${esc(S.name)}</h2><p>${esc(DINE ? 'منيو الصالة: اطلب من طاولتك، وطلبك يروح للمطبخ مباشرة' : sub || (rest ? 'اطلب من منيونا مباشرة، ونوصّلك لباب البيت' : 'كل اللي تحتاجه، يوصلك لباب البيت'))}</p>
           ${S.ratingCount ? `<span class="rate num"><svg class="i" style="width:15px;height:15px;color:#E8A100"><use href="#star"/></svg><span data-count="${rating}" data-dec="1">${rating}</span> <small style="font-weight:500">(${S.ratingCount})</small></span>` : `<span class="rate">جديد على ديبو</span>`}</div>
       </div>
-      <div class="stats">
+      ${DINE ? `<div class="stats">
+        <div><b class="num">${esc(TABLE)}</b><small>رقم طاولتك</small></div>
+        <div><b>للمطبخ</b><small>طلبك يوصل مباشرة</small></div>
+        <div><b>بالمطعم</b><small>الدفع بعد الأكل</small></div>
+      </div>` : `<div class="stats">
         <div><b class="num">${esc(S.eta || '20–40 د')}</b><small>وقت التوصيل</small></div>
         <div><b class="num">${fee}</b><small>${own && S.delFreeOver > 0 ? 'مجاني فوق ' + iqd(S.delFreeOver) : 'التوصيل'}</small></div>
         <div><b class="num">${S.delMin > 0 ? `<span data-count="${S.delMin}">${Number(S.delMin).toLocaleString('en-US')}</span> د.ع` : 'كاش'}</b><small>${S.delMin > 0 ? 'أقل طلب' : 'الدفع عند الاستلام'}</small></div>
-      </div>
+      </div>`}
       ${S.promoText ? `<div class="promo"><svg class="i"><use href="#tag"/></svg>${esc(S.promoText)}</div>` : ''}
       ${notice}
     </div>
@@ -616,9 +659,12 @@ function render() {
   const hAv = $('#hAv');
   if (S.imageId) { hAv.dataset.img = S.imageId; } else hAv.textContent = letter;
   $('#hName').textContent = S.name;
+  if (DINE && !$('#hTb')) $('#hName').insertAdjacentHTML('afterend', `<span class="tb" id="hTb">طاولة ${esc(TABLE)}</span>`);
   $('#huge').textContent = S.name;
   if (S.phone) { const c = $('#callB'); c.hidden = false; c.href = 'tel:' + S.phone; }
-  $('#fAbout').textContent = `${S.name}${S.area ? ' — ' + S.area : ''}. الطلب من هنا يوصل للمحل مباشرة وتتابعه خطوة بخطوة. الدفع كاش عند الاستلام.`;
+  $('#fAbout').textContent = DINE ? `${S.name}. اطلب من طاولتك، وطلبك يوصل للمطبخ مباشرة وتتابعه لحد ما يوصلك. الدفع بالمطعم بعد الأكل.`
+    : `${S.name}${S.area ? ' — ' + S.area : ''}. الطلب من هنا يوصل للمحل مباشرة وتتابعه خطوة بخطوة. الدفع كاش عند الاستلام.`;
+  if (DINE) { dinePill(); if (!dineFetched) { dineFetched = true; dineFetch().then(dinePill); } }
   lazy(); reveal(); tabs(); bar(); railFx(); story(); counters(); onScroll();
   $('#rail')?.addEventListener('scroll', () => requestAnimationFrame(railFx), { passive: true });
   if (coverImg) fill($('#cbg')).then(() => window.depoSteam && window.depoSteam());
@@ -762,7 +808,7 @@ function setQty(id, n, from) {
   if (!o) return;
   const before = cart.get(id)?.qty || 0;
   const max = Math.min(o.quantityLeft || 0, 99);
-  if (n <= 0) cart.delete(id); else cart.set(id, { qty: Math.min(n, max) });
+  if (n <= 0) cart.delete(id); else cart.set(id, { ...(cart.get(id) || {}), qty: Math.min(n, max) });
   document.querySelectorAll(`[data-slot="${CSS.escape(id)}"]`).forEach((s) => (s.innerHTML = addBtn(o)));
   if (n > before) fly(from, o);
   if (n > 0) requestAnimationFrame(() => document.querySelectorAll(`[data-slot="${CSS.escape(id)}"] .qty span`).forEach((x) => x.classList.add('tap')));
@@ -777,6 +823,8 @@ document.addEventListener('click', (e) => {
   const q = e.target.closest('.qty button');
   if (q) { e.stopPropagation(); const id = q.closest('.qty').dataset.id; return setQty(id, (cart.get(id)?.qty || 0) + Number(q.dataset.d), q); }
   if (e.target.closest('[data-close]') || e.target.id === 'sheet') return closeSheet();
+  if (e.target.closest('[data-cap]')) return openCaptain();
+  if (e.target.closest('[data-more]')) { closeSheet(); return document.querySelector('#menu,#best')?.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth' }); }
   const op = e.target.closest('[data-open]');
   if (op && !e.target.closest('#sheet')) openItem(byId(op.dataset.open));
 });
@@ -787,7 +835,8 @@ function bar(pop) {
   $('#bar').classList.toggle('on', n > 0 && canOrder());
   $('#bn').textContent = n;
   $('#bc').textContent = iqd(items());
-  $('#bs').textContent = S.delMin > 0 && items() < S.delMin ? `أقل طلب ${iqd(S.delMin)}` : 'شوف طلبك وأكّد';
+  $('#bs').textContent = DINE ? `طاولة ${TABLE} • شوف طلبك وأرسله للمطبخ` : S.delMin > 0 && items() < S.delMin ? `أقل طلب ${iqd(S.delMin)}` : 'شوف طلبك وأكّد';
+  if (DINE) dinePill();
   if (pop) { const b = $('#bn'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
 }
 $('#openCart').onclick = () => openCart();
@@ -805,6 +854,7 @@ function closeSheet(fromBack) {
   if (!$('#sheet').classList.contains('on')) return;
   $('#sheet').classList.remove('on'); $('#sheet').style.background = ''; $('#pn').style.transform = ''; document.body.style.overflow = '';
   if (!fromBack && history.state && history.state.sheet) try { history.back(); } catch { /* */ }
+  if (DINE) setTimeout(dinePill, 350);
 }
 // زر الرجوع بالتلفون يسد اللوحة بدل ما يطلع من الموقع
 addEventListener('popstate', () => closeSheet(true));
@@ -836,11 +886,14 @@ function openItem(o) {
   openSheet('', `<div class="det">${o.imageId ? `<div class="hero"${rest ? ' data-steam="0.75"' : ''} data-img="${esc(o.imageId)}" data-alt="${esc(o.title)}" data-e="${STEAM}"></div>` : ''}
     <h2>${esc(o.title)}</h2>${o.description ? `<p>${esc(o.description)}</p>` : ''}
     <div class="row"><div>${priceHtml(o)}</div><span class="slot" data-slot="${esc(o.id)}">${addBtn(o)}</span></div>
-    ${canOrder() ? `<div class="acts"><button class="btn b-ink" id="addGo">${cart.get(o.id) ? 'شوف طلبك' : 'أضف للطلب'}</button></div>` : '<p class="hint">الطلب يفتح وقت الدوام.</p>'}</div>`);
+    ${DINE && canOrder() ? `<label for="iNt">ملاحظة على الصنف (اختياري)</label><input id="iNt" maxlength="120" placeholder="بدون بصل، صوص زيادة، مستوي زين…" value="${esc(cart.get(o.id)?.note || '')}">` : ''}
+    ${canOrder() ? `<div class="acts"><button class="btn b-ink" id="addGo">${cart.get(o.id) ? 'شوف طلبك' : 'أضف للطلب'}</button></div>` : `<p class="hint">${DINE && S.dineOff ? 'اطلب هذا الصنف من الكابتن.' : 'الطلب يفتح وقت الدوام.'}</p>`}</div>`);
+  const nt = $('#iNt');
+  if (nt) nt.oninput = () => { const l = cart.get(o.id); if (l) l.note = nt.value.trim(); };
   const h = $('#shBody .hero');
   if (h) fill(h).then(() => window.depoSteam && window.depoSteam($('#shBody')));
   const g = $('#addGo');
-  if (g) g.onclick = () => { if (!cart.get(o.id)) setQty(o.id, 1, g); closeSheet(); if (cart.get(o.id) && g.textContent.includes('شوف')) openCart(); };
+  if (g) g.onclick = () => { const was = !!cart.get(o.id); if (!was) setQty(o.id, 1, g); if (nt && cart.get(o.id)) cart.get(o.id).note = nt.value.trim(); closeSheet(); if (was) openCart(); };
 }
 
 // ---------- رسم التوصيل (نفس حساب السيرفر) ----------
@@ -869,6 +922,7 @@ async function myPhone() {
   try { return String((await u.getIdTokenResult()).claims.phone || ''); } catch { return ''; }
 }
 async function openCart() {
+  if (DINE) return openDineCart();
   const lines = [...cart].map(([id]) => { const o = byId(id); return `<div class="ln"><div class="th" ${o.imageId ? `data-img="${esc(o.imageId)}"` : ''}><svg class="i"><use href="#dish"/></svg></div><div class="t"><b>${esc(o.title)}</b><small class="num">${iqd(shown(o))}</small></div><span class="slot" data-slot="${esc(o.id)}">${addBtn(o)}</span></div>`; }).join('');
   const pickupOk = ST.allowPickup !== false;
   openSheet('طلبك', `${lines}
@@ -1001,6 +1055,148 @@ function track(id, first) {
   };
   draw(first);
   onSnapshot(doc(db, 'orders', id), (d) => { if (d.exists() && $('#sheet').classList.contains('on')) draw(d.data()); }, () => {});
+}
+
+// ============== منيو الصالة: الطلب للطاولة، المتابعة، ونداء الكابتن ==============
+const DKEY = `depo_dine:${sid}:${TABLE}`;
+const dineList = () => { try { return JSON.parse(localStorage.getItem(DKEY) || '[]').filter((x) => Date.now() - x.at < 5 * 3600e3); } catch { return []; } };
+const dineSave = (id) => localStorage.setItem(DKEY, JSON.stringify([...dineList(), { id, at: Date.now() }].slice(-8)));
+let dineState = {}, dinePoll = 0, dineFetched = false;
+const D_STEPS = [['placed', 'وصل للمطبخ', 'ينتظر المطعم يأكّده'], ['preparing', 'يتحضّر', 'المطبخ شغّال على طلبك'], ['ready', 'جاهز', 'الكابتن جايبه لطاولتك'], ['delivered', 'انقدّم', 'بالعافية!']];
+const dStep = (st) => (st === 'accepted' ? 'preparing' : st);
+const dChip = (o) => {
+  const st = dStep(o.status);
+  if (st === 'rejected' || st === 'cancelled') return '<span class="chip x">انلغى</span>';
+  return { placed: '<span class="chip p">وصل للمطبخ</span>', preparing: '<span class="chip c">يتحضّر</span>', ready: '<span class="chip r">جاهز، جاي لطاولتك</span>', delivered: '<span class="chip d">انقدّم ✓</span>' }[st] || '';
+};
+const tblBar = (sub) => `<div class="tblbar"><svg><use href="#tbl"/></svg><div class="tt">طاولة <b class="num">${esc(TABLE)}</b><small>${sub}</small></div></div>`;
+
+function openDineCart() {
+  const lines = [...cart].map(([id, l]) => { const o = byId(id); return `<div class="lnw"><div class="ln"><div class="th" ${o.imageId ? `data-img="${esc(o.imageId)}"` : ''}><svg class="i"><use href="#dish"/></svg></div><div class="t"><b>${esc(o.title)}</b><small class="num">${iqd(shown(o))}</small></div><span class="slot" data-slot="${esc(o.id)}">${addBtn(o)}</span></div>
+    <input class="lnn" data-note="${esc(id)}" maxlength="120" placeholder="ملاحظة على ${esc(o.title)} (اختياري)" value="${esc(l.note || '')}"></div>`; }).join('');
+  openSheet('طلب الطاولة', `${tblBar('الطلب يروح للمطبخ مباشرة، والكابتن يجيبه لطاولتك')}${lines}
+    <label for="fNt">ملاحظة للمطبخ (اختياري)</label><textarea id="fNt" rows="2" maxlength="300" placeholder="مثلاً: نريد الأكل ينزل سوة، صحون زيادة…">${esc(draft.dnote || '')}</textarea>
+    <label for="fNm">اسمك (اختياري)</label><input id="fNm" autocomplete="given-name" maxlength="40" value="${esc(draft.name)}">
+    <div class="sum" id="sum"></div><div class="err" id="err"></div>
+    <div class="acts"><button class="btn b-ink" id="go">أرسل الطلب للمطبخ</button></div>
+    <p class="hint">ما تحتاج حساب ولا رقم هاتف. الدفع بالمطعم بعد الأكل.</p>`);
+  $('#shBody').querySelectorAll('[data-note]').forEach((i) => (i.oninput = () => { const l = cart.get(i.dataset.note); if (l) l.note = i.value.trim(); }));
+  $('#fNt').oninput = () => (draft.dnote = $('#fNt').value);
+  $('#go').onclick = placeDine;
+  dineSummary();
+  $('#shBody').addEventListener('click', (e) => { if (e.target.closest('.qty button,[data-add]')) setTimeout(() => (count() ? (dineSummary(), $('#shBody').querySelectorAll('.lnw').forEach((w) => { const id = w.querySelector('[data-note]').dataset.note; if (!cart.get(id)) w.remove(); })) : closeSheet()), 0); });
+}
+function dineSummary() {
+  $('#sum') && ($('#sum').innerHTML = `<div><span>عدد الأصناف</span><b class="num">${count()}</b></div>
+    <div class="tt"><span>المجموع</span><span class="num">${iqd(items())}</span></div>
+    <div class="hint">بسعر المطعم نفسه، بدون أي رسوم.</div>`);
+}
+async function placeDine() {
+  err('');
+  if (!count()) return err('الطلب فارغ');
+  if (!canOrder()) return err(S.dineOff ? 'الطلب من الطاولة متوقف هسه، اطلب من الكابتن' : 'المطعم ما يستقبل طلبات هسه');
+  const name = ($('#fNm')?.value || '').trim().slice(0, 40);
+  if (name) { draft.name = name; localStorage.setItem('depo_w_name', name); }
+  const id = 'T' + orderId().slice(1);
+  const order = {
+    id, storeId: sid, source: 'dine', table: TABLE, pickup: true, deliveryFee: 0, customerName: name,
+    note: ($('#fNt')?.value || '').trim().slice(0, 300),
+    lines: [...cart].map(([oid, l]) => ({ offerId: oid, qty: l.qty, price: shown(byId(oid)), note: String(l.note || '').trim().slice(0, 120) })),
+    loyaltyDiscount: 0, couponDiscount: 0,
+  };
+  const b = $('#go');
+  if (b) { b.disabled = true; b.textContent = 'نرسله للمطبخ…'; }
+  let token = '';
+  try { const u = auth.currentUser; if (u && !u.isAnonymous) token = await u.getIdToken(); } catch { /* بدون حساب */ }
+  try {
+    const r = await api('order/place', { order }, token);
+    cart.clear(); draft.dnote = ''; bar();
+    document.querySelectorAll('[data-slot]').forEach((x) => (x.innerHTML = addBtn(byId(x.dataset.slot))));
+    dineSave(id);
+    dineState[id] = { id, status: 'placed', lines: r.order?.lines || order.lines.map((l) => ({ ...l, title: byId(l.offerId)?.title || '' })), createdAt: Date.now() };
+    dineTrack(true);
+    if (navigator.vibrate) navigator.vibrate([10, 40, 10]);
+  } catch (e) {
+    err(e.message);
+    if (b) { b.disabled = false; b.textContent = 'جرّب مرة ثانية'; }
+    if (/تغيّر|خلص/.test(e.message)) load();
+  }
+}
+async function dineFetch() {
+  const ids = dineList().map((x) => x.id);
+  if (!ids.length) return [];
+  try {
+    const r = await api('dine/status', { storeId: sid, ids });
+    for (const o of r.orders || []) dineState[o.id] = o;
+  } catch { /* نحاول بعدين */ }
+  return ids.map((id) => dineState[id]).filter(Boolean);
+}
+function dineOrdHtml(o, big) {
+  const st = dStep(o.status), bad = st === 'rejected' || st === 'cancelled';
+  const idx = D_STEPS.findIndex((x) => x[0] === st);
+  const rd = o.readyAt > 0 && st === 'preparing' ? ` • جاهز تقريباً ${new Date(o.readyAt).toLocaleTimeString('ar-IQ', { hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Baghdad' })}` : '';
+  const items = (o.lines || []).map((l) => `${l.qty}× ${esc(l.title)}${l.note ? ` <em>(${esc(l.note)})</em>` : ''}`).join('، ');
+  return `<div class="dord"><div class="dh"><span>طلب <span class="num" dir="ltr">#${esc(o.id.slice(-4))}</span></span>${dChip(o)}</div>
+    <div class="dl">${items}</div>
+    ${bad ? `<div class="note bad" style="margin-top:8px">${o.status === 'rejected' ? 'المطعم ما كدر يحضّر الطلب' : 'انلغى الطلب'}${o.rejectReason ? ': ' + esc(o.rejectReason) : ''}. نادِ الكابتن إذا تحتاج.</div>`
+      : big ? `<div class="steps">${D_STEPS.map((x, i) => `<div class="st ${i < idx ? 'done' : i === idx ? 'now' : ''}"><i>${i < idx ? '✓' : i + 1}</i><div><b>${x[1]}</b><small>${i === idx ? x[2] + (i === 1 ? rd : '') : ''}</small></div></div>`).join('')}</div>` : ''}</div>`;
+}
+async function dineTrack(fresh) {
+  const draw = (list) => {
+    const live = [...list].sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+    const title = fresh ? 'طلبك وصل للمطبخ ✓' : 'طلبات طاولتك';
+    const html = `${tblBar(live.length > 1 ? `${live.length} طلبات على طاولتك` : 'نتابع طلبك لحد ما يوصلك')}
+      ${live.map((o, i) => dineOrdHtml(o, i === 0)).join('')}
+      <div class="acts"><button class="btn b-sun" data-more>اطلب شي ثاني</button><button class="btn b-ln" data-cap><svg class="i"><use href="#bell"/></svg>نادِ الكابتن أو اطلب الحساب</button></div>`;
+    if ($('#sheet').classList.contains('on') && $('#shT').textContent === title) { $('#shBody').innerHTML = html; } else openSheet(title, html);
+  };
+  const first = dineList().map((x) => dineState[x.id]).filter(Boolean);
+  if (first.length) draw(first);
+  draw(await dineFetch());
+  clearInterval(dinePoll);
+  dinePoll = setInterval(async () => {
+    if (!$('#sheet').classList.contains('on') || !/طاولت|المطبخ/.test($('#shT').textContent)) { clearInterval(dinePoll); dinePill(); return; }
+    if (document.hidden) return;
+    draw(await dineFetch());
+  }, 6000);
+}
+let pillPoll = 0;
+async function dinePill() {
+  const p = $('#dpill');
+  if (!p || !DINE || !S) return;
+  const list = dineList().map((x) => dineState[x.id]).filter(Boolean);
+  const open = dineList().length && !list.length ? null : list.filter((o) => !['delivered', 'rejected', 'cancelled'].includes(o.status));
+  const show = dineList().length > 0 && count() === 0 && !$('#sheet').classList.contains('on');
+  p.classList.toggle('on', show);
+  if (!show) return;
+  const last = [...list].sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))[0];
+  $('#dpT').textContent = open && open.length ? `طلبك ${last ? ({ placed: 'وصل للمطبخ', accepted: 'يتحضّر', preparing: 'يتحضّر', ready: 'جاهز وجاي لطاولتك' }[last.status] || 'على الطاولة') : ''}` : 'طلبات طاولتك';
+  $('#dpS').textContent = last ? (last.lines || []).map((l) => `${l.qty}× ${l.title}`).join('، ') : 'تابع طلباتك';
+  if (!pillPoll) pillPoll = setInterval(async () => { if (!document.hidden && !$('#sheet').classList.contains('on') && dineList().length) { await dineFetch(); dinePill(); } }, 20000);
+}
+if (DINE) {
+  $('#dpB').onclick = () => dineTrack(false);
+  $('#dpill').querySelector('.t').onclick = () => dineTrack(false);
+  $('#capH').onclick = () => openCaptain();
+}
+function openCaptain() {
+  openSheet('الكابتن', `${tblBar('اختار وانتظر، الكابتن يجيك لطاولتك')}
+    <div class="cap"><button data-call="call"><svg><use href="#bell"/></svg><span><b>نادِ الكابتن</b><small>تحتاج شي؟ ماء، صحون، سؤال عن صنف</small></span></button>
+    <button data-call="bill"><svg><use href="#bill"/></svg><span><b>اطلب الحساب</b><small>الكابتن يجيب الحساب لطاولتك</small></span></button></div>
+    <div class="err" id="err"></div>
+    ${dineList().length ? '<div class="acts"><button class="btn b-ln" id="myOrd">طلبات طاولتك</button></div>' : ''}`);
+  $('#myOrd') && ($('#myOrd').onclick = () => dineTrack(false));
+  $('#shBody').querySelectorAll('[data-call]').forEach((b) => (b.onclick = async () => {
+    if (b.classList.contains('done')) return;
+    const small = b.querySelector('small'), was = small.textContent;
+    small.textContent = 'نرسل…';
+    try {
+      await api('dine/call', { storeId: sid, table: TABLE, kind: b.dataset.call });
+      b.classList.add('done');
+      small.textContent = b.dataset.call === 'bill' ? 'وصل طلبك ✓ الكابتن جاي بالحساب' : 'وصل النداء ✓ الكابتن جاي لطاولتك';
+      if (navigator.vibrate) navigator.vibrate(12);
+    } catch (e) { small.textContent = was; err(e.message); }
+  }));
 }
 
 load();
