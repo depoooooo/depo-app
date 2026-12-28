@@ -82,7 +82,7 @@ h1,h2,h3{font-family:var(--d);font-weight:800;line-height:1.12}
 /* بطاقة المحل */
 .card{position:relative;z-index:5;margin-top:-58px;background:var(--card);border-radius:28px;padding:18px;box-shadow:0 30px 60px -34px rgba(20,17,15,.45),0 1px 0 var(--line)}
 .top{display:flex;align-items:center;gap:14px}
-.av{width:72px;height:72px;border-radius:20px;overflow:hidden;flex:none;background:linear-gradient(135deg,var(--ac2),var(--ac));display:grid;place-items:center;font:800 32px/1 var(--d);color:#fff;box-shadow:0 0 0 4px var(--card),0 10px 24px -10px rgba(20,17,15,.5)}
+.av{width:72px;height:72px;border-radius:20px;overflow:hidden;flex:none;background:linear-gradient(135deg,var(--ac2),var(--ac));display:grid;place-items:center;font:800 32px/1 var(--d);color:#fff;box-shadow:0 10px 24px -10px rgba(20,17,15,.5)}
 .av img{width:100%;height:100%;object-fit:cover}
 .card .nm{flex:1}
 .card .nm h2{font-size:clamp(26px,7vw,34px)}
@@ -385,6 +385,26 @@ const DEFAULT_API = 'https://depo-otp.deposupport.workers.dev';
 // منيو الصالة: كود الطاولة يفتح نفس الرابط + ?t=<رقم الطاولة>. بسعر المطعم، بدون توصيل ولا تسجيل
 const TABLE = String(qs.get('t') || qs.get('table') || '').replace(/[٠-٩]/g, (c) => '٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/[^0-9A-Za-z]/g, '').slice(0, 4);
 const DINE = !!TABLE;
+// رمز الطاولة الموقّع (بكود الملصق بس). بدونه المنيو يطلع «معاينة» وما يرسل طلبات.
+// الجلسة تبقى 4 ساعات بعد المسح، وبعدها لازم يمسح الكود من جديد
+const DSESS = 'depo_dine_sess';
+let TK = String(qs.get('k') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
+if (DINE) {
+  try {
+    if (TK) localStorage.setItem(DSESS, JSON.stringify({ t: TABLE, k: TK, at: Date.now(), p: location.pathname }));
+    else {
+      const ss = JSON.parse(localStorage.getItem(DSESS) || 'null');
+      if (ss && ss.t === TABLE && ss.p === location.pathname && Date.now() - ss.at < 4 * 3600000) TK = ss.k;
+    }
+  } catch { /* تخزين متوقف */ }
+}
+const DINE_PREVIEW = DINE && !TK;
+const dineSessionOk = () => { if (!TK) return false; try { const ss = JSON.parse(localStorage.getItem(DSESS) || 'null'); return !ss || ss.k !== TK || Date.now() - ss.at < 4 * 3600000; } catch { return true; } };
+// موقع الزبون: طلب الصالة يشتغل بس وهو داخل المطعم
+const herePos = () => new Promise((res) => {
+  if (!navigator.geolocation) return res(null);
+  navigator.geolocation.getCurrentPosition((p) => res({ lat: p.coords.latitude, lng: p.coords.longitude, acc: p.coords.accuracy }), () => res(null), { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
+});
 if (DINE) document.documentElement.classList.add('dine');
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -521,7 +541,7 @@ function clock(m) {
 const canOrder = () => !S.suspended && (DINE ? !S.dineOff : !S.webOff) && openNow();
 const statusHtml = () => S.suspended ? '<i class="dot off"></i>متوقف مؤقتاً'
   : openNow() ? `<i class="dot"></i>مفتوح هسه${hasHours() ? ' • لحد ' + clock(S.openTo) : ''}`
-  : `<i class="dot off"></i>${S.closedNow ? 'مسكّر هسه' : 'مسكّر • يفتح ' + clock(S.openFrom)}`;
+  : `<i class="dot off"></i>${S.closedNow ? 'مسدود هسه' : 'مسدود • يفتح ' + clock(S.openFrom)}`;
 
 // ---------- التحميل ----------
 async function ready() {
@@ -597,9 +617,10 @@ function render() {
   let notice = '';
   if (S.suspended) notice = '<div class="note bad">هذا المحل متوقف مؤقتاً، ما يستقبل طلبات هسه.</div>';
   else if (DINE && S.dineOff) notice = '<div class="note warn">الطلب من الطاولة متوقف هسه. تكدر تشوف المنيو وتطلب من الكابتن.</div>';
+  else if (DINE_PREVIEW) notice = '<div class="note warn">هذي معاينة لمنيو الطاولة. حتى تطلب، امسح الكود اللي على طاولتك بالكاميرا.</div>';
   else if (DINE) notice = '';
   else if (S.webOff) notice = '<div class="note warn">الطلب من هذا الرابط متوقف هسه. تكدر تطلب من نفس المحل بتطبيق ديبو. <a class="btn b-ink" style="min-height:40px;padding:0 14px;font-size:14px;margin-inline-start:auto" href="/app">حمّل التطبيق</a></div>';
-  else if (!openNow()) notice = `<div class="note warn">المحل ${S.closedNow ? 'مسكّر هسه' : 'مسكّر، يفتح ' + clock(S.openFrom)}. تكدر تشوف المنيو، والطلب يفتح وقت الدوام.</div>`;
+  else if (!openNow()) notice = `<div class="note warn">المحل ${S.closedNow ? 'مسدود هسه' : 'مسدود، يفتح ' + clock(S.openFrom)}. تكدر تشوف المنيو، والطلب ينفتح وقت الدوام.</div>`;
   // الاسم يطلع كلمة كلمة من تحت (نفس حركة 360)
   const title = (S.name || '').trim().split(/\s+/).map((w, i) => `<span class="wd"><span style="animation-delay:${100 + i * 110}ms">${esc(w)}</span></span>`).join(' ');
   const letter = initial(S.name);
@@ -887,7 +908,7 @@ function openItem(o) {
     <h2>${esc(o.title)}</h2>${o.description ? `<p>${esc(o.description)}</p>` : ''}
     <div class="row"><div>${priceHtml(o)}</div><span class="slot" data-slot="${esc(o.id)}">${addBtn(o)}</span></div>
     ${DINE && canOrder() ? `<label for="iNt">ملاحظة على الصنف (اختياري)</label><input id="iNt" maxlength="120" placeholder="بدون بصل، صوص زيادة، مستوي زين…" value="${esc(cart.get(o.id)?.note || '')}">` : ''}
-    ${canOrder() ? `<div class="acts"><button class="btn b-ink" id="addGo">${cart.get(o.id) ? 'شوف طلبك' : 'أضف للطلب'}</button></div>` : `<p class="hint">${DINE && S.dineOff ? 'اطلب هذا الصنف من الكابتن.' : 'الطلب يفتح وقت الدوام.'}</p>`}</div>`);
+    ${canOrder() ? `<div class="acts"><button class="btn b-ink" id="addGo">${cart.get(o.id) ? 'شوف طلبك' : 'أضف للطلب'}</button></div>` : `<p class="hint">${DINE && S.dineOff ? 'اطلب هذا الصنف من الكابتن.' : 'الطلب ينفتح وقت الدوام.'}</p>`}</div>`);
   const nt = $('#iNt');
   if (nt) nt.oninput = () => { const l = cart.get(o.id); if (l) l.note = nt.value.trim(); };
   const h = $('#shBody .hero');
@@ -1079,7 +1100,7 @@ function openDineCart() {
     <label for="fNm">اسمك (اختياري)</label><input id="fNm" autocomplete="given-name" maxlength="40" value="${esc(draft.name)}">
     <div class="sum" id="sum"></div><div class="err" id="err"></div>
     <div class="acts"><button class="btn b-ink" id="go">أرسل الطلب للمطبخ</button></div>
-    <p class="hint">ما تحتاج حساب ولا رقم هاتف. الدفع بالمطعم بعد الأكل.</p>`);
+    <p class="hint">${DINE_PREVIEW ? 'هذي معاينة: الطلب يشتغل بس من الكود اللي على الطاولة.' : 'ما تحتاج حساب ولا رقم هاتف. نطلب موقعك مرة حتى نتأكد انت بالمطعم، والدفع بالمطعم بعد الأكل.'}</p>`);
   $('#shBody').querySelectorAll('[data-note]').forEach((i) => (i.oninput = () => { const l = cart.get(i.dataset.note); if (l) l.note = i.value.trim(); }));
   $('#fNt').oninput = () => (draft.dnote = $('#fNt').value);
   $('#go').onclick = placeDine;
@@ -1095,6 +1116,8 @@ async function placeDine() {
   err('');
   if (!count()) return err('الطلب فارغ');
   if (!canOrder()) return err(S.dineOff ? 'الطلب من الطاولة متوقف هسه، اطلب من الكابتن' : 'المطعم ما يستقبل طلبات هسه');
+  if (DINE_PREVIEW) return err('هذي معاينة للمنيو. حتى تطلب، امسح الكود اللي على طاولتك بالكاميرا.');
+  if (!dineSessionOk()) return err('صار وقت طويل من مسحت الكود. امسح الكود اللي على طاولتك مرة ثانية.');
   const name = ($('#fNm')?.value || '').trim().slice(0, 40);
   if (name) { draft.name = name; localStorage.setItem('depo_w_name', name); }
   const id = 'T' + orderId().slice(1);
@@ -1105,7 +1128,10 @@ async function placeDine() {
     loyaltyDiscount: 0, couponDiscount: 0,
   };
   const b = $('#go');
-  if (b) { b.disabled = true; b.textContent = 'نرسله للمطبخ…'; }
+  if (b) { b.disabled = true; b.textContent = 'نتأكد انت بالمطعم…'; }
+  const pos = await herePos();
+  Object.assign(order, { tk: TK, ...(pos ? { custLat: pos.lat, custLng: pos.lng, geoAcc: Math.round(pos.acc || 0) } : {}) });
+  if (b) b.textContent = 'نرسله للمطبخ…';
   let token = '';
   try { const u = auth.currentUser; if (u && !u.isAnonymous) token = await u.getIdToken(); } catch { /* بدون حساب */ }
   try {
@@ -1191,7 +1217,8 @@ function openCaptain() {
     const small = b.querySelector('small'), was = small.textContent;
     small.textContent = 'نرسل…';
     try {
-      await api('dine/call', { storeId: sid, table: TABLE, kind: b.dataset.call });
+      if (DINE_PREVIEW) throw new Error('امسح الكود اللي على طاولتك أول');
+      await api('dine/call', { storeId: sid, table: TABLE, kind: b.dataset.call, tk: TK });
       b.classList.add('done');
       small.textContent = b.dataset.call === 'bill' ? 'وصل طلبك ✓ الكابتن جاي بالحساب' : 'وصل النداء ✓ الكابتن جاي لطاولتك';
       if (navigator.vibrate) navigator.vibrate(12);
