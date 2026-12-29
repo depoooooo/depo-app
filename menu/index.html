@@ -568,6 +568,8 @@ async function load() {
   const q = await getDocs(query(collection(db, 'offers'), where('storeId', '==', sid))).catch(() => null);
   offers = q ? q.docs.map((d) => ({ id: d.id, ...d.data() })).filter(visible) : [];
   render();
+  // رابط أكلة أو منتج (?i=رقمها): نفتحها مباشرة
+  const qi = qs.get('i'); if (qi) { const o0 = offers.find((o) => o.id === qi); if (o0) setTimeout(() => openItem(o0), 450); }
   setInterval(() => { const k = $('#kick'); if (k) k.innerHTML = statusHtml(); }, 60000);
 }
 function fail(t, p) {
